@@ -3,8 +3,8 @@
   "engine": "basketball",
   "channel": "github",
   "kind": "refresh",
-  "generation": "20261127T175843Z-574ba272da57",
-  "created_at": "2026-11-27T17:58:43.343786+00:00",
+  "generation": "20261128T164358Z-defca1f53bcb",
+  "created_at": "2026-11-28T16:43:58.175435+00:00",
   "code_revision": "354766a646464620c9d6c5bdd43cfa67e5afbce8",
   "files": {
     "games/1/ratings.json": {
@@ -24,12 +24,12 @@
       "semantic_sha256": "02ad5b6308260fff20526371d6cc50238480f61e204a5e797b51fe7c954473db"
     },
     "games/116/ratings.json": {
-      "sha256": "83e5273d1533088a588adf96be351e99349d2314a176e4232416dcf59851bbf3",
-      "bytes": 107659,
+      "sha256": "0fc046990f11fcfc406f7d434e7d10e1113dfa353b73dd4eedc7954a01ff4182",
+      "bytes": 108001,
       "teams": 1012,
-      "matches": 23758,
-      "latest_match": "2026-11-26",
-      "semantic_sha256": "61a4fd95b59fe794d4e1cddffce96b721726c4a607b4624ce7e69a5c64020fff"
+      "matches": 23772,
+      "latest_match": "2026-11-27",
+      "semantic_sha256": "e06d99563765a6dbe453ec2c67e5849c8eecb970e5c572d1af4ae9246134f8d2"
     },
     "games/117/ratings.json": {
       "sha256": "b5606bedd90ecade6d37154dca4e29bbe83456ffce9ef9a13ccc0f0c2e11eac9",
@@ -184,12 +184,12 @@
       "semantic_sha256": "1a4ad4e46e537d2f6433c82eb4d5215dd43bdeb003d702e57b0ef83d3ddf8c58"
     },
     "games/cwbb/ratings.json": {
-      "sha256": "4f6519ed78a32d7ef5abb00b3c2a26cd5e5243c28e0a7736d03a7ac3d92e109e",
-      "bytes": 81514,
+      "sha256": "12fdbabdd43e3f317bea76414e270a727cefb54e3abc3919865ffe2301daa742",
+      "bytes": 81759,
       "teams": 769,
-      "matches": 11545,
-      "latest_match": "2026-11-26",
-      "semantic_sha256": "34567d29cfc9134ee5980939f42e2f16c434dedae8d616ebacf347d303b056cd"
+      "matches": 11553,
+      "latest_match": "2026-11-27",
+      "semantic_sha256": "1073389c834e1325173d6cc85b21f0703e01de49075339812eed09892cc1f012"
     },
     "games/wnba/ratings.json": {
       "sha256": "b428625f0d911534fb1606ba2b16e17b9791b8aa15a76092311c5c69ef1feff9",
@@ -200,8 +200,8 @@
       "semantic_sha256": "787e0e67f1a905d6cbf63961b643bed5bfc86e4d6ae39037351cd6cac02e444d"
     },
     "refresh-state.json": {
-      "sha256": "559ef3d1205a480cc722042645ebe9d398bd4fc0931794c9f86d6237dd44ace1",
-      "bytes": 1293
+      "sha256": "cf85d8d954ffe255c7f16fd6697b78d47d510cbf7c929ed9dd169fa2b246254d",
+      "bytes": 1294
     }
   }
 }

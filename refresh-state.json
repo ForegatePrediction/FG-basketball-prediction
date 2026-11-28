@@ -1,51 +1,51 @@
 {
  "1": {
-  "checked_through": "2026-11-26",
+  "checked_through": "2026-11-27",
   "source": "espn",
   "latest_match": "2026-11-22",
-  "checked_at": "2026-11-27T17:58:39.848437+00:00",
+  "checked_at": "2026-11-28T16:43:53.994102+00:00",
   "source_matches_in_batch": 0
  },
  "116": {
-  "checked_through": "2026-11-26",
+  "checked_through": "2026-11-27",
   "source": "espn",
-  "latest_match": "2026-11-26",
-  "checked_at": "2026-11-27T17:58:40.268205+00:00",
-  "source_matches_in_batch": 8
+  "latest_match": "2026-11-27",
+  "checked_at": "2026-11-28T16:43:54.215031+00:00",
+  "source_matches_in_batch": 14
  },
  "12": {
-  "checked_through": "2026-11-26",
+  "checked_through": "2026-11-27",
   "source": "espn",
   "latest_match": "2026-11-26",
-  "checked_at": "2026-11-27T17:58:40.395600+00:00",
-  "source_matches_in_batch": 8
+  "checked_at": "2026-11-28T16:43:54.403401+00:00",
+  "source_matches_in_batch": 0
  },
  "cwbb": {
-  "checked_through": "2026-11-26",
+  "checked_through": "2026-11-27",
   "source": "espn",
-  "latest_match": "2026-11-26",
-  "checked_at": "2026-11-27T17:58:42.468596+00:00",
-  "source_matches_in_batch": 3
+  "latest_match": "2026-11-27",
+  "checked_at": "2026-11-28T16:43:57.036188+00:00",
+  "source_matches_in_batch": 8
  },
  "wnba": {
-  "checked_through": "2026-11-26",
+  "checked_through": "2026-11-27",
   "source": "espn",
   "latest_match": "2026-11-01",
-  "checked_at": "2026-11-27T17:58:42.620428+00:00",
+  "checked_at": "2026-11-28T16:43:57.309550+00:00",
   "source_matches_in_batch": 0
  },
  "120": {
-  "checked_through": "2026-11-26",
+  "checked_through": "2026-11-27",
   "source": "euroleague",
   "latest_match": "2026-11-25",
-  "checked_at": "2026-11-27T17:58:41.120922+00:00",
+  "checked_at": "2026-11-28T16:43:55.703518+00:00",
   "source_matches_in_batch": 0
  },
  "31": {
-  "checked_through": "2026-11-26",
+  "checked_through": "2026-11-27",
   "source": "cba",
   "latest_match": "2026-11-03",
-  "checked_at": "2026-11-27T17:58:42.057977+00:00",
+  "checked_at": "2026-11-28T16:43:56.759044+00:00",
   "source_matches_in_batch": 0
  }
 }
