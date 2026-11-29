@@ -1,6 +1,6 @@
 {
- "mu": 78.3378,
- "hfa": 4.389,
+ "mu": 78.3655,
+ "hfa": 4.3724,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -143,11 +143,11 @@
    "gp": 103
   },
   "Oakland Golden Grizzlies": {
-   "off": 5.74,
-   "dfn": 2.3188,
+   "off": 4.7193,
+   "dfn": 3.0646,
    "w": 66,
-   "l": 64,
-   "gp": 130
+   "l": 65,
+   "gp": 131
   },
   "Defiance Yellow Jackets": {
    "off": -12.1787,
@@ -269,11 +269,11 @@
    "gp": 125
   },
   "Alabama Crimson Tide": {
-   "off": 19.6004,
-   "dfn": 4.1386,
+   "off": 19.1314,
+   "dfn": 3.8887,
    "w": 108,
-   "l": 36,
-   "gp": 144
+   "l": 37,
+   "gp": 145
   },
   "Longwood Lancers": {
    "off": 2.008,
@@ -731,11 +731,11 @@
    "gp": 120
   },
   "Creighton Bluejays": {
-   "off": 4.1264,
-   "dfn": 5.2935,
-   "w": 85,
+   "off": 5.9819,
+   "dfn": 5.1732,
+   "w": 86,
    "l": 50,
-   "gp": 135
+   "gp": 136
   },
   "St. Thomas Tommies": {
    "off": 6.0585,
@@ -1039,11 +1039,11 @@
    "gp": 1
   },
   "Gonzaga Bulldogs": {
-   "off": 9.5926,
-   "dfn": 16.3823,
+   "off": 9.7129,
+   "dfn": 14.5268,
    "w": 112,
-   "l": 28,
-   "gp": 140
+   "l": 29,
+   "gp": 141
   },
   "North Florida Ospreys": {
    "off": 3.0287,
@@ -1109,11 +1109,11 @@
    "gp": 127
   },
   "Houston Cougars": {
-   "off": 8.9809,
-   "dfn": 21.1252,
-   "w": 131,
+   "off": 8.2351,
+   "dfn": 22.1459,
+   "w": 132,
    "l": 20,
-   "gp": 151
+   "gp": 152
   },
   "Northern Colorado Bears": {
    "off": 5.7498,
@@ -1473,11 +1473,11 @@
    "gp": 122
   },
   "Miami Hurricanes": {
-   "off": 8.6358,
-   "dfn": 13.5108,
-   "w": 76,
+   "off": 8.8857,
+   "dfn": 13.9798,
+   "w": 77,
    "l": 57,
-   "gp": 133
+   "gp": 134
   },
   "Lafayette Leopards": {
    "off": -5.4691,
@@ -2110,11 +2110,11 @@
    "gp": 3
   },
   "San Diego State Aztecs": {
-   "off": 4.3327,
-   "dfn": 12.1998,
+   "off": 4.9418,
+   "dfn": 12.0596,
    "w": 96,
-   "l": 36,
-   "gp": 132
+   "l": 37,
+   "gp": 133
   },
   "Cal State Fullerton Titans": {
    "off": 3.6942,
@@ -2320,11 +2320,11 @@
    "gp": 10
   },
   "Tennessee Volunteers": {
-   "off": 4.3285,
-   "dfn": 19.9458,
+   "off": 3.7965,
+   "dfn": 19.3237,
    "w": 109,
-   "l": 38,
-   "gp": 147
+   "l": 39,
+   "gp": 148
   },
   "Tennessee Tech Golden Eagles": {
    "off": 0.8035,
@@ -2362,11 +2362,11 @@
    "gp": 120
   },
   "Texas Tech Red Raiders": {
-   "off": 5.1577,
-   "dfn": 17.8245,
-   "w": 90,
+   "off": 5.2979,
+   "dfn": 17.2154,
+   "w": 91,
    "l": 46,
-   "gp": 136
+   "gp": 137
   },
   "Northwestern State Demons": {
    "off": -7.2616,
@@ -2971,11 +2971,11 @@
    "gp": 126
   },
   "Louisville Cardinals": {
-   "off": 10.9063,
-   "dfn": 9.7992,
-   "w": 63,
+   "off": 11.5284,
+   "dfn": 10.3312,
+   "w": 64,
    "l": 69,
-   "gp": 132
+   "gp": 133
   },
   "Bellarmine Knights": {
    "off": 2.3253,
@@ -7087,22 +7087,13 @@
    "gp": 1
   }
  },
- "updated_from": 23772,
- "last_date": "2026-11-27",
+ "updated_from": 23777,
+ "last_date": "2026-11-28",
  "applied_on_last_date": [
-  "2026-11-27|Gonzaga Bulldogs|Baylor Bears",
-  "2026-11-27|Illinois Fighting Illini|Western Kentucky Hilltoppers",
-  "2026-11-27|Indiana Hoosiers|Bowling Green Falcons",
-  "2026-11-27|Kansas Jayhawks|Villanova Wildcats",
-  "2026-11-27|Kansas State Wildcats|Alabama Crimson Tide",
-  "2026-11-27|Oregon Ducks|Texas Tech Red Raiders",
-  "2026-11-27|SMU Mustangs|LSU Tigers",
-  "2026-11-27|Saint Mary's Gaels|Texas Longhorns",
-  "2026-11-27|St. John's Red Storm|Iowa State Cyclones",
-  "2026-11-27|St. John's Red Storm|Louisville Cardinals",
-  "2026-11-27|UCLA Bruins|Georgetown Hoyas",
-  "2026-11-27|Vanderbilt Commodores|Southern Jaguars",
-  "2026-11-27|Wake Forest Demon Deacons|Memphis Tigers",
-  "2026-11-27|Xavier Musketeers|Virginia Cavaliers"
+  "2026-11-28|Alabama Crimson Tide|Miami Hurricanes",
+  "2026-11-28|Gonzaga Bulldogs|Creighton Bluejays",
+  "2026-11-28|Houston Cougars|Oakland Golden Grizzlies",
+  "2026-11-28|Louisville Cardinals|Tennessee Volunteers",
+  "2026-11-28|Texas Tech Red Raiders|San Diego State Aztecs"
  ]
 }
