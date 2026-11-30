@@ -1,6 +1,6 @@
 {
- "mu": 78.3655,
- "hfa": 4.3724,
+ "mu": 78.3534,
+ "hfa": 4.3449,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -731,11 +731,11 @@
    "gp": 120
   },
   "Creighton Bluejays": {
-   "off": 5.9819,
-   "dfn": 5.1732,
+   "off": 5.4186,
+   "dfn": 4.4964,
    "w": 86,
-   "l": 50,
-   "gp": 136
+   "l": 51,
+   "gp": 137
   },
   "St. Thomas Tommies": {
    "off": 6.0585,
@@ -759,11 +759,11 @@
    "gp": 1
   },
   "Dayton Flyers": {
-   "off": 0.699,
-   "dfn": 13.3061,
-   "w": 90,
+   "off": 0.6249,
+   "dfn": 13.4393,
+   "w": 91,
    "l": 42,
-   "gp": 132
+   "gp": 133
   },
   "Lindenwood Lions": {
    "off": 2.4739,
@@ -1109,11 +1109,11 @@
    "gp": 127
   },
   "Houston Cougars": {
-   "off": 8.2351,
-   "dfn": 22.1459,
-   "w": 132,
+   "off": 8.3224,
+   "dfn": 22.5022,
+   "w": 133,
    "l": 20,
-   "gp": 152
+   "gp": 153
   },
   "Northern Colorado Bears": {
    "off": 5.7498,
@@ -1956,11 +1956,11 @@
    "gp": 144
   },
   "Queens University Royals": {
-   "off": 9.7218,
-   "dfn": -2.6077,
+   "off": 9.3655,
+   "dfn": -2.695,
    "w": 68,
-   "l": 60,
-   "gp": 128
+   "l": 61,
+   "gp": 129
   },
   "Marshall Thundering Herd": {
    "off": 6.2975,
@@ -2628,11 +2628,11 @@
    "gp": 139
   },
   "Memphis Tigers": {
-   "off": 7.1569,
-   "dfn": 4.1783,
+   "off": 7.0237,
+   "dfn": 4.2524,
    "w": 90,
-   "l": 43,
-   "gp": 133
+   "l": 44,
+   "gp": 134
   },
   "Vermont Catamounts": {
    "off": -2.5964,
@@ -2971,11 +2971,11 @@
    "gp": 126
   },
   "Louisville Cardinals": {
-   "off": 11.5284,
-   "dfn": 10.3312,
-   "w": 64,
+   "off": 12.2052,
+   "dfn": 10.8945,
+   "w": 65,
    "l": 69,
-   "gp": 133
+   "gp": 134
   },
   "Bellarmine Knights": {
    "off": 2.3253,
@@ -7087,13 +7087,11 @@
    "gp": 1
   }
  },
- "updated_from": 23777,
- "last_date": "2026-11-28",
+ "updated_from": 23780,
+ "last_date": "2026-11-29",
  "applied_on_last_date": [
-  "2026-11-28|Alabama Crimson Tide|Miami Hurricanes",
-  "2026-11-28|Gonzaga Bulldogs|Creighton Bluejays",
-  "2026-11-28|Houston Cougars|Oakland Golden Grizzlies",
-  "2026-11-28|Louisville Cardinals|Tennessee Volunteers",
-  "2026-11-28|Texas Tech Red Raiders|San Diego State Aztecs"
+  "2026-11-29|Creighton Bluejays|Louisville Cardinals",
+  "2026-11-29|Dayton Flyers|Memphis Tigers",
+  "2026-11-29|Houston Cougars|Queens University Royals"
  ]
 }
