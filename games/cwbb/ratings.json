@@ -1,6 +1,6 @@
 {
- "mu": 69.4866,
- "hfa": 4.7255,
+ "mu": 69.4347,
+ "hfa": 4.7202,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -101,11 +101,11 @@
    "gp": 2
   },
   "Ball State Cardinals": {
-   "off": 9.6161,
-   "dfn": 3.2677,
+   "off": 9.4585,
+   "dfn": 4.0012,
    "w": 51,
-   "l": 16,
-   "gp": 67
+   "l": 17,
+   "gp": 68
   },
   "Old Dominion Monarchs": {
    "off": 1.8751,
@@ -1473,11 +1473,11 @@
    "gp": 62
   },
   "Coppin State Eagles": {
-   "off": -8.8956,
-   "dfn": 3.8276,
+   "off": -9.8387,
+   "dfn": 3.7697,
    "w": 28,
-   "l": 37,
-   "gp": 65
+   "l": 38,
+   "gp": 66
   },
   "Frostburg State Bobcats": {
    "off": -3.8077,
@@ -1998,18 +1998,18 @@
    "gp": 82
   },
   "Michigan Wolverines": {
-   "off": 20.4121,
-   "dfn": 17.2649,
-   "w": 54,
+   "off": 20.9812,
+   "dfn": 17.6153,
+   "w": 55,
    "l": 17,
-   "gp": 71
+   "gp": 72
   },
   "Southern Indiana Screaming Eagles": {
-   "off": 1.6473,
-   "dfn": 8.043,
+   "off": 1.2969,
+   "dfn": 7.4739,
    "w": 39,
-   "l": 24,
-   "gp": 63
+   "l": 25,
+   "gp": 64
   },
   "Brescia Bearcats": {
    "off": -2.6975,
@@ -2166,11 +2166,11 @@
    "gp": 55
   },
   "Maryland Terrapins": {
-   "off": 18.2799,
-   "dfn": 11.4759,
-   "w": 53,
+   "off": 17.5464,
+   "dfn": 11.6335,
+   "w": 54,
    "l": 18,
-   "gp": 71
+   "gp": 72
   },
   "UNLV Lady Rebels": {
    "off": 5.6664,
@@ -2579,11 +2579,11 @@
    "gp": 64
   },
   "West Virginia Mountaineers": {
-   "off": 10.6815,
-   "dfn": 14.8503,
-   "w": 59,
+   "off": 10.7394,
+   "dfn": 15.7934,
+   "w": 60,
    "l": 14,
-   "gp": 73
+   "gp": 74
   },
   "Towson Tigers": {
    "off": -1.3286,
@@ -5393,20 +5393,11 @@
    "gp": 1
   }
  },
- "updated_from": 11573,
- "last_date": "2026-11-29",
+ "updated_from": 11576,
+ "last_date": "2026-12-01",
  "applied_on_last_date": [
-  "2026-11-29|Louisville Cardinals|East Tennessee State Buccaneers",
-  "2026-11-29|North Carolina Tar Heels|Brown Bears",
-  "2026-11-29|Ole Miss Rebels|Memphis Tigers",
-  "2026-11-29|Saint Joseph's Hawks|Illinois Fighting Illini",
-  "2026-11-29|Seton Hall Pirates|Baylor Bears",
-  "2026-11-29|South Carolina Gamecocks|Alabama A&M Bulldogs",
-  "2026-11-29|Southeast Missouri State Redhawks|Texas Longhorns",
-  "2026-11-29|UCLA Bruins|Pennsylvania Quakers",
-  "2026-11-29|UConn Huskies|Duke Blue Devils",
-  "2026-11-29|USC Trojans|Iowa State Cyclones",
-  "2026-11-29|Vanderbilt Commodores|Georgia State Panthers",
-  "2026-11-29|Washington Huskies|Massachusetts Minutewomen"
+  "2026-12-01|Maryland Terrapins|Ball State Cardinals",
+  "2026-12-01|Michigan Wolverines|Southern Indiana Screaming Eagles",
+  "2026-12-01|West Virginia Mountaineers|Coppin State Eagles"
  ]
 }

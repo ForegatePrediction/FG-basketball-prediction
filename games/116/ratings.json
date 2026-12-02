@@ -1,6 +1,6 @@
 {
- "mu": 78.3534,
- "hfa": 4.3449,
+ "mu": 78.3648,
+ "hfa": 4.4018,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -171,11 +171,11 @@
    "gp": 5
   },
   "St. John's Red Storm": {
-   "off": 12.3408,
-   "dfn": 12.5226,
-   "w": 98,
+   "off": 12.5496,
+   "dfn": 13.2168,
+   "w": 99,
    "l": 39,
-   "gp": 137
+   "gp": 138
   },
   "Merrimack Warriors": {
    "off": -4.2825,
@@ -1942,11 +1942,11 @@
    "gp": 127
   },
   "Rider Broncs": {
-   "off": -8.9843,
-   "dfn": 1.304,
+   "off": -9.0855,
+   "dfn": 0.374,
    "w": 48,
-   "l": 72,
-   "gp": 120
+   "l": 73,
+   "gp": 121
   },
   "Purdue Boilermakers": {
    "off": 10.5837,
@@ -2005,11 +2005,11 @@
    "gp": 129
   },
   "Columbia Lions": {
-   "off": 2.7117,
-   "dfn": 6.5926,
+   "off": 2.0175,
+   "dfn": 6.3838,
    "w": 46,
-   "l": 58,
-   "gp": 104
+   "l": 59,
+   "gp": 105
   },
   "SE Louisiana Lions": {
    "off": -6.6531,
@@ -2509,11 +2509,11 @@
    "gp": 121
   },
   "UConn Huskies": {
-   "off": 6.1061,
-   "dfn": 18.6822,
-   "w": 124,
+   "off": 7.0361,
+   "dfn": 18.7834,
+   "w": 125,
    "l": 28,
-   "gp": 152
+   "gp": 153
   },
   "Stonehill Skyhawks": {
    "off": -9.6875,
@@ -7087,11 +7087,9 @@
    "gp": 1
   }
  },
- "updated_from": 23780,
- "last_date": "2026-11-29",
+ "updated_from": 23782,
+ "last_date": "2026-12-01",
  "applied_on_last_date": [
-  "2026-11-29|Creighton Bluejays|Louisville Cardinals",
-  "2026-11-29|Dayton Flyers|Memphis Tigers",
-  "2026-11-29|Houston Cougars|Queens University Royals"
+  "2026-12-01|St. John's Red Storm|Columbia Lions"
  ]
 }
