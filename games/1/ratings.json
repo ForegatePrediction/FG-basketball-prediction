@@ -1,6 +1,6 @@
 {
- "mu": 110.4701,
- "hfa": 1.4172,
+ "mu": 110.3961,
+ "hfa": 1.3752,
  "teams": {
   "Illawarra Hawks": {
    "off": -4.6616,
@@ -17,11 +17,11 @@
    "gp": 157
   },
   "South East Melbourne Phoenix": {
-   "off": -2.1586,
-   "dfn": 3.5598,
+   "off": -3.5391,
+   "dfn": 4.3992,
    "w": 80,
-   "l": 77,
-   "gp": 157
+   "l": 78,
+   "gp": 158
   },
   "Tasmania JackJumpers": {
    "off": -11.9507,
@@ -66,17 +66,16 @@
    "gp": 149
   },
   "Adelaide 36ers": {
-   "off": -8.3383,
-   "dfn": 10.3033,
-   "w": 77,
+   "off": -9.1777,
+   "dfn": 11.6838,
+   "w": 78,
    "l": 76,
-   "gp": 153
+   "gp": 154
   }
  },
- "updated_from": 769,
- "last_date": "2026-11-22",
+ "updated_from": 770,
+ "last_date": "2026-12-02",
  "applied_on_last_date": [
-  "2026-11-22|Brisbane Bullets|Sydney Kings",
-  "2026-11-22|South East Melbourne Phoenix|Cairns Taipans"
+  "2026-12-02|Adelaide 36ers|South East Melbourne Phoenix"
  ]
 }

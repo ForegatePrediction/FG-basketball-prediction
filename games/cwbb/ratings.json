@@ -1,6 +1,6 @@
 {
- "mu": 69.4347,
- "hfa": 4.7202,
+ "mu": 69.4113,
+ "hfa": 4.6913,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -31,11 +31,11 @@
    "gp": 2
   },
   "Akron Zips": {
-   "off": 0.5867,
-   "dfn": -5.6954,
+   "off": -0.0122,
+   "dfn": -5.5903,
    "w": 17,
-   "l": 44,
-   "gp": 61
+   "l": 45,
+   "gp": 62
   },
   "Georgia State Panthers": {
    "off": -0.8735,
@@ -717,18 +717,18 @@
    "gp": 1
   },
   "Nebraska Cornhuskers": {
-   "off": 14.1552,
-   "dfn": 11.2743,
-   "w": 45,
+   "off": 13.6525,
+   "dfn": 11.7748,
+   "w": 46,
    "l": 23,
-   "gp": 68
+   "gp": 69
   },
   "Omaha Mavericks": {
-   "off": -11.8389,
-   "dfn": -1.0512,
+   "off": -12.3394,
+   "dfn": -0.5485,
    "w": 20,
-   "l": 41,
-   "gp": 61
+   "l": 42,
+   "gp": 62
   },
   "New Hampshire Wildcats": {
    "off": -9.7292,
@@ -794,11 +794,11 @@
    "gp": 64
   },
   "Drake Bulldogs": {
-   "off": 2.725,
-   "dfn": -0.6779,
+   "off": 2.6443,
+   "dfn": -1.3738,
    "w": 33,
-   "l": 31,
-   "gp": 64
+   "l": 32,
+   "gp": 65
   },
   "Northern Illinois Huskies": {
    "off": -6.9583,
@@ -1837,11 +1837,11 @@
    "gp": 63
   },
   "Ohio State Buckeyes": {
-   "off": 15.9443,
-   "dfn": 14.027,
-   "w": 59,
+   "off": 15.8392,
+   "dfn": 14.6259,
+   "w": 60,
    "l": 15,
-   "gp": 74
+   "gp": 75
   },
   "Cleveland State Vikings": {
    "off": 1.493,
@@ -2173,11 +2173,11 @@
    "gp": 72
   },
   "UNLV Lady Rebels": {
-   "off": 5.6664,
-   "dfn": 5.0928,
+   "off": 5.9444,
+   "dfn": 4.9815,
    "w": 46,
-   "l": 19,
-   "gp": 65
+   "l": 20,
+   "gp": 66
   },
   "Loyola Marymount Lions": {
    "off": 4.3287,
@@ -2656,11 +2656,11 @@
    "gp": 3
   },
   "Iowa Hawkeyes": {
-   "off": 12.2885,
-   "dfn": 16.5343,
-   "w": 56,
+   "off": 12.9844,
+   "dfn": 16.615,
+   "w": 57,
    "l": 17,
-   "gp": 73
+   "gp": 74
   },
   "Kansas Jayhawks": {
    "off": 6.3286,
@@ -3083,11 +3083,11 @@
    "gp": 61
   },
   "UConn Huskies": {
-   "off": 20.1541,
-   "dfn": 22.6984,
-   "w": 75,
+   "off": 20.2654,
+   "dfn": 22.4204,
+   "w": 76,
    "l": 6,
-   "gp": 81
+   "gp": 82
   },
   "Arlington Baptist Patriots": {
    "off": -7.5497,
@@ -5393,11 +5393,12 @@
    "gp": 1
   }
  },
- "updated_from": 11576,
- "last_date": "2026-12-01",
+ "updated_from": 11580,
+ "last_date": "2026-12-02",
  "applied_on_last_date": [
-  "2026-12-01|Maryland Terrapins|Ball State Cardinals",
-  "2026-12-01|Michigan Wolverines|Southern Indiana Screaming Eagles",
-  "2026-12-01|West Virginia Mountaineers|Coppin State Eagles"
+  "2026-12-02|Drake Bulldogs|Iowa Hawkeyes",
+  "2026-12-02|Nebraska Cornhuskers|Omaha Mavericks",
+  "2026-12-02|Ohio State Buckeyes|Akron Zips",
+  "2026-12-02|UConn Huskies|UNLV Lady Rebels"
  ]
 }
