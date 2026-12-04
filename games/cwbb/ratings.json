@@ -1,6 +1,6 @@
 {
- "mu": 69.4113,
- "hfa": 4.6913,
+ "mu": 69.4972,
+ "hfa": 4.7145,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -773,11 +773,11 @@
    "gp": 65
   },
   "North Carolina Tar Heels": {
-   "off": 12.3645,
-   "dfn": 15.4372,
+   "off": 12.3279,
+   "dfn": 15.5161,
    "w": 61,
-   "l": 16,
-   "gp": 77
+   "l": 17,
+   "gp": 78
   },
   "Charleston Southern Buccaneers": {
    "off": -4.7625,
@@ -1053,11 +1053,11 @@
    "gp": 55
   },
   "St. Thomas Tommies": {
-   "off": -3.4775,
-   "dfn": 8.8704,
+   "off": -3.5939,
+   "dfn": 10.1092,
    "w": 30,
-   "l": 27,
-   "gp": 57
+   "l": 28,
+   "gp": 58
   },
   "Milwaukee Panthers": {
    "off": -7.2507,
@@ -1116,11 +1116,11 @@
    "gp": 79
   },
   "Louisville Cardinals": {
-   "off": 15.7128,
-   "dfn": 18.7996,
+   "off": 16.3137,
+   "dfn": 18.4765,
    "w": 58,
-   "l": 18,
-   "gp": 76
+   "l": 19,
+   "gp": 77
   },
   "UL Monroe Warhawks": {
    "off": 1.8094,
@@ -1158,11 +1158,11 @@
    "gp": 71
   },
   "Ole Miss Rebels": {
-   "off": 10.06,
-   "dfn": 14.4008,
-   "w": 50,
+   "off": 10.5661,
+   "dfn": 13.9095,
+   "w": 51,
    "l": 24,
-   "gp": 74
+   "gp": 75
   },
   "UTEP Miners": {
    "off": 1.3455,
@@ -1711,11 +1711,11 @@
    "gp": 67
   },
   "LSU Tigers": {
-   "off": 31.3857,
-   "dfn": 19.7492,
-   "w": 68,
+   "off": 31.3068,
+   "dfn": 19.7858,
+   "w": 69,
    "l": 10,
-   "gp": 78
+   "gp": 79
   },
   "Eastern Kentucky Colonels": {
    "off": 2.3372,
@@ -1767,11 +1767,11 @@
    "gp": 61
   },
   "Minnesota Golden Gophers": {
-   "off": 10.4147,
-   "dfn": 16.9942,
-   "w": 56,
+   "off": 9.1759,
+   "dfn": 17.1106,
+   "w": 57,
    "l": 19,
-   "gp": 75
+   "gp": 76
   },
   "Central Connecticut Blue Devils": {
    "off": -12.9957,
@@ -1795,11 +1795,11 @@
    "gp": 3
   },
   "North Texas Mean Green": {
-   "off": 3.3454,
-   "dfn": 7.1887,
+   "off": 4.2565,
+   "dfn": 5.9737,
    "w": 43,
-   "l": 22,
-   "gp": 65
+   "l": 23,
+   "gp": 66
   },
   "Alcorn State Lady Braves": {
    "off": -11.6841,
@@ -2446,11 +2446,11 @@
    "gp": 4
   },
   "NC State Wolfpack": {
-   "off": 12.7793,
-   "dfn": 9.6019,
+   "off": 13.2706,
+   "dfn": 9.0958,
    "w": 49,
-   "l": 19,
-   "gp": 68
+   "l": 20,
+   "gp": 69
   },
   "East Tennessee State Bucs": {
    "off": -7.4471,
@@ -2894,11 +2894,11 @@
    "gp": 3
   },
   "Baylor Bears": {
-   "off": 6.5761,
-   "dfn": 13.5198,
-   "w": 52,
+   "off": 7.7911,
+   "dfn": 12.6087,
+   "w": 53,
    "l": 17,
-   "gp": 69
+   "gp": 70
   },
   "Bradley Braves": {
    "off": -2.8411,
@@ -3272,11 +3272,11 @@
    "gp": 1
   },
   "Texas Longhorns": {
-   "off": 23.249,
-   "dfn": 23.1943,
-   "w": 75,
+   "off": 23.5721,
+   "dfn": 22.5934,
+   "w": 76,
    "l": 5,
-   "gp": 80
+   "gp": 81
   },
   "Clinton Golden Bears": {
    "off": -6.4742,
@@ -5393,12 +5393,13 @@
    "gp": 1
   }
  },
- "updated_from": 11580,
- "last_date": "2026-12-02",
+ "updated_from": 11585,
+ "last_date": "2026-12-03",
  "applied_on_last_date": [
-  "2026-12-02|Drake Bulldogs|Iowa Hawkeyes",
-  "2026-12-02|Nebraska Cornhuskers|Omaha Mavericks",
-  "2026-12-02|Ohio State Buckeyes|Akron Zips",
-  "2026-12-02|UConn Huskies|UNLV Lady Rebels"
+  "2026-12-03|Minnesota Golden Gophers|St. Thomas Tommies",
+  "2026-12-03|North Carolina Tar Heels|LSU Tigers",
+  "2026-12-03|North Texas Mean Green|Baylor Bears",
+  "2026-12-03|Ole Miss Rebels|NC State Wolfpack",
+  "2026-12-03|Texas Longhorns|Louisville Cardinals"
  ]
 }

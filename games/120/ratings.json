@@ -1,13 +1,13 @@
 {
- "mu": 100.7643,
- "hfa": 2.7458,
+ "mu": 100.6088,
+ "hfa": 2.6415,
  "teams": {
   "FC BAYERN MUNICH": {
-   "off": -7.551,
-   "dfn": 4.1195,
+   "off": -8.4334,
+   "dfn": 4.5445,
    "w": 112,
-   "l": 147,
-   "gp": 259
+   "l": 148,
+   "gp": 260
   },
   "AX ARMANI EXCHANGE MILAN": {
    "off": -19.0026,
@@ -45,11 +45,11 @@
    "gp": 95
   },
   "REAL MADRID": {
-   "off": -0.4506,
-   "dfn": 8.6631,
-   "w": 187,
+   "off": -0.6626,
+   "dfn": 9.0669,
+   "w": 188,
    "l": 96,
-   "gp": 283
+   "gp": 284
   },
   "FENERBAHCE BEKO ISTANBUL": {
    "off": -11.1413,
@@ -73,18 +73,18 @@
    "gp": 90
   },
   "ANADOLU EFES ISTANBUL": {
-   "off": -9.7204,
-   "dfn": 9.7954,
+   "off": -10.1355,
+   "dfn": 10.3313,
    "w": 148,
-   "l": 121,
-   "gp": 269
+   "l": 122,
+   "gp": 270
   },
   "FC BARCELONA": {
-   "off": -8.2107,
-   "dfn": 10.2616,
+   "off": -8.6145,
+   "dfn": 10.4736,
    "w": 180,
-   "l": 99,
-   "gp": 279
+   "l": 100,
+   "gp": 280
   },
   "LDLC ASVEL VILLEURBANNE": {
    "off": -9.8782,
@@ -101,11 +101,11 @@
    "gp": 279
   },
   "VALENCIA BASKET": {
-   "off": -3.0371,
-   "dfn": 8.8708,
-   "w": 98,
+   "off": -3.573,
+   "dfn": 9.2859,
+   "w": 99,
    "l": 90,
-   "gp": 188
+   "gp": 189
   },
   "CSKA MOSCOW": {
    "off": -9.0651,
@@ -185,18 +185,18 @@
    "gp": 34
   },
   "PARTIZAN MOZZART BET BELGRADE": {
-   "off": -14.1621,
-   "dfn": 15.5631,
-   "w": 78,
+   "off": -13.6235,
+   "dfn": 15.3473,
+   "w": 79,
    "l": 81,
-   "gp": 159
+   "gp": 160
   },
   "CRVENA ZVEZDA MERIDIANBET BELGRADE": {
-   "off": -7.7543,
-   "dfn": 9.2127,
+   "off": -7.6584,
+   "dfn": 8.8386,
    "w": 75,
-   "l": 81,
-   "gp": 156
+   "l": 82,
+   "gp": 157
   },
   "VIRTUS SEGAFREDO BOLOGNA": {
    "off": -14.3839,
@@ -220,18 +220,18 @@
    "gp": 140
   },
   "PARIS BASKETBALL": {
-   "off": -2.5295,
-   "dfn": 4.2,
-   "w": 43,
+   "off": -2.9545,
+   "dfn": 5.0824,
+   "w": 44,
    "l": 47,
-   "gp": 90
+   "gp": 91
   },
   "MACCABI RAPYD TEL AVIV": {
-   "off": -6.8473,
-   "dfn": 4.0599,
+   "off": -8.4202,
+   "dfn": 4.0872,
    "w": 22,
-   "l": 30,
-   "gp": 52
+   "l": 31,
+   "gp": 53
   },
   "DUBAI BASKETBALL": {
    "off": -7.7641,
@@ -241,25 +241,25 @@
    "gp": 52
   },
   "HAPOEL IBI TEL AVIV": {
-   "off": -5.2596,
-   "dfn": 7.0092,
+   "off": -6.3977,
+   "dfn": 7.2868,
    "w": 31,
-   "l": 25,
-   "gp": 56
+   "l": 26,
+   "gp": 57
   },
   "KOSNER BASKONIA VITORIA-GASTEIZ": {
-   "off": -9.7852,
-   "dfn": 3.5958,
-   "w": 15,
+   "off": -9.8125,
+   "dfn": 5.1687,
+   "w": 16,
    "l": 37,
-   "gp": 52
+   "gp": 53
   },
   "VIRTUS BOLOGNA": {
-   "off": -8.2474,
-   "dfn": 6.3986,
+   "off": -8.0316,
+   "dfn": 5.86,
    "w": 20,
-   "l": 32,
-   "gp": 52
+   "l": 33,
+   "gp": 53
   },
   "BESIKTAS ISTANBUL": {
    "off": -3.6712,
@@ -269,18 +269,18 @@
    "gp": 12
   },
   "FENERBAHCE TARFIN ISTANBUL": {
-   "off": -5.3925,
-   "dfn": 9.5335,
-   "w": 9,
+   "off": -5.0184,
+   "dfn": 9.4376,
+   "w": 10,
    "l": 5,
-   "gp": 14
+   "gp": 15
   },
   "ARMANI OLIMPIA MILAN": {
-   "off": -6.0691,
-   "dfn": 5.1769,
-   "w": 4,
+   "off": -6.3467,
+   "dfn": 6.315,
+   "w": 5,
    "l": 10,
-   "gp": 14
+   "gp": 15
   },
   "BESIKTAS FUZUL ISTANBUL": {
    "off": -1.426,
@@ -290,12 +290,15 @@
    "gp": 2
   }
  },
- "updated_from": 2410,
- "last_date": "2026-11-25",
+ "updated_from": 2417,
+ "last_date": "2026-12-03",
  "applied_on_last_date": [
-  "2026-11-25|DUBAI BASKETBALL|PARTIZAN MOZZART BET BELGRADE",
-  "2026-11-25|KOSNER BASKONIA VITORIA-GASTEIZ|ANADOLU EFES ISTANBUL",
-  "2026-11-25|OLYMPIACOS PIRAEUS|HAPOEL IBI TEL AVIV",
-  "2026-11-25|REAL MADRID|ZALGIRIS KAUNAS"
+  "2026-12-03|ANADOLU EFES ISTANBUL|VALENCIA BASKET",
+  "2026-12-03|FC BAYERN MUNICH|PARIS BASKETBALL",
+  "2026-12-03|FENERBAHCE TARFIN ISTANBUL|CRVENA ZVEZDA MERIDIANBET BELGRADE",
+  "2026-12-03|HAPOEL IBI TEL AVIV|ARMANI OLIMPIA MILAN",
+  "2026-12-03|KOSNER BASKONIA VITORIA-GASTEIZ|MACCABI RAPYD TEL AVIV",
+  "2026-12-03|REAL MADRID|FC BARCELONA",
+  "2026-12-03|VIRTUS BOLOGNA|PARTIZAN MOZZART BET BELGRADE"
  ]
 }
