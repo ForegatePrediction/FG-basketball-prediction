@@ -1,6 +1,6 @@
 {
- "mu": 69.4972,
- "hfa": 4.7145,
+ "mu": 69.4306,
+ "hfa": 4.7028,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -269,11 +269,11 @@
    "gp": 2
   },
   "Clemson Tigers": {
-   "off": 1.5653,
-   "dfn": 15.2663,
+   "off": 1.0653,
+   "dfn": 15.0018,
    "w": 34,
-   "l": 29,
-   "gp": 63
+   "l": 30,
+   "gp": 64
   },
   "Jackson State Lady Tigers": {
    "off": -10.433,
@@ -311,11 +311,11 @@
    "gp": 5
   },
   "Duke Blue Devils": {
-   "off": 13.3388,
-   "dfn": 22.0922,
+   "off": 13.2296,
+   "dfn": 21.8433,
    "w": 59,
-   "l": 17,
-   "gp": 76
+   "l": 18,
+   "gp": 77
   },
   "Radford Highlanders": {
    "off": 1.2301,
@@ -535,11 +535,11 @@
    "gp": 68
   },
   "Kentucky Wildcats": {
-   "off": 13.6468,
-   "dfn": 20.7337,
-   "w": 52,
+   "off": 13.9113,
+   "dfn": 21.2337,
+   "w": 53,
    "l": 18,
-   "gp": 70
+   "gp": 71
   },
   "South Carolina Upstate Spartans": {
    "off": -11.042,
@@ -661,11 +661,11 @@
    "gp": 1
   },
   "Memphis Tigers": {
-   "off": -0.4441,
-   "dfn": 0.8482,
+   "off": -0.7674,
+   "dfn": 1.6961,
    "w": 17,
-   "l": 44,
-   "gp": 61
+   "l": 45,
+   "gp": 62
   },
   "Mississippi Valley State Devilettes": {
    "off": -7.7479,
@@ -829,11 +829,11 @@
    "gp": 61
   },
   "Notre Dame Fighting Irish": {
-   "off": 17.8931,
-   "dfn": 11.9346,
-   "w": 57,
+   "off": 18.2708,
+   "dfn": 12.9126,
+   "w": 58,
    "l": 15,
-   "gp": 72
+   "gp": 73
   },
   "Mercyhurst Lakers": {
    "off": -2.6905,
@@ -843,11 +843,11 @@
    "gp": 57
   },
   "Oklahoma Sooners": {
-   "off": 23.8106,
-   "dfn": 11.5783,
+   "off": 23.2991,
+   "dfn": 10.7261,
    "w": 60,
-   "l": 13,
-   "gp": 73
+   "l": 14,
+   "gp": 74
   },
   "Southern Jaguars": {
    "off": -7.7035,
@@ -1207,11 +1207,11 @@
    "gp": 58
   },
   "Vanderbilt Commodores": {
-   "off": 21.0189,
-   "dfn": 11.6552,
+   "off": 20.0409,
+   "dfn": 11.2775,
    "w": 56,
-   "l": 15,
-   "gp": 71
+   "l": 16,
+   "gp": 72
   },
   "Lipscomb Bisons": {
    "off": -5.0413,
@@ -1991,11 +1991,11 @@
    "gp": 58
   },
   "South Carolina Gamecocks": {
-   "off": 25.4473,
-   "dfn": 20.7303,
-   "w": 74,
+   "off": 25.6962,
+   "dfn": 20.8395,
+   "w": 75,
    "l": 8,
-   "gp": 82
+   "gp": 83
   },
   "Michigan Wolverines": {
    "off": 20.9812,
@@ -2502,11 +2502,11 @@
    "gp": 56
   },
   "Syracuse Orange": {
-   "off": 7.2143,
-   "dfn": 8.7408,
-   "w": 34,
+   "off": 8.0665,
+   "dfn": 9.2523,
+   "w": 35,
    "l": 25,
-   "gp": 59
+   "gp": 60
   },
   "Niagara Purple Eagles": {
    "off": -14.4387,
@@ -2516,11 +2516,11 @@
    "gp": 54
   },
   "TCU Horned Frogs": {
-   "off": 14.4864,
-   "dfn": 18.3837,
-   "w": 72,
+   "off": 13.6385,
+   "dfn": 18.707,
+   "w": 73,
    "l": 10,
-   "gp": 82
+   "gp": 83
   },
   "Houston Christian Huskies": {
    "off": -9.3003,
@@ -2579,11 +2579,11 @@
    "gp": 64
   },
   "West Virginia Mountaineers": {
-   "off": 10.7394,
-   "dfn": 15.7934,
-   "w": 60,
+   "off": 10.7987,
+   "dfn": 16.3237,
+   "w": 61,
    "l": 14,
-   "gp": 74
+   "gp": 75
   },
   "Towson Tigers": {
    "off": -1.3286,
@@ -3048,11 +3048,11 @@
    "gp": 65
   },
   "Mount St. Mary's Mountaineers": {
-   "off": -7.8144,
-   "dfn": 0.874,
+   "off": -8.3447,
+   "dfn": 0.8147,
    "w": 27,
-   "l": 30,
-   "gp": 57
+   "l": 31,
+   "gp": 58
   },
   "Crown Storm": {
    "off": -5.2967,
@@ -5393,13 +5393,14 @@
    "gp": 1
   }
  },
- "updated_from": 11585,
- "last_date": "2026-12-03",
+ "updated_from": 11591,
+ "last_date": "2026-12-04",
  "applied_on_last_date": [
-  "2026-12-03|Minnesota Golden Gophers|St. Thomas Tommies",
-  "2026-12-03|North Carolina Tar Heels|LSU Tigers",
-  "2026-12-03|North Texas Mean Green|Baylor Bears",
-  "2026-12-03|Ole Miss Rebels|NC State Wolfpack",
-  "2026-12-03|Texas Longhorns|Louisville Cardinals"
+  "2026-12-04|Duke Blue Devils|South Carolina Gamecocks",
+  "2026-12-04|Kentucky Wildcats|Clemson Tigers",
+  "2026-12-04|Memphis Tigers|TCU Horned Frogs",
+  "2026-12-04|Syracuse Orange|Oklahoma Sooners",
+  "2026-12-04|Vanderbilt Commodores|Notre Dame Fighting Irish",
+  "2026-12-04|West Virginia Mountaineers|Mount St. Mary's Mountaineers"
  ]
 }

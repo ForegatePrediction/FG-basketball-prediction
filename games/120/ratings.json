@@ -1,6 +1,6 @@
 {
- "mu": 100.6088,
- "hfa": 2.6415,
+ "mu": 100.6299,
+ "hfa": 2.6032,
  "teams": {
   "FC BAYERN MUNICH": {
    "off": -8.4334,
@@ -87,18 +87,18 @@
    "gp": 280
   },
   "LDLC ASVEL VILLEURBANNE": {
-   "off": -9.8782,
-   "dfn": 2.6631,
+   "off": -9.5323,
+   "dfn": 2.629,
    "w": 75,
-   "l": 173,
-   "gp": 248
+   "l": 174,
+   "gp": 249
   },
   "OLYMPIACOS PIRAEUS": {
-   "off": -4.0614,
-   "dfn": 15.4489,
-   "w": 175,
+   "off": -4.0273,
+   "dfn": 15.103,
+   "w": 176,
    "l": 104,
-   "gp": 279
+   "gp": 280
   },
   "VALENCIA BASKET": {
    "off": -3.573,
@@ -115,11 +115,11 @@
    "gp": 91
   },
   "ZALGIRIS KAUNAS": {
-   "off": -6.713,
-   "dfn": 8.7918,
+   "off": -6.5661,
+   "dfn": 7.293,
    "w": 117,
-   "l": 138,
-   "gp": 255
+   "l": 139,
+   "gp": 256
   },
   "KIROLBET BASKONIA VITORIA-GASTEIZ": {
    "off": -18.7972,
@@ -213,11 +213,11 @@
    "gp": 73
   },
   "PANATHINAIKOS AKTOR ATHENS": {
-   "off": -8.6451,
-   "dfn": 14.0555,
-   "w": 88,
+   "off": -9.0907,
+   "dfn": 15.0016,
+   "w": 89,
    "l": 52,
-   "gp": 140
+   "gp": 141
   },
   "PARIS BASKETBALL": {
    "off": -2.9545,
@@ -234,11 +234,11 @@
    "gp": 53
   },
   "DUBAI BASKETBALL": {
-   "off": -7.7641,
-   "dfn": 8.9067,
-   "w": 28,
+   "off": -6.2653,
+   "dfn": 8.7598,
+   "w": 29,
    "l": 24,
-   "gp": 52
+   "gp": 53
   },
   "HAPOEL IBI TEL AVIV": {
    "off": -6.3977,
@@ -283,22 +283,18 @@
    "gp": 15
   },
   "BESIKTAS FUZUL ISTANBUL": {
-   "off": -1.426,
-   "dfn": 0.5364,
+   "off": -2.3721,
+   "dfn": 0.982,
    "w": 0,
-   "l": 2,
-   "gp": 2
+   "l": 3,
+   "gp": 3
   }
  },
- "updated_from": 2417,
- "last_date": "2026-12-03",
+ "updated_from": 2420,
+ "last_date": "2026-12-04",
  "applied_on_last_date": [
-  "2026-12-03|ANADOLU EFES ISTANBUL|VALENCIA BASKET",
-  "2026-12-03|FC BAYERN MUNICH|PARIS BASKETBALL",
-  "2026-12-03|FENERBAHCE TARFIN ISTANBUL|CRVENA ZVEZDA MERIDIANBET BELGRADE",
-  "2026-12-03|HAPOEL IBI TEL AVIV|ARMANI OLIMPIA MILAN",
-  "2026-12-03|KOSNER BASKONIA VITORIA-GASTEIZ|MACCABI RAPYD TEL AVIV",
-  "2026-12-03|REAL MADRID|FC BARCELONA",
-  "2026-12-03|VIRTUS BOLOGNA|PARTIZAN MOZZART BET BELGRADE"
+  "2026-12-04|BESIKTAS FUZUL ISTANBUL|PANATHINAIKOS AKTOR ATHENS",
+  "2026-12-04|OLYMPIACOS PIRAEUS|LDLC ASVEL VILLEURBANNE",
+  "2026-12-04|ZALGIRIS KAUNAS|DUBAI BASKETBALL"
  ]
 }
