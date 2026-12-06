@@ -1,6 +1,6 @@
 {
- "mu": 111.2919,
- "hfa": 0.7456,
+ "mu": 111.3083,
+ "hfa": 0.7737,
  "teams": {
   "Boston Celtics": {
    "off": -1.1318,
@@ -38,11 +38,11 @@
    "gp": 382
   },
   "San Antonio Spurs": {
-   "off": 4.2602,
-   "dfn": 6.5392,
-   "w": 182,
+   "off": 5.0229,
+   "dfn": 5.565,
+   "w": 183,
    "l": 216,
-   "gp": 398
+   "gp": 399
   },
   "Milwaukee Bucks": {
    "off": -0.0926,
@@ -80,11 +80,11 @@
    "gp": 372
   },
   "Philadelphia 76ers": {
-   "off": 1.6534,
-   "dfn": 1.2523,
+   "off": 0.8222,
+   "dfn": 1.6649,
    "w": 213,
-   "l": 188,
-   "gp": 401
+   "l": 189,
+   "gp": 402
   },
   "Phoenix Suns": {
    "off": -0.31,
@@ -206,18 +206,18 @@
    "gp": 411
   },
   "Atlanta Hawks": {
-   "off": 3.0916,
-   "dfn": 1.0925,
-   "w": 192,
+   "off": 2.679,
+   "dfn": 1.9237,
+   "w": 193,
    "l": 194,
-   "gp": 386
+   "gp": 387
   },
   "Dallas Mavericks": {
-   "off": 0.3265,
-   "dfn": -0.7782,
+   "off": 1.3007,
+   "dfn": -1.5409,
    "w": 187,
-   "l": 204,
-   "gp": 391
+   "l": 205,
+   "gp": 392
   },
   "Ra'Anana": {
    "off": -2.936,
@@ -374,11 +374,10 @@
    "gp": 1
   }
  },
- "updated_from": 5949,
- "last_date": "2026-12-04",
+ "updated_from": 5951,
+ "last_date": "2026-12-05",
  "applied_on_last_date": [
-  "2026-12-04|Chicago Bulls|Cleveland Cavaliers",
-  "2026-12-04|Miami Heat|Washington Wizards",
-  "2026-12-04|Portland Trail Blazers|Utah Jazz"
+  "2026-12-05|Atlanta Hawks|Philadelphia 76ers",
+  "2026-12-05|Dallas Mavericks|San Antonio Spurs"
  ]
 }

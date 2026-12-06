@@ -1,6 +1,6 @@
 {
- "mu": 69.4306,
- "hfa": 4.7028,
+ "mu": 69.4122,
+ "hfa": 4.7563,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -717,11 +717,11 @@
    "gp": 1
   },
   "Nebraska Cornhuskers": {
-   "off": 13.6525,
-   "dfn": 11.7748,
+   "off": 12.7244,
+   "dfn": 11.6754,
    "w": 46,
-   "l": 23,
-   "gp": 69
+   "l": 24,
+   "gp": 70
   },
   "Omaha Mavericks": {
    "off": -12.3394,
@@ -843,11 +843,11 @@
    "gp": 57
   },
   "Oklahoma Sooners": {
-   "off": 23.2991,
-   "dfn": 10.7261,
+   "off": 22.9939,
+   "dfn": 9.4881,
    "w": 60,
-   "l": 14,
-   "gp": 74
+   "l": 15,
+   "gp": 75
   },
   "Southern Jaguars": {
    "off": -7.7035,
@@ -1151,11 +1151,11 @@
    "gp": 2
   },
   "USC Trojans": {
-   "off": 15.7457,
-   "dfn": 14.8249,
-   "w": 54,
+   "off": 16.5064,
+   "dfn": 15.2598,
+   "w": 55,
    "l": 17,
-   "gp": 71
+   "gp": 72
   },
   "Ole Miss Rebels": {
    "off": 10.5661,
@@ -1599,11 +1599,11 @@
    "gp": 2
   },
   "Harvard Crimson": {
-   "off": 2.2125,
-   "dfn": 14.6319,
+   "off": 2.4957,
+   "dfn": 13.9892,
    "w": 41,
-   "l": 18,
-   "gp": 59
+   "l": 19,
+   "gp": 60
   },
   "Massachusetts Minutewomen": {
    "off": 0.3052,
@@ -1837,11 +1837,11 @@
    "gp": 63
   },
   "Ohio State Buckeyes": {
-   "off": 15.8392,
-   "dfn": 14.6259,
-   "w": 60,
+   "off": 14.1688,
+   "dfn": 14.8962,
+   "w": 61,
    "l": 15,
-   "gp": 75
+   "gp": 76
   },
   "Cleveland State Vikings": {
    "off": 1.493,
@@ -1921,11 +1921,11 @@
    "gp": 65
   },
   "Rutgers Scarlet Knights": {
-   "off": -6.0728,
-   "dfn": 3.4329,
+   "off": -6.3431,
+   "dfn": 5.1033,
    "w": 22,
-   "l": 40,
-   "gp": 62
+   "l": 41,
+   "gp": 63
   },
   "Manhattan Jaspers": {
    "off": -7.2736,
@@ -1998,11 +1998,11 @@
    "gp": 83
   },
   "Michigan Wolverines": {
-   "off": 20.9812,
-   "dfn": 17.6153,
-   "w": 55,
+   "off": 22.2192,
+   "dfn": 17.9205,
+   "w": 56,
    "l": 17,
-   "gp": 72
+   "gp": 73
   },
   "Southern Indiana Screaming Eagles": {
    "off": 1.2969,
@@ -2166,11 +2166,11 @@
    "gp": 55
   },
   "Maryland Terrapins": {
-   "off": 17.5464,
-   "dfn": 11.6335,
+   "off": 17.9967,
+   "dfn": 11.7389,
    "w": 54,
-   "l": 18,
-   "gp": 72
+   "l": 19,
+   "gp": 73
   },
   "UNLV Lady Rebels": {
    "off": 5.9444,
@@ -2243,11 +2243,11 @@
    "gp": 1
   },
   "Washington Huskies": {
-   "off": 10.941,
-   "dfn": 15.8042,
+   "off": 10.5061,
+   "dfn": 15.0435,
    "w": 49,
-   "l": 25,
-   "gp": 74
+   "l": 26,
+   "gp": 75
   },
   "Seattle U Redhawks": {
    "off": -5.7321,
@@ -2579,11 +2579,11 @@
    "gp": 64
   },
   "West Virginia Mountaineers": {
-   "off": 10.7987,
-   "dfn": 16.3237,
-   "w": 61,
+   "off": 11.4414,
+   "dfn": 16.0405,
+   "w": 62,
    "l": 14,
-   "gp": 75
+   "gp": 76
   },
   "Towson Tigers": {
    "off": -1.3286,
@@ -2607,11 +2607,11 @@
    "gp": 1
   },
   "Wisconsin Badgers": {
-   "off": 3.4221,
-   "dfn": 4.0626,
+   "off": 3.3233,
+   "dfn": 4.276,
    "w": 29,
-   "l": 34,
-   "gp": 63
+   "l": 35,
+   "gp": 64
   },
   "Wright State Raiders": {
    "off": -3.6099,
@@ -2656,11 +2656,11 @@
    "gp": 3
   },
   "Iowa Hawkeyes": {
-   "off": 12.9844,
-   "dfn": 16.615,
-   "w": 57,
+   "off": 13.0838,
+   "dfn": 17.5431,
+   "w": 58,
    "l": 17,
-   "gp": 74
+   "gp": 75
   },
   "Kansas Jayhawks": {
    "off": 6.3286,
@@ -2971,11 +2971,11 @@
    "gp": 2
   },
   "Illinois Fighting Illini": {
-   "off": 14.1968,
-   "dfn": 13.9585,
-   "w": 49,
+   "off": 13.9834,
+   "dfn": 14.0573,
+   "w": 50,
    "l": 20,
-   "gp": 69
+   "gp": 70
   },
   "Loyola Maryland Greyhounds": {
    "off": -11.3719,
@@ -3083,11 +3083,11 @@
    "gp": 61
   },
   "UConn Huskies": {
-   "off": 20.2654,
-   "dfn": 22.4204,
-   "w": 76,
+   "off": 20.16,
+   "dfn": 21.9701,
+   "w": 77,
    "l": 6,
-   "gp": 82
+   "gp": 83
   },
   "Arlington Baptist Patriots": {
    "off": -7.5497,
@@ -5393,14 +5393,15 @@
    "gp": 1
   }
  },
- "updated_from": 11591,
- "last_date": "2026-12-04",
+ "updated_from": 11598,
+ "last_date": "2026-12-05",
  "applied_on_last_date": [
-  "2026-12-04|Duke Blue Devils|South Carolina Gamecocks",
-  "2026-12-04|Kentucky Wildcats|Clemson Tigers",
-  "2026-12-04|Memphis Tigers|TCU Horned Frogs",
-  "2026-12-04|Syracuse Orange|Oklahoma Sooners",
-  "2026-12-04|Vanderbilt Commodores|Notre Dame Fighting Irish",
-  "2026-12-04|West Virginia Mountaineers|Mount St. Mary's Mountaineers"
+  "2026-12-05|Iowa Hawkeyes|Nebraska Cornhuskers",
+  "2026-12-05|Michigan Wolverines|Oklahoma Sooners",
+  "2026-12-05|Rutgers Scarlet Knights|Ohio State Buckeyes",
+  "2026-12-05|UConn Huskies|Maryland Terrapins",
+  "2026-12-05|Washington Huskies|USC Trojans",
+  "2026-12-05|West Virginia Mountaineers|Harvard Crimson",
+  "2026-12-05|Wisconsin Badgers|Illinois Fighting Illini"
  ]
 }
