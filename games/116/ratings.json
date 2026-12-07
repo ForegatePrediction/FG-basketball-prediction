@@ -1,6 +1,6 @@
 {
- "mu": 78.0613,
- "hfa": 4.2229,
+ "mu": 78.1026,
+ "hfa": 4.2523,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -899,11 +899,11 @@
    "gp": 2
   },
   "Florida Gators": {
-   "off": 12.4978,
-   "dfn": 12.9048,
-   "w": 105,
+   "off": 12.7529,
+   "dfn": 13.8384,
+   "w": 106,
    "l": 40,
-   "gp": 145
+   "gp": 146
   },
   "Stony Brook Seawolves": {
    "off": -0.6892,
@@ -1039,11 +1039,11 @@
    "gp": 1
   },
   "Gonzaga Bulldogs": {
-   "off": 9.7129,
-   "dfn": 14.5268,
+   "off": 10.1772,
+   "dfn": 13.7185,
    "w": 112,
-   "l": 29,
-   "gp": 141
+   "l": 30,
+   "gp": 142
   },
   "North Florida Ospreys": {
    "off": 3.0287,
@@ -1277,11 +1277,11 @@
    "gp": 4
   },
   "Kansas Jayhawks": {
-   "off": 8.8651,
-   "dfn": 14.8217,
-   "w": 96,
+   "off": 9.9871,
+   "dfn": 15.2978,
+   "w": 97,
    "l": 43,
-   "gp": 139
+   "gp": 140
   },
   "Omaha Mavericks": {
    "off": -0.4953,
@@ -1529,11 +1529,11 @@
    "gp": 127
   },
   "Missouri Tigers": {
-   "off": 4.4818,
-   "dfn": 8.6036,
+   "off": 4.0057,
+   "dfn": 7.4816,
    "w": 70,
-   "l": 58,
-   "gp": 128
+   "l": 59,
+   "gp": 129
   },
   "Southern Indiana Screaming Eagles": {
    "off": -3.1651,
@@ -2495,11 +2495,11 @@
    "gp": 122
   },
   "UCLA Bruins": {
-   "off": 7.7826,
-   "dfn": 14.5111,
-   "w": 98,
+   "off": 8.5909,
+   "dfn": 14.0468,
+   "w": 99,
    "l": 47,
-   "gp": 145
+   "gp": 146
   },
   "Sacramento State Hornets": {
    "off": 1.8031,
@@ -2635,11 +2635,11 @@
    "gp": 134
   },
   "Vermont Catamounts": {
-   "off": -2.5964,
-   "dfn": 12.0333,
+   "off": -3.53,
+   "dfn": 11.7782,
    "w": 90,
-   "l": 39,
-   "gp": 129
+   "l": 40,
+   "gp": 130
   },
   "Brown Bears": {
    "off": -3.455,
@@ -7087,20 +7087,11 @@
    "gp": 1
   }
  },
- "updated_from": 23812,
- "last_date": "2026-12-05",
+ "updated_from": 23815,
+ "last_date": "2026-12-06",
  "applied_on_last_date": [
-  "2026-12-05|BYU Cougars|Northwestern Wildcats",
-  "2026-12-05|Creighton Bluejays|Nebraska Cornhuskers",
-  "2026-12-05|Duke Blue Devils|Harvard Crimson",
-  "2026-12-05|Houston Cougars|Texas State Bobcats",
-  "2026-12-05|Illinois Fighting Illini|UConn Huskies",
-  "2026-12-05|LSU Tigers|Hofstra Pride",
-  "2026-12-05|Miami Hurricanes|Stetson Hatters",
-  "2026-12-05|Michigan State Spartans|Drake Bulldogs",
-  "2026-12-05|Michigan Wolverines|Louisville Cardinals",
-  "2026-12-05|Oregon Ducks|USC Trojans",
-  "2026-12-05|Pittsburgh Panthers|Tarleton State Texans",
-  "2026-12-05|St. John's Red Storm|Arizona Wildcats"
+  "2026-12-06|Florida Gators|Vermont Catamounts",
+  "2026-12-06|Missouri Tigers|Kansas Jayhawks",
+  "2026-12-06|UCLA Bruins|Gonzaga Bulldogs"
  ]
 }

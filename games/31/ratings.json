@@ -1,13 +1,13 @@
 {
- "mu": 106.9382,
- "hfa": 2.6059,
+ "mu": 106.9472,
+ "hfa": 2.6082,
  "teams": {
   "Guangdong": {
-   "off": -7.683,
-   "dfn": 10.2316,
+   "off": -8.6529,
+   "dfn": 10.9386,
    "w": 224,
-   "l": 94,
-   "gp": 318
+   "l": 95,
+   "gp": 319
   },
   "Zhejiang Chouzhou": {
    "off": -13.868,
@@ -17,11 +17,11 @@
    "gp": 315
   },
   "Jiangsu Dragons": {
-   "off": -17.8822,
-   "dfn": 11.6968,
-   "w": 62,
+   "off": -17.122,
+   "dfn": 11.6555,
+   "w": 63,
    "l": 226,
-   "gp": 288
+   "gp": 289
   },
   "Qingdao": {
    "off": -8.0073,
@@ -73,18 +73,18 @@
    "gp": 303
   },
   "Jilin": {
-   "off": -12.8005,
-   "dfn": 6.4583,
+   "off": -11.9586,
+   "dfn": 6.0693,
    "w": 125,
-   "l": 167,
-   "gp": 292
+   "l": 168,
+   "gp": 293
   },
   "Nanjing Tongxi": {
-   "off": -6.7143,
-   "dfn": -0.05,
+   "off": -6.4017,
+   "dfn": 0.3468,
    "w": 91,
-   "l": 196,
-   "gp": 287
+   "l": 197,
+   "gp": 288
   },
   "Shenzhen": {
    "off": -5.937,
@@ -101,11 +101,11 @@
    "gp": 284
   },
   "Zhejiang Guangsha": {
-   "off": -8.0139,
-   "dfn": 12.4451,
-   "w": 229,
+   "off": -8.4107,
+   "dfn": 12.1325,
+   "w": 230,
    "l": 107,
-   "gp": 336
+   "gp": 337
   },
   "Shanghai": {
    "off": 0.3723,
@@ -122,18 +122,18 @@
    "gp": 294
   },
   "Shandong": {
-   "off": -8.5422,
-   "dfn": 9.1405,
-   "w": 162,
+   "off": -8.1532,
+   "dfn": 8.2986,
+   "w": 163,
    "l": 138,
-   "gp": 300
+   "gp": 301
   },
   "Liaoning": {
-   "off": -6.5938,
-   "dfn": 9.1163,
-   "w": 250,
+   "off": -7.3008,
+   "dfn": 10.0862,
+   "w": 251,
    "l": 82,
-   "gp": 332
+   "gp": 333
   },
   "Tianjin": {
    "off": -4.2743,
@@ -143,19 +143,19 @@
    "gp": 287
   },
   "Ningbo Rockets": {
-   "off": -15.9304,
-   "dfn": 9.3315,
+   "off": -15.8891,
+   "dfn": 8.5713,
    "w": 44,
-   "l": 189,
-   "gp": 233
+   "l": 190,
+   "gp": 234
   }
  },
- "updated_from": 2995,
- "last_date": "2026-12-05",
+ "updated_from": 2999,
+ "last_date": "2026-12-06",
  "applied_on_last_date": [
-  "2026-12-05|Beijing Royal Fighters|Beijing",
-  "2026-12-05|Fujian|Shanxi Zhongyu",
-  "2026-12-05|Qingdao|Guangzhou",
-  "2026-12-05|Zhejiang Chouzhou|Tianjin"
+  "2026-12-06|Jiangsu Dragons|Ningbo Rockets",
+  "2026-12-06|Liaoning|Guangdong",
+  "2026-12-06|Shandong|Jilin",
+  "2026-12-06|Zhejiang Guangsha|Nanjing Tongxi"
  ]
 }
