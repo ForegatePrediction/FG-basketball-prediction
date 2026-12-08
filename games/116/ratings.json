@@ -1,6 +1,6 @@
 {
- "mu": 78.1026,
- "hfa": 4.2523,
+ "mu": 78.111,
+ "hfa": 4.2296,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -577,11 +577,11 @@
    "gp": 125
   },
   "California Golden Bears": {
-   "off": 4.7001,
-   "dfn": 4.4424,
+   "off": 4.5126,
+   "dfn": 4.3869,
    "w": 50,
-   "l": 77,
-   "gp": 127
+   "l": 78,
+   "gp": 128
   },
   "UC Davis Aggies": {
    "off": -0.5998,
@@ -1543,11 +1543,11 @@
    "gp": 118
   },
   "NC State Wolfpack": {
-   "off": 8.816,
-   "dfn": 4.0524,
-   "w": 78,
+   "off": 9.4673,
+   "dfn": 4.3186,
+   "w": 79,
    "l": 55,
-   "gp": 133
+   "gp": 134
   },
   "Austin Peay Governors": {
    "off": 4.932,
@@ -2320,11 +2320,11 @@
    "gp": 10
   },
   "Tennessee Volunteers": {
-   "off": 4.1476,
-   "dfn": 18.7699,
+   "off": 3.8814,
+   "dfn": 18.1186,
    "w": 110,
-   "l": 39,
-   "gp": 149
+   "l": 40,
+   "gp": 150
   },
   "Tennessee Tech Golden Eagles": {
    "off": 0.8035,
@@ -2621,11 +2621,11 @@
    "gp": 120
   },
   "Vanderbilt Commodores": {
-   "off": 12.4143,
-   "dfn": 13.93,
-   "w": 85,
+   "off": 12.4698,
+   "dfn": 14.1175,
+   "w": 86,
    "l": 55,
-   "gp": 140
+   "gp": 141
   },
   "Memphis Tigers": {
    "off": 7.0237,
@@ -7087,11 +7087,10 @@
    "gp": 1
   }
  },
- "updated_from": 23815,
- "last_date": "2026-12-06",
+ "updated_from": 23817,
+ "last_date": "2026-12-07",
  "applied_on_last_date": [
-  "2026-12-06|Florida Gators|Vermont Catamounts",
-  "2026-12-06|Missouri Tigers|Kansas Jayhawks",
-  "2026-12-06|UCLA Bruins|Gonzaga Bulldogs"
+  "2026-12-07|California Golden Bears|Vanderbilt Commodores",
+  "2026-12-07|Tennessee Volunteers|NC State Wolfpack"
  ]
 }

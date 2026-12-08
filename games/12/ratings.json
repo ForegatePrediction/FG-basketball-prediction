@@ -1,6 +1,6 @@
 {
- "mu": 111.3573,
- "hfa": 0.7618,
+ "mu": 111.3338,
+ "hfa": 0.7292,
  "teams": {
   "Boston Celtics": {
    "off": -0.2196,
@@ -101,25 +101,25 @@
    "gp": 2
   },
   "Denver Nuggets": {
-   "off": 2.9507,
-   "dfn": -1.9388,
-   "w": 269,
+   "off": 2.6665,
+   "dfn": -1.5359,
+   "w": 270,
    "l": 155,
-   "gp": 424
+   "gp": 425
   },
   "Oklahoma City Thunder": {
-   "off": -0.0401,
-   "dfn": 2.1039,
+   "off": 0.1918,
+   "dfn": 1.7295,
    "w": 290,
-   "l": 137,
-   "gp": 427
+   "l": 138,
+   "gp": 428
   },
   "LA Clippers": {
-   "off": -1.3055,
-   "dfn": -0.1666,
+   "off": -1.3311,
+   "dfn": 0.4329,
    "w": 210,
-   "l": 176,
-   "gp": 386
+   "l": 177,
+   "gp": 387
   },
   "Portland Trail Blazers": {
    "off": 1.4035,
@@ -129,18 +129,18 @@
    "gp": 377
   },
   "Los Angeles Lakers": {
-   "off": 1.5497,
-   "dfn": 2.8565,
-   "w": 234,
+   "off": 1.9241,
+   "dfn": 2.6246,
+   "w": 235,
    "l": 183,
-   "gp": 417
+   "gp": 418
   },
   "Sacramento Kings": {
-   "off": -4.5805,
-   "dfn": -4.6676,
+   "off": -4.9834,
+   "dfn": -4.3834,
    "w": 167,
-   "l": 214,
-   "gp": 381
+   "l": 215,
+   "gp": 382
   },
   "Orlando Magic": {
    "off": -2.6582,
@@ -157,11 +157,11 @@
    "gp": 412
   },
   "Minnesota Timberwolves": {
-   "off": 2.7439,
-   "dfn": 5.6026,
-   "w": 254,
+   "off": 2.1444,
+   "dfn": 5.6282,
+   "w": 255,
    "l": 172,
-   "gp": 426
+   "gp": 427
   },
   "New York Knicks": {
    "off": -2.8679,
@@ -374,14 +374,11 @@
    "gp": 1
   }
  },
- "updated_from": 5957,
- "last_date": "2026-12-06",
+ "updated_from": 5960,
+ "last_date": "2026-12-07",
  "applied_on_last_date": [
-  "2026-12-06|Cleveland Cavaliers|Orlando Magic",
-  "2026-12-06|Detroit Pistons|Boston Celtics",
-  "2026-12-06|Houston Rockets|Phoenix Suns",
-  "2026-12-06|New York Knicks|Washington Wizards",
-  "2026-12-06|Portland Trail Blazers|Memphis Grizzlies",
-  "2026-12-06|Utah Jazz|Milwaukee Bucks"
+  "2026-12-07|Denver Nuggets|Sacramento Kings",
+  "2026-12-07|Minnesota Timberwolves|LA Clippers",
+  "2026-12-07|Oklahoma City Thunder|Los Angeles Lakers"
  ]
 }

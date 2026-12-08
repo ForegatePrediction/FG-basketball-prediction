@@ -1,6 +1,6 @@
 {
- "mu": 69.4854,
- "hfa": 4.757,
+ "mu": 69.4697,
+ "hfa": 4.7842,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -514,11 +514,11 @@
    "gp": 67
   },
   "Chicago State Cougars": {
-   "off": -4.5084,
-   "dfn": -9.7022,
+   "off": -5.5236,
+   "dfn": -10.2465,
    "w": 15,
-   "l": 46,
-   "gp": 61
+   "l": 47,
+   "gp": 62
   },
   "Kansas State Wildcats": {
    "off": 7.3744,
@@ -2971,11 +2971,11 @@
    "gp": 2
   },
   "Illinois Fighting Illini": {
-   "off": 13.9834,
-   "dfn": 14.0573,
-   "w": 50,
+   "off": 14.5277,
+   "dfn": 15.0725,
+   "w": 51,
    "l": 20,
-   "gp": 70
+   "gp": 71
   },
   "Loyola Maryland Greyhounds": {
    "off": -11.3719,
@@ -5393,21 +5393,9 @@
    "gp": 1
   }
  },
- "updated_from": 11611,
- "last_date": "2026-12-06",
+ "updated_from": 11612,
+ "last_date": "2026-12-07",
  "applied_on_last_date": [
-  "2026-12-06|Baylor Bears|UTSA Roadrunners",
-  "2026-12-06|Duke Blue Devils|Virginia Tech Hokies",
-  "2026-12-06|Kentucky Wildcats|Bellarmine Knights",
-  "2026-12-06|Louisville Cardinals|Eastern Kentucky Colonels",
-  "2026-12-06|North Carolina Tar Heels|Elon Phoenix",
-  "2026-12-06|Northwestern State Lady Demons|LSU Tigers",
-  "2026-12-06|Notre Dame Fighting Irish|Florida State Seminoles",
-  "2026-12-06|Ole Miss Rebels|UL Monroe Warhawks",
-  "2026-12-06|Oregon Ducks|UCLA Bruins",
-  "2026-12-06|Purdue Boilermakers|Minnesota Golden Gophers",
-  "2026-12-06|South Carolina Gamecocks|Oklahoma State Cowgirls",
-  "2026-12-06|Texas Longhorns|TCU Horned Frogs",
-  "2026-12-06|Vanderbilt Commodores|South Alabama Jaguars"
+  "2026-12-07|Illinois Fighting Illini|Chicago State Cougars"
  ]
 }
