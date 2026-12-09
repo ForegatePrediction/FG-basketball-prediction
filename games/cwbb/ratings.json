@@ -1,6 +1,6 @@
 {
- "mu": 69.4697,
- "hfa": 4.7842,
+ "mu": 69.4207,
+ "hfa": 4.8323,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -563,11 +563,11 @@
    "gp": 3
   },
   "Lehigh Mountain Hawks": {
-   "off": 1.773,
-   "dfn": 2.9015,
+   "off": 0.5428,
+   "dfn": 2.9824,
    "w": 43,
-   "l": 23,
-   "gp": 66
+   "l": 24,
+   "gp": 67
   },
   "Long Island University Sharks": {
    "off": -1.6207,
@@ -1697,11 +1697,11 @@
    "gp": 3
   },
   "Kent State Golden Flashes": {
-   "off": 1.5248,
-   "dfn": 4.8161,
+   "off": 0.323,
+   "dfn": 3.7727,
    "w": 33,
-   "l": 28,
-   "gp": 61
+   "l": 29,
+   "gp": 62
   },
   "James Madison Dukes": {
    "off": 8.3406,
@@ -1998,11 +1998,11 @@
    "gp": 84
   },
   "Michigan Wolverines": {
-   "off": 22.2192,
-   "dfn": 17.9205,
-   "w": 56,
+   "off": 23.2626,
+   "dfn": 19.1223,
+   "w": 57,
    "l": 17,
-   "gp": 73
+   "gp": 74
   },
   "Southern Indiana Screaming Eagles": {
    "off": 1.2969,
@@ -2166,11 +2166,11 @@
    "gp": 55
   },
   "Maryland Terrapins": {
-   "off": 17.9967,
-   "dfn": 11.7389,
-   "w": 54,
+   "off": 17.9158,
+   "dfn": 12.9691,
+   "w": 55,
    "l": 19,
-   "gp": 73
+   "gp": 74
   },
   "UNLV Lady Rebels": {
    "off": 5.9444,
@@ -5393,9 +5393,10 @@
    "gp": 1
   }
  },
- "updated_from": 11612,
- "last_date": "2026-12-07",
+ "updated_from": 11614,
+ "last_date": "2026-12-08",
  "applied_on_last_date": [
-  "2026-12-07|Illinois Fighting Illini|Chicago State Cougars"
+  "2026-12-08|Maryland Terrapins|Lehigh Mountain Hawks",
+  "2026-12-08|Michigan Wolverines|Kent State Golden Flashes"
  ]
 }

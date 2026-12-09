@@ -1,6 +1,6 @@
 {
- "mu": 78.111,
- "hfa": 4.2296,
+ "mu": 78.1492,
+ "hfa": 4.2214,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -171,11 +171,11 @@
    "gp": 5
   },
   "St. John's Red Storm": {
-   "off": 11.4686,
-   "dfn": 14.2747,
-   "w": 100,
+   "off": 11.3462,
+   "dfn": 14.4913,
+   "w": 101,
    "l": 39,
-   "gp": 139
+   "gp": 140
   },
   "Merrimack Warriors": {
    "off": -4.2825,
@@ -269,11 +269,11 @@
    "gp": 125
   },
   "Alabama Crimson Tide": {
-   "off": 18.2087,
-   "dfn": 3.0773,
+   "off": 18.5536,
+   "dfn": 3.2288,
    "w": 108,
-   "l": 38,
-   "gp": 146
+   "l": 39,
+   "gp": 147
   },
   "Longwood Lancers": {
    "off": 2.008,
@@ -1109,11 +1109,11 @@
    "gp": 127
   },
   "Houston Cougars": {
-   "off": 7.2615,
-   "dfn": 24.0672,
-   "w": 135,
+   "off": 7.11,
+   "dfn": 23.7223,
+   "w": 136,
    "l": 20,
-   "gp": 155
+   "gp": 156
   },
   "Northern Colorado Bears": {
    "off": 5.7498,
@@ -1179,11 +1179,11 @@
    "gp": 121
   },
   "Indiana Hoosiers": {
-   "off": 5.2034,
-   "dfn": 10.5998,
-   "w": 78,
+   "off": 6.5427,
+   "dfn": 10.8678,
+   "w": 79,
    "l": 52,
-   "gp": 130
+   "gp": 131
   },
   "Morehead State Eagles": {
    "off": -0.5008,
@@ -1221,11 +1221,11 @@
    "gp": 109
   },
   "Iowa Hawkeyes": {
-   "off": 3.7263,
-   "dfn": 14.6431,
+   "off": 3.4583,
+   "dfn": 13.3038,
    "w": 74,
-   "l": 56,
-   "gp": 130
+   "l": 57,
+   "gp": 131
   },
   "Bethune-Cookman Wildcats": {
    "off": -1.6115,
@@ -1809,11 +1809,11 @@
    "gp": 117
   },
   "Ole Miss Rebels": {
-   "off": 4.0412,
-   "dfn": 11.695,
-   "w": 70,
+   "off": 4.4182,
+   "dfn": 11.8506,
+   "w": 71,
    "l": 62,
-   "gp": 132
+   "gp": 133
   },
   "Alcorn State Braves": {
    "off": -9.5515,
@@ -2299,11 +2299,11 @@
    "gp": 124
   },
   "Wagner Seahawks": {
-   "off": -5.2761,
-   "dfn": 6.8158,
+   "off": -5.4927,
+   "dfn": 6.9382,
    "w": 55,
-   "l": 60,
-   "gp": 115
+   "l": 61,
+   "gp": 116
   },
   "Tennessee State Tigers": {
    "off": 7.8393,
@@ -2747,11 +2747,11 @@
    "gp": 121
   },
   "William & Mary Tribe": {
-   "off": 8.1348,
-   "dfn": -0.3129,
+   "off": 7.9792,
+   "dfn": -0.6899,
    "w": 56,
-   "l": 67,
-   "gp": 123
+   "l": 68,
+   "gp": 124
   },
   "Navy Midshipmen": {
    "off": -0.2318,
@@ -7087,10 +7087,12 @@
    "gp": 1
   }
  },
- "updated_from": 23817,
- "last_date": "2026-12-07",
+ "updated_from": 23821,
+ "last_date": "2026-12-08",
  "applied_on_last_date": [
-  "2026-12-07|California Golden Bears|Vanderbilt Commodores",
-  "2026-12-07|Tennessee Volunteers|NC State Wolfpack"
+  "2026-12-08|Houston Cougars|Alabama Crimson Tide",
+  "2026-12-08|Iowa Hawkeyes|Indiana Hoosiers",
+  "2026-12-08|Ole Miss Rebels|William & Mary Tribe",
+  "2026-12-08|St. John's Red Storm|Wagner Seahawks"
  ]
 }

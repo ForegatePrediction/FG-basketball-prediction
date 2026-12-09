@@ -1,6 +1,6 @@
 {
- "mu": 106.9095,
- "hfa": 2.6243,
+ "mu": 106.9406,
+ "hfa": 2.6596,
  "teams": {
   "Guangdong": {
    "off": -8.6529,
@@ -101,11 +101,11 @@
    "gp": 285
   },
   "Zhejiang Guangsha": {
-   "off": -8.4107,
-   "dfn": 12.1325,
+   "off": -8.1827,
+   "dfn": 11.4274,
    "w": 230,
-   "l": 107,
-   "gp": 337
+   "l": 108,
+   "gp": 338
   },
   "Shanghai": {
    "off": -0.6663,
@@ -122,11 +122,11 @@
    "gp": 295
   },
   "Shandong": {
-   "off": -8.1532,
-   "dfn": 8.2986,
-   "w": 163,
+   "off": -7.4481,
+   "dfn": 8.0706,
+   "w": 164,
    "l": 138,
-   "gp": 301
+   "gp": 302
   },
   "Liaoning": {
    "off": -7.3008,
@@ -150,14 +150,9 @@
    "gp": 234
   }
  },
- "updated_from": 3005,
- "last_date": "2026-12-07",
+ "updated_from": 3006,
+ "last_date": "2026-12-08",
  "applied_on_last_date": [
-  "2026-12-07|Beijing Royal Fighters|Sichuan",
-  "2026-12-07|Fujian|Guangzhou",
-  "2026-12-07|Shanxi Zhongyu|Beijing",
-  "2026-12-07|Shenzhen|Zhejiang Chouzhou",
-  "2026-12-07|Tianjin|Shanghai",
-  "2026-12-07|Xinjiang|Qingdao"
+  "2026-12-08|Shandong|Zhejiang Guangsha"
  ]
 }
