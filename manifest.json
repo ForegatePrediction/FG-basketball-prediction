@@ -3,8 +3,8 @@
   "engine": "basketball",
   "channel": "github",
   "kind": "refresh",
-  "generation": "20261212T012005Z-95f6348797a8",
-  "created_at": "2026-12-12T01:20:05.595686+00:00",
+  "generation": "20261212T235302Z-9ffc670dc743",
+  "created_at": "2026-12-12T23:53:02.295715+00:00",
   "code_revision": "354766a646464620c9d6c5bdd43cfa67e5afbce8",
   "files": {
     "games/1/ratings.json": {
