@@ -1,6 +1,6 @@
 {
- "mu": 69.491,
- "hfa": 5.0736,
+ "mu": 69.4066,
+ "hfa": 5.0197,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -850,11 +850,11 @@
    "gp": 76
   },
   "Southern Jaguars": {
-   "off": -7.7035,
-   "dfn": 5.2014,
+   "off": -9.1283,
+   "dfn": 6.3941,
    "w": 37,
-   "l": 32,
-   "gp": 69
+   "l": 33,
+   "gp": 70
   },
   "Oklahoma State Cowgirls": {
    "off": 15.066,
@@ -1228,11 +1228,11 @@
    "gp": 64
   },
   "Missouri Tigers": {
-   "off": 6.1653,
-   "dfn": 0.582,
+   "off": 6.6103,
+   "dfn": 0.7326,
    "w": 30,
-   "l": 32,
-   "gp": 62
+   "l": 33,
+   "gp": 63
   },
   "Virginia Tech Hokies": {
    "off": 8.2747,
@@ -2243,11 +2243,11 @@
    "gp": 1
   },
   "Washington Huskies": {
-   "off": 10.5061,
-   "dfn": 15.0435,
-   "w": 49,
+   "off": 9.3134,
+   "dfn": 16.4683,
+   "w": 50,
    "l": 26,
-   "gp": 75
+   "gp": 76
   },
   "Seattle U Redhawks": {
    "off": -5.7321,
@@ -2278,11 +2278,11 @@
    "gp": 56
   },
   "Arkansas State Red Wolves": {
-   "off": 6.4383,
-   "dfn": 6.7128,
+   "off": 5.7712,
+   "dfn": 5.9301,
    "w": 44,
-   "l": 20,
-   "gp": 64
+   "l": 21,
+   "gp": 65
   },
   "Wofford Terriers": {
    "off": -2.0477,
@@ -2516,11 +2516,11 @@
    "gp": 54
   },
   "TCU Horned Frogs": {
-   "off": 13.4221,
-   "dfn": 19.1407,
-   "w": 73,
+   "off": 12.9038,
+   "dfn": 18.9479,
+   "w": 74,
    "l": 11,
-   "gp": 84
+   "gp": 85
   },
   "Houston Christian Huskies": {
    "off": -9.3003,
@@ -2845,11 +2845,11 @@
    "gp": 3
   },
   "UTSA Roadrunners": {
-   "off": -5.5738,
-   "dfn": 14.3502,
+   "off": -5.381,
+   "dfn": 14.8685,
    "w": 43,
-   "l": 22,
-   "gp": 65
+   "l": 23,
+   "gp": 66
   },
   "Tulsa Golden Hurricane": {
    "off": -0.7286,
@@ -2971,11 +2971,11 @@
    "gp": 2
   },
   "Illinois Fighting Illini": {
-   "off": 14.5277,
-   "dfn": 15.0725,
-   "w": 51,
+   "off": 14.3771,
+   "dfn": 14.6275,
+   "w": 52,
    "l": 20,
-   "gp": 71
+   "gp": 72
   },
   "Loyola Maryland Greyhounds": {
    "off": -11.3719,
@@ -3272,11 +3272,11 @@
    "gp": 1
   },
   "Texas Longhorns": {
-   "off": 23.1384,
-   "dfn": 22.8098,
-   "w": 77,
+   "off": 23.9211,
+   "dfn": 23.4769,
+   "w": 78,
    "l": 5,
-   "gp": 82
+   "gp": 83
   },
   "Clinton Golden Bears": {
    "off": -6.4742,
@@ -5393,13 +5393,12 @@
    "gp": 1
   }
  },
- "updated_from": 11625,
- "last_date": "2026-12-10",
+ "updated_from": 11629,
+ "last_date": "2026-12-11",
  "applied_on_last_date": [
-  "2026-12-10|Iowa Hawkeyes|Iowa State Cyclones",
-  "2026-12-10|Kentucky Wildcats|Louisville Cardinals",
-  "2026-12-10|Minnesota Golden Gophers|Northern Iowa Panthers",
-  "2026-12-10|Notre Dame Fighting Irish|UConn Huskies",
-  "2026-12-10|Oklahoma Sooners|SIU Edwardsville Cougars"
+  "2026-12-11|Illinois Fighting Illini|Missouri Tigers",
+  "2026-12-11|TCU Horned Frogs|UTSA Roadrunners",
+  "2026-12-11|Texas Longhorns|Arkansas State Red Wolves",
+  "2026-12-11|Washington Huskies|Southern Jaguars"
  ]
 }

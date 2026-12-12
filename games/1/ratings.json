@@ -1,6 +1,6 @@
 {
- "mu": 110.4102,
- "hfa": 1.4,
+ "mu": 110.368,
+ "hfa": 1.3668,
  "teams": {
   "Illawarra Hawks": {
    "off": -4.6086,
@@ -10,11 +10,11 @@
    "gp": 159
   },
   "Sydney Kings": {
-   "off": -5.2102,
-   "dfn": 10.571,
-   "w": 95,
+   "off": -5.8119,
+   "dfn": 11.2347,
+   "w": 96,
    "l": 64,
-   "gp": 159
+   "gp": 160
   },
   "South East Melbourne Phoenix": {
    "off": -2.8159,
@@ -38,11 +38,11 @@
    "gp": 165
   },
   "New Zealand Breakers": {
-   "off": -9.1774,
-   "dfn": 8.1713,
+   "off": -9.8411,
+   "dfn": 8.773,
    "w": 68,
-   "l": 87,
-   "gp": 155
+   "l": 88,
+   "gp": 156
   },
   "Perth Wildcats": {
    "off": -8.6995,
@@ -73,9 +73,9 @@
    "gp": 156
   }
  },
- "updated_from": 779,
- "last_date": "2026-12-10",
+ "updated_from": 780,
+ "last_date": "2026-12-11",
  "applied_on_last_date": [
-  "2026-12-10|Illawarra Hawks|Tasmania JackJumpers"
+  "2026-12-11|New Zealand Breakers|Sydney Kings"
  ]
 }

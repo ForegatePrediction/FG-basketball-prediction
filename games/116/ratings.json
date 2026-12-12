@@ -1,6 +1,6 @@
 {
- "mu": 77.9825,
- "hfa": 4.1026,
+ "mu": 77.8695,
+ "hfa": 4.0751,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -52,11 +52,11 @@
    "gp": 125
   },
   "Coppin State Eagles": {
-   "off": -8.5028,
-   "dfn": 1.9172,
-   "w": 22,
+   "off": -8.592,
+   "dfn": 2.5989,
+   "w": 23,
    "l": 93,
-   "gp": 115
+   "gp": 116
   },
   "James Madison Dukes": {
    "off": 1.1744,
@@ -80,11 +80,11 @@
    "gp": 136
   },
   "Howard Bison": {
-   "off": 4.0482,
-   "dfn": 6.5637,
+   "off": 2.9487,
+   "dfn": 6.2959,
    "w": 68,
-   "l": 60,
-   "gp": 128
+   "l": 61,
+   "gp": 129
   },
   "Michigan Wolverines": {
    "off": 15.1836,
@@ -178,11 +178,11 @@
    "gp": 140
   },
   "Merrimack Warriors": {
-   "off": -4.2825,
-   "dfn": 13.1841,
+   "off": -3.7778,
+   "dfn": 11.8054,
    "w": 77,
-   "l": 52,
-   "gp": 129
+   "l": 53,
+   "gp": 130
   },
   "Stanford Cardinal": {
    "off": 3.0549,
@@ -304,11 +304,11 @@
    "gp": 149
   },
   "Nicholls Colonels": {
-   "off": -1.0624,
-   "dfn": 5.9689,
+   "off": -1.8167,
+   "dfn": 5.2008,
    "w": 68,
-   "l": 55,
-   "gp": 123
+   "l": 56,
+   "gp": 124
   },
   "Arkansas Razorbacks": {
    "off": 13.6542,
@@ -374,11 +374,11 @@
    "gp": 140
   },
   "Idaho State Bengals": {
-   "off": -0.7619,
-   "dfn": 4.4924,
+   "off": -2.4526,
+   "dfn": 4.2538,
    "w": 49,
-   "l": 70,
-   "gp": 119
+   "l": 71,
+   "gp": 120
   },
   "Ball State Cardinals": {
    "off": -6.5083,
@@ -458,11 +458,11 @@
    "gp": 121
   },
   "Air Force Falcons": {
-   "off": -10.8991,
-   "dfn": 0.6714,
+   "off": -10.5781,
+   "dfn": 1.2921,
    "w": 28,
-   "l": 95,
-   "gp": 123
+   "l": 96,
+   "gp": 124
   },
   "Bradley Braves": {
    "off": 5.5139,
@@ -479,11 +479,11 @@
    "gp": 1
   },
   "Bryant Bulldogs": {
-   "off": -4.12,
-   "dfn": 4.7209,
+   "off": -4.3079,
+   "dfn": 4.448,
    "w": 67,
-   "l": 56,
-   "gp": 123
+   "l": 57,
+   "gp": 124
   },
   "Thomas College Terriers": {
    "off": -4.8583,
@@ -570,18 +570,18 @@
    "gp": 124
   },
   "Long Beach State Beach": {
-   "off": -0.0051,
-   "dfn": 1.5304,
+   "off": -0.7204,
+   "dfn": 1.7574,
    "w": 51,
-   "l": 74,
-   "gp": 125
+   "l": 75,
+   "gp": 126
   },
   "California Golden Bears": {
-   "off": 4.5126,
-   "dfn": 4.3869,
-   "w": 50,
+   "off": 4.4812,
+   "dfn": 4.6785,
+   "w": 51,
    "l": 78,
-   "gp": 128
+   "gp": 129
   },
   "UC Davis Aggies": {
    "off": -0.5998,
@@ -738,11 +738,11 @@
    "gp": 138
   },
   "St. Thomas Tommies": {
-   "off": 6.0585,
-   "dfn": 9.6958,
-   "w": 82,
+   "off": 6.1125,
+   "dfn": 9.284,
+   "w": 83,
    "l": 44,
-   "gp": 126
+   "gp": 127
   },
   "Davidson Wildcats": {
    "off": -1.9418,
@@ -787,11 +787,11 @@
    "gp": 122
   },
   "Delaware Blue Hens": {
-   "off": -2.7574,
-   "dfn": 4.0108,
-   "w": 59,
+   "off": -2.5083,
+   "dfn": 4.7807,
+   "w": 60,
    "l": 66,
-   "gp": 125
+   "gp": 126
   },
   "Wilmington (DE) Wildcats": {
    "off": -3.1917,
@@ -941,11 +941,11 @@
    "gp": 123
   },
   "Fordham Rams": {
-   "off": -4.7384,
-   "dfn": 10.5942,
-   "w": 62,
+   "off": -4.4655,
+   "dfn": 10.7821,
+   "w": 63,
    "l": 63,
-   "gp": 125
+   "gp": 126
   },
   "Dartmouth Big Green": {
    "off": 2.9785,
@@ -1137,11 +1137,11 @@
    "gp": 119
   },
   "Illinois State Redbirds": {
-   "off": 1.6016,
-   "dfn": 11.8464,
-   "w": 68,
+   "off": 1.3746,
+   "dfn": 12.5617,
+   "w": 69,
    "l": 62,
-   "gp": 130
+   "gp": 131
   },
   "Western Illinois Leathernecks": {
    "off": -7.9365,
@@ -1221,11 +1221,11 @@
    "gp": 109
   },
   "Iowa Hawkeyes": {
-   "off": 3.4583,
-   "dfn": 13.3038,
+   "off": 2.9999,
+   "dfn": 13.3136,
    "w": 74,
-   "l": 57,
-   "gp": 131
+   "l": 58,
+   "gp": 132
   },
   "Bethune-Cookman Wildcats": {
    "off": -2.8013,
@@ -1235,11 +1235,11 @@
    "gp": 122
   },
   "Iowa State Cyclones": {
-   "off": 8.7263,
-   "dfn": 16.4868,
-   "w": 98,
+   "off": 8.7165,
+   "dfn": 16.9452,
+   "w": 99,
    "l": 39,
-   "gp": 137
+   "gp": 138
   },
   "IU Indianapolis Jaguars": {
    "off": 4.8709,
@@ -1375,11 +1375,11 @@
    "gp": 5
   },
   "Loyola Chicago Ramblers": {
-   "off": -4.7488,
-   "dfn": 6.6502,
-   "w": 65,
+   "off": -4.481,
+   "dfn": 7.7497,
+   "w": 66,
    "l": 62,
-   "gp": 127
+   "gp": 128
   },
   "Fairleigh Dickinson Knights": {
    "off": -7.5629,
@@ -1445,11 +1445,11 @@
    "gp": 118
   },
   "McNeese Cowboys": {
-   "off": 4.8612,
-   "dfn": 12.9564,
-   "w": 92,
+   "off": 5.0444,
+   "dfn": 12.8416,
+   "w": 93,
    "l": 39,
-   "gp": 131
+   "gp": 132
   },
   "Champion Christian Tigers": {
    "off": -10.8967,
@@ -1494,11 +1494,11 @@
    "gp": 145
   },
   "Northern Arizona Lumberjacks": {
-   "off": -3.0466,
-   "dfn": 5.7323,
-   "w": 52,
+   "off": -2.8481,
+   "dfn": 5.9763,
+   "w": 53,
    "l": 74,
-   "gp": 126
+   "gp": 127
   },
   "Minnesota Golden Gophers": {
    "off": -2.6748,
@@ -1550,11 +1550,11 @@
    "gp": 134
   },
   "Austin Peay Governors": {
-   "off": 4.932,
-   "dfn": 4.4335,
-   "w": 61,
+   "off": 4.3113,
+   "dfn": 4.1125,
+   "w": 62,
    "l": 61,
-   "gp": 122
+   "gp": 123
   },
   "Nebraska Cornhuskers": {
    "off": 6.4319,
@@ -1578,11 +1578,11 @@
    "gp": 130
   },
   "Utah Tech Trailblazers": {
-   "off": 4.344,
-   "dfn": 5.0565,
-   "w": 49,
+   "off": 5.7108,
+   "dfn": 4.4291,
+   "w": 50,
    "l": 76,
-   "gp": 125
+   "gp": 126
   },
   "New Hampshire Wildcats": {
    "off": -4.3873,
@@ -1802,11 +1802,11 @@
    "gp": 122
   },
   "Maryland Eastern Shore Hawks": {
-   "off": -10.2003,
-   "dfn": 8.3017,
+   "off": -10.8307,
+   "dfn": 7.9703,
    "w": 42,
-   "l": 75,
-   "gp": 117
+   "l": 76,
+   "gp": 118
   },
   "Ole Miss Rebels": {
    "off": 4.4182,
@@ -1872,11 +1872,11 @@
    "gp": 122
   },
   "Rice Owls": {
-   "off": -0.5783,
-   "dfn": 5.163,
-   "w": 55,
+   "off": 0.1898,
+   "dfn": 5.9173,
+   "w": 56,
    "l": 68,
-   "gp": 123
+   "gp": 124
   },
   "Pittsburgh Panthers": {
    "off": -2.2213,
@@ -2012,11 +2012,11 @@
    "gp": 105
   },
   "SE Louisiana Lions": {
-   "off": -6.6531,
-   "dfn": 8.948,
+   "off": -6.9447,
+   "dfn": 8.9794,
    "w": 57,
-   "l": 62,
-   "gp": 119
+   "l": 63,
+   "gp": 120
   },
   "Loyola New Orleans Wolfpack": {
    "off": -3.1137,
@@ -2117,11 +2117,11 @@
    "gp": 133
   },
   "Cal State Fullerton Titans": {
-   "off": 3.6942,
-   "dfn": 1.9052,
-   "w": 53,
+   "off": 3.9328,
+   "dfn": 3.5959,
+   "w": 54,
    "l": 71,
-   "gp": 124
+   "gp": 125
   },
   "San Diego Toreros": {
    "off": -0.2141,
@@ -2208,11 +2208,11 @@
    "gp": 118
   },
   "Southern Miss Golden Eagles": {
-   "off": 1.3167,
-   "dfn": 6.5449,
+   "off": 1.4315,
+   "dfn": 6.3617,
    "w": 61,
-   "l": 62,
-   "gp": 123
+   "l": 63,
+   "gp": 124
   },
   "William Carey Crusaders": {
    "off": -7.059,
@@ -2488,11 +2488,11 @@
    "gp": 132
   },
   "UNC Asheville Bulldogs": {
-   "off": 0.0343,
-   "dfn": 6.7429,
+   "off": 0.4461,
+   "dfn": 6.6889,
    "w": 76,
-   "l": 46,
-   "gp": 122
+   "l": 47,
+   "gp": 123
   },
   "UCLA Bruins": {
    "off": 8.5909,
@@ -2635,11 +2635,11 @@
    "gp": 134
   },
   "Vermont Catamounts": {
-   "off": -3.53,
-   "dfn": 11.7782,
-   "w": 90,
+   "off": -2.1513,
+   "dfn": 11.2735,
+   "w": 91,
    "l": 40,
-   "gp": 130
+   "gp": 131
   },
   "Brown Bears": {
    "off": -3.455,
@@ -2663,11 +2663,11 @@
    "gp": 119
   },
   "Virginia Tech Hokies": {
-   "off": 3.8398,
-   "dfn": 6.1717,
-   "w": 65,
+   "off": 4.1712,
+   "dfn": 6.8021,
+   "w": 66,
    "l": 60,
-   "gp": 125
+   "gp": 126
   },
   "Delaware State Hornets": {
    "off": -12.4374,
@@ -2726,11 +2726,11 @@
    "gp": 129
   },
   "Mount St. Mary's Mountaineers": {
-   "off": -4.6095,
-   "dfn": 8.9559,
+   "off": -5.2912,
+   "dfn": 9.0451,
    "w": 63,
-   "l": 65,
-   "gp": 128
+   "l": 66,
+   "gp": 129
   },
   "Wichita State Shockers": {
    "off": 4.8448,
@@ -2747,11 +2747,11 @@
    "gp": 121
   },
   "William & Mary Tribe": {
-   "off": 7.9792,
-   "dfn": -0.6899,
+   "off": 7.2093,
+   "dfn": -0.939,
    "w": 56,
-   "l": 68,
-   "gp": 124
+   "l": 69,
+   "gp": 125
   },
   "Navy Midshipmen": {
    "off": -0.2318,
@@ -2978,11 +2978,11 @@
    "gp": 136
   },
   "Bellarmine Knights": {
-   "off": 2.3253,
-   "dfn": 0.2512,
-   "w": 37,
+   "off": 2.0633,
+   "dfn": 2.1665,
+   "w": 38,
    "l": 81,
-   "gp": 118
+   "gp": 119
   },
   "Marist Red Foxes": {
    "off": -6.2349,
@@ -4518,11 +4518,11 @@
    "gp": 1
   },
   "Spalding Pelicans": {
-   "off": -1.7995,
-   "dfn": 0.0027,
+   "off": -3.7148,
+   "dfn": 0.2647,
    "w": 0,
-   "l": 2,
-   "gp": 2
+   "l": 3,
+   "gp": 3
   },
   "Cal State East Bay Pioneers": {
    "off": 0.3599,
@@ -6261,11 +6261,11 @@
    "gp": 1
   },
   "Justice Lions": {
-   "off": -4.2135,
-   "dfn": -1.0724,
+   "off": -3.5861,
+   "dfn": -2.4392,
    "w": 0,
-   "l": 4,
-   "gp": 4
+   "l": 5,
+   "gp": 5
   },
   "Nazareth Golden Flyers": {
    "off": -0.2144,
@@ -7085,14 +7085,34 @@
    "w": 0,
    "l": 1,
    "gp": 1
+  },
+  "Nelson American Indian Warriors": {
+   "off": -0.244,
+   "dfn": -0.1985,
+   "w": 0,
+   "l": 1,
+   "gp": 1
   }
  },
- "updated_from": 23834,
- "last_date": "2026-12-10",
+ "updated_from": 23851,
+ "last_date": "2026-12-11",
  "applied_on_last_date": [
-  "2026-12-10|BYU Cougars|Utah State Aggies",
-  "2026-12-10|Maryland Terrapins|Michigan State Spartans",
-  "2026-12-10|Portland Pilots|Lamar Cardinals",
-  "2026-12-10|VMI Keydets|Bluefield Ramblin' Rams"
+  "2026-12-11|Austin Peay Governors|Air Force Falcons",
+  "2026-12-11|Bellarmine Knights|Spalding Pelicans",
+  "2026-12-11|California Golden Bears|SE Louisiana Lions",
+  "2026-12-11|Coppin State Eagles|Mount St. Mary's Mountaineers",
+  "2026-12-11|Delaware Blue Hens|William & Mary Tribe",
+  "2026-12-11|Fordham Rams|Bryant Bulldogs",
+  "2026-12-11|Howard Bison|Loyola Chicago Ramblers",
+  "2026-12-11|Idaho State Bengals|Cal State Fullerton Titans",
+  "2026-12-11|Illinois State Redbirds|Long Beach State Beach",
+  "2026-12-11|Iowa Hawkeyes|Iowa State Cyclones",
+  "2026-12-11|McNeese Cowboys|Southern Miss Golden Eagles",
+  "2026-12-11|Merrimack Warriors|Vermont Catamounts",
+  "2026-12-11|Northern Arizona Lumberjacks|Nelson American Indian Warriors",
+  "2026-12-11|Rice Owls|Nicholls Colonels",
+  "2026-12-11|St. Thomas Tommies|UNC Asheville Bulldogs",
+  "2026-12-11|Utah Tech Trailblazers|Justice Lions",
+  "2026-12-11|Virginia Tech Hokies|Maryland Eastern Shore Hawks"
  ]
 }
