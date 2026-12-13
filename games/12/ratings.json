@@ -1,13 +1,13 @@
 {
- "mu": 111.3971,
- "hfa": 0.8594,
+ "mu": 111.3559,
+ "hfa": 0.8793,
  "teams": {
   "Boston Celtics": {
-   "off": -0.1126,
-   "dfn": 9.8184,
-   "w": 306,
+   "off": -0.8077,
+   "dfn": 11.1603,
+   "w": 307,
    "l": 124,
-   "gp": 430
+   "gp": 431
   },
   "Charlotte Hornets": {
    "off": -6.43,
@@ -38,25 +38,25 @@
    "gp": 384
   },
   "San Antonio Spurs": {
-   "off": 4.7857,
-   "dfn": 6.5584,
+   "off": 3.4438,
+   "dfn": 7.2535,
    "w": 184,
-   "l": 216,
-   "gp": 400
+   "l": 217,
+   "gp": 401
   },
   "Milwaukee Bucks": {
-   "off": 0.192,
-   "dfn": -5.5729,
+   "off": -0.1,
+   "dfn": -6.6658,
    "w": 205,
-   "l": 187,
-   "gp": 392
+   "l": 188,
+   "gp": 393
   },
   "Memphis Grizzlies": {
-   "off": 0.0578,
-   "dfn": 3.6544,
-   "w": 182,
+   "off": 1.1507,
+   "dfn": 3.9464,
+   "w": 183,
    "l": 206,
-   "gp": 388
+   "gp": 389
   },
   "Toronto Raptors": {
    "off": 2.6146,
@@ -374,21 +374,10 @@
    "gp": 1
   }
  },
- "updated_from": 5979,
- "last_date": "2026-12-11",
+ "updated_from": 5981,
+ "last_date": "2026-12-12",
  "applied_on_last_date": [
-  "2026-12-11|Brooklyn Nets|New Orleans Pelicans",
-  "2026-12-11|Charlotte Hornets|New York Knicks",
-  "2026-12-11|Dallas Mavericks|Portland Trail Blazers",
-  "2026-12-11|Golden State Warriors|Denver Nuggets",
-  "2026-12-11|LA Clippers|Houston Rockets",
-  "2026-12-11|Los Angeles Lakers|Utah Jazz",
-  "2026-12-11|Miami Heat|Cleveland Cavaliers",
-  "2026-12-11|Milwaukee Bucks|Toronto Raptors",
-  "2026-12-11|Orlando Magic|Chicago Bulls",
-  "2026-12-11|Philadelphia 76ers|Detroit Pistons",
-  "2026-12-11|Phoenix Suns|Oklahoma City Thunder",
-  "2026-12-11|Sacramento Kings|Minnesota Timberwolves",
-  "2026-12-11|Washington Wizards|Indiana Pacers"
+  "2026-12-12|Boston Celtics|San Antonio Spurs",
+  "2026-12-12|Memphis Grizzlies|Milwaukee Bucks"
  ]
 }

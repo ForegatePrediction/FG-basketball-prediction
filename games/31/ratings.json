@@ -1,6 +1,6 @@
 {
- "mu": 106.7966,
- "hfa": 2.5646,
+ "mu": 106.8573,
+ "hfa": 2.6018,
  "teams": {
   "Guangdong": {
    "off": -8.9381,
@@ -10,11 +10,11 @@
    "gp": 321
   },
   "Zhejiang Chouzhou": {
-   "off": -13.5062,
-   "dfn": 19.4034,
-   "w": 224,
+   "off": -12.3905,
+   "dfn": 18.4889,
+   "w": 225,
    "l": 93,
-   "gp": 317
+   "gp": 318
   },
   "Jiangsu Dragons": {
    "off": -16.7489,
@@ -38,18 +38,18 @@
    "gp": 1
   },
   "Beijing": {
-   "off": -2.4201,
-   "dfn": 16.9483,
-   "w": 192,
+   "off": -3.1717,
+   "dfn": 16.653,
+   "w": 193,
    "l": 124,
-   "gp": 316
+   "gp": 317
   },
   "Fujian": {
-   "off": -5.0964,
-   "dfn": 4.9997,
+   "off": -5.2303,
+   "dfn": 4.6201,
    "w": 83,
-   "l": 202,
-   "gp": 285
+   "l": 203,
+   "gp": 286
   },
   "Shanxi Zhongyu": {
    "off": -2.7537,
@@ -73,11 +73,11 @@
    "gp": 306
   },
   "Jilin": {
-   "off": -11.6358,
-   "dfn": 6.453,
-   "w": 125,
+   "off": -11.2562,
+   "dfn": 6.5869,
+   "w": 126,
    "l": 169,
-   "gp": 294
+   "gp": 295
   },
   "Nanjing Tongxi": {
    "off": -7.1256,
@@ -129,18 +129,18 @@
    "gp": 303
   },
   "Liaoning": {
-   "off": -7.6284,
-   "dfn": 9.4239,
+   "off": -6.7139,
+   "dfn": 8.3082,
    "w": 251,
-   "l": 83,
-   "gp": 334
+   "l": 84,
+   "gp": 335
   },
   "Tianjin": {
-   "off": -3.7693,
-   "dfn": 2.415,
+   "off": -3.474,
+   "dfn": 3.1666,
    "w": 92,
-   "l": 197,
-   "gp": 289
+   "l": 198,
+   "gp": 290
   },
   "Ningbo Rockets": {
    "off": -15.8882,
@@ -150,15 +150,11 @@
    "gp": 236
   }
  },
- "updated_from": 3022,
- "last_date": "2026-12-11",
+ "updated_from": 3025,
+ "last_date": "2026-12-12",
  "applied_on_last_date": [
-  "2026-12-11|Guangdong|Xinjiang",
-  "2026-12-11|Guangzhou|Qingdao",
-  "2026-12-11|Nanjing Tongxi|Shanxi Zhongyu",
-  "2026-12-11|Ningbo Rockets|Jiangsu Dragons",
-  "2026-12-11|Shandong|Shanghai",
-  "2026-12-11|Sichuan|Shenzhen",
-  "2026-12-11|Zhejiang Guangsha|Beijing Royal Fighters"
+  "2026-12-12|Beijing|Tianjin",
+  "2026-12-12|Jilin|Fujian",
+  "2026-12-12|Zhejiang Chouzhou|Liaoning"
  ]
 }

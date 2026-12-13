@@ -1,6 +1,6 @@
 {
- "mu": 69.4066,
- "hfa": 5.0197,
+ "mu": 69.5736,
+ "hfa": 5.0882,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -472,11 +472,11 @@
    "gp": 63
   },
   "Cal State Bakersfield Roadrunners": {
-   "off": -7.6485,
-   "dfn": -1.3377,
+   "off": -7.66,
+   "dfn": -0.8814,
    "w": 9,
-   "l": 47,
-   "gp": 56
+   "l": 48,
+   "gp": 57
   },
   "Hampton Lady Pirates": {
    "off": -6.2479,
@@ -717,11 +717,11 @@
    "gp": 1
   },
   "Nebraska Cornhuskers": {
-   "off": 12.295,
-   "dfn": 12.532,
-   "w": 47,
+   "off": 12.9367,
+   "dfn": 12.8157,
+   "w": 48,
    "l": 24,
-   "gp": 71
+   "gp": 72
   },
   "Omaha Mavericks": {
    "off": -12.3394,
@@ -843,11 +843,11 @@
    "gp": 57
   },
   "Oklahoma Sooners": {
-   "off": 23.4721,
-   "dfn": 10.1883,
-   "w": 61,
+   "off": 23.7078,
+   "dfn": 9.2469,
+   "w": 62,
    "l": 15,
-   "gp": 76
+   "gp": 77
   },
   "Southern Jaguars": {
    "off": -9.1283,
@@ -857,11 +857,11 @@
    "gp": 70
   },
   "Oklahoma State Cowgirls": {
-   "off": 15.066,
-   "dfn": 9.8521,
+   "off": 16.0074,
+   "dfn": 9.6164,
    "w": 55,
-   "l": 18,
-   "gp": 73
+   "l": 19,
+   "gp": 74
   },
   "Arkansas-Pine Bluff Golden Lions": {
    "off": -7.1239,
@@ -997,11 +997,11 @@
    "gp": 3
   },
   "South Carolina State Lady Bulldogs": {
-   "off": -16.2464,
-   "dfn": -3.8733,
+   "off": -16.354,
+   "dfn": -4.4916,
    "w": 7,
-   "l": 51,
-   "gp": 58
+   "l": 52,
+   "gp": 59
   },
   "Furman Paladins": {
    "off": 1.4125,
@@ -1109,11 +1109,11 @@
    "gp": 3
   },
   "UCLA Bruins": {
-   "off": 16.5979,
-   "dfn": 21.6979,
-   "w": 76,
+   "off": 16.1416,
+   "dfn": 21.7094,
+   "w": 77,
    "l": 4,
-   "gp": 80
+   "gp": 81
   },
   "Louisville Cardinals": {
    "off": 17.3867,
@@ -1158,11 +1158,11 @@
    "gp": 73
   },
   "Ole Miss Rebels": {
-   "off": 11.3186,
-   "dfn": 15.4318,
-   "w": 52,
+   "off": 11.9369,
+   "dfn": 15.5394,
+   "w": 53,
    "l": 24,
-   "gp": 76
+   "gp": 77
   },
   "UTEP Miners": {
    "off": 1.3455,
@@ -1767,11 +1767,11 @@
    "gp": 61
   },
   "Minnesota Golden Gophers": {
-   "off": 10.0991,
-   "dfn": 16.7585,
-   "w": 59,
+   "off": 10.7819,
+   "dfn": 16.4878,
+   "w": 60,
    "l": 19,
-   "gp": 78
+   "gp": 79
   },
   "Central Connecticut Blue Devils": {
    "off": -12.9957,
@@ -1809,11 +1809,11 @@
    "gp": 58
   },
   "Northern Colorado Bears": {
-   "off": -2.3433,
-   "dfn": 8.9091,
+   "off": -1.9082,
+   "dfn": 8.9122,
    "w": 33,
-   "l": 27,
-   "gp": 60
+   "l": 28,
+   "gp": 61
   },
   "Concordia (NE) Bulldogs": {
    "off": -1.8798,
@@ -1991,18 +1991,18 @@
    "gp": 58
   },
   "South Carolina Gamecocks": {
-   "off": 26.198,
-   "dfn": 20.0572,
-   "w": 76,
+   "off": 27.5869,
+   "dfn": 19.9602,
+   "w": 77,
    "l": 8,
-   "gp": 84
+   "gp": 85
   },
   "Michigan Wolverines": {
-   "off": 23.2626,
-   "dfn": 19.1223,
-   "w": 57,
+   "off": 24.0606,
+   "dfn": 20.4555,
+   "w": 58,
    "l": 17,
-   "gp": 74
+   "gp": 75
   },
   "Southern Indiana Screaming Eagles": {
    "off": 1.2969,
@@ -2047,11 +2047,11 @@
    "gp": 68
   },
   "Tennessee Lady Volunteers": {
-   "off": 15.3198,
-   "dfn": 6.0976,
+   "off": 16.2138,
+   "dfn": 6.2354,
    "w": 39,
-   "l": 24,
-   "gp": 63
+   "l": 25,
+   "gp": 64
   },
   "Samford Bulldogs": {
    "off": -2.7214,
@@ -2075,11 +2075,11 @@
    "gp": 2
   },
   "Texas A&M Aggies": {
-   "off": -0.1605,
-   "dfn": 9.3973,
+   "off": -0.4442,
+   "dfn": 8.7556,
    "w": 24,
-   "l": 30,
-   "gp": 54
+   "l": 31,
+   "gp": 55
   },
   "Texas A&M-Corpus Christi Islanders": {
    "off": -10.0319,
@@ -2166,11 +2166,11 @@
    "gp": 55
   },
   "Maryland Terrapins": {
-   "off": 17.9158,
-   "dfn": 12.9691,
+   "off": 16.5826,
+   "dfn": 12.1711,
    "w": 55,
-   "l": 19,
-   "gp": 74
+   "l": 20,
+   "gp": 75
   },
   "UNLV Lady Rebels": {
    "off": 5.9444,
@@ -2208,11 +2208,11 @@
    "gp": 61
   },
   "Kansas City Roos": {
-   "off": -3.1417,
-   "dfn": -0.1793,
+   "off": -2.871,
+   "dfn": -0.8621,
    "w": 17,
-   "l": 41,
-   "gp": 58
+   "l": 42,
+   "gp": 59
   },
   "Virginia Cavaliers": {
    "off": 8.9582,
@@ -2243,11 +2243,11 @@
    "gp": 1
   },
   "Washington Huskies": {
-   "off": 9.3134,
-   "dfn": 16.4683,
-   "w": 50,
+   "off": 9.3103,
+   "dfn": 16.0332,
+   "w": 51,
    "l": 26,
-   "gp": 76
+   "gp": 77
   },
   "Seattle U Redhawks": {
    "off": -5.7321,
@@ -2285,11 +2285,11 @@
    "gp": 65
   },
   "Wofford Terriers": {
-   "off": -2.0477,
-   "dfn": 7.8967,
+   "off": -1.9507,
+   "dfn": 6.5078,
    "w": 29,
-   "l": 26,
-   "gp": 55
+   "l": 27,
+   "gp": 56
   },
   "Newberry Wolves": {
    "off": -6.5977,
@@ -2579,11 +2579,11 @@
    "gp": 64
   },
   "West Virginia Mountaineers": {
-   "off": 11.4414,
-   "dfn": 16.0405,
-   "w": 62,
+   "off": 12.0498,
+   "dfn": 16.3078,
+   "w": 63,
    "l": 14,
-   "gp": 76
+   "gp": 77
   },
   "Towson Tigers": {
    "off": -1.3286,
@@ -3083,11 +3083,11 @@
    "gp": 61
   },
   "UConn Huskies": {
-   "off": 19.7634,
-   "dfn": 21.7426,
-   "w": 77,
+   "off": 19.6256,
+   "dfn": 20.8486,
+   "w": 78,
    "l": 7,
-   "gp": 84
+   "gp": 85
   },
   "Arlington Baptist Patriots": {
    "off": -7.5497,
@@ -3286,11 +3286,11 @@
    "gp": 4
   },
   "Villanova Wildcats": {
-   "off": 6.8461,
-   "dfn": 10.1297,
+   "off": 6.5788,
+   "dfn": 9.5213,
    "w": 45,
-   "l": 24,
-   "gp": 69
+   "l": 25,
+   "gp": 70
   },
   "Paine Lions": {
    "off": -2.7642,
@@ -5393,12 +5393,18 @@
    "gp": 1
   }
  },
- "updated_from": 11629,
- "last_date": "2026-12-11",
+ "updated_from": 11639,
+ "last_date": "2026-12-12",
  "applied_on_last_date": [
-  "2026-12-11|Illinois Fighting Illini|Missouri Tigers",
-  "2026-12-11|TCU Horned Frogs|UTSA Roadrunners",
-  "2026-12-11|Texas Longhorns|Arkansas State Red Wolves",
-  "2026-12-11|Washington Huskies|Southern Jaguars"
+  "2026-12-12|Maryland Terrapins|Michigan Wolverines",
+  "2026-12-12|Minnesota Golden Gophers|Kansas City Roos",
+  "2026-12-12|Nebraska Cornhuskers|Texas A&M Aggies",
+  "2026-12-12|Oklahoma Sooners|Oklahoma State Cowgirls",
+  "2026-12-12|Ole Miss Rebels|South Carolina State Lady Bulldogs",
+  "2026-12-12|South Carolina Gamecocks|Wofford Terriers",
+  "2026-12-12|UCLA Bruins|Cal State Bakersfield Roadrunners",
+  "2026-12-12|UConn Huskies|Tennessee Lady Volunteers",
+  "2026-12-12|Villanova Wildcats|West Virginia Mountaineers",
+  "2026-12-12|Washington Huskies|Northern Colorado Bears"
  ]
 }
