@@ -1,6 +1,6 @@
 {
- "mu": 69.5736,
- "hfa": 5.0882,
+ "mu": 69.542,
+ "hfa": 5.252,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.531,
@@ -31,11 +31,11 @@
    "gp": 2
   },
   "Akron Zips": {
-   "off": -0.0122,
-   "dfn": -5.5903,
-   "w": 17,
+   "off": -0.2726,
+   "dfn": -4.3493,
+   "w": 18,
    "l": 45,
-   "gp": 62
+   "gp": 63
   },
   "Georgia State Panthers": {
    "off": -0.8735,
@@ -45,11 +45,11 @@
    "gp": 61
   },
   "Alabama Crimson Tide": {
-   "off": 7.7252,
-   "dfn": 13.4347,
-   "w": 48,
+   "off": 7.4136,
+   "dfn": 13.1054,
+   "w": 49,
    "l": 18,
-   "gp": 66
+   "gp": 67
   },
   "LSU New Orleans Privateers": {
    "off": -4.65,
@@ -199,11 +199,11 @@
    "gp": 67
   },
   "Campbell Fighting Camels": {
-   "off": -7.7668,
-   "dfn": 11.777,
+   "off": -7.6369,
+   "dfn": 10.1666,
    "w": 41,
-   "l": 26,
-   "gp": 67
+   "l": 27,
+   "gp": 68
   },
   "Mount Olive Trojans": {
    "off": -5.8376,
@@ -304,11 +304,11 @@
    "gp": 56
   },
   "Georgian Court Lions": {
-   "off": -8.5242,
-   "dfn": 0.3427,
+   "off": -9.5882,
+   "dfn": -0.4468,
    "w": 0,
-   "l": 5,
-   "gp": 5
+   "l": 6,
+   "gp": 6
   },
   "Duke Blue Devils": {
    "off": 12.3515,
@@ -367,11 +367,11 @@
    "gp": 63
   },
   "Florida A&M Rattlers": {
-   "off": -7.0067,
-   "dfn": -1.6201,
-   "w": 16,
+   "off": -6.3896,
+   "dfn": -1.3099,
+   "w": 17,
    "l": 40,
-   "gp": 56
+   "gp": 57
   },
   "Howard Bison": {
    "off": -0.2468,
@@ -437,11 +437,11 @@
    "gp": 59
   },
   "Georgia Lady Bulldogs": {
-   "off": 6.5416,
-   "dfn": 11.1125,
-   "w": 34,
+   "off": 6.9142,
+   "dfn": 10.8782,
+   "w": 35,
    "l": 28,
-   "gp": 62
+   "gp": 63
   },
   "North Carolina Central Eagles": {
    "off": -5.2657,
@@ -535,11 +535,11 @@
    "gp": 68
   },
   "Kentucky Wildcats": {
-   "off": 12.7766,
-   "dfn": 20.7882,
-   "w": 55,
+   "off": 12.6681,
+   "dfn": 21.5615,
+   "w": 56,
    "l": 18,
-   "gp": 73
+   "gp": 74
   },
   "South Carolina Upstate Spartans": {
    "off": -11.042,
@@ -675,11 +675,11 @@
    "gp": 56
   },
   "Miami Hurricanes": {
-   "off": 3.886,
-   "dfn": 7.7231,
+   "off": 4.2534,
+   "dfn": 8.1542,
    "w": 32,
-   "l": 30,
-   "gp": 62
+   "l": 31,
+   "gp": 63
   },
   "Stetson Hatters": {
    "off": 0.5687,
@@ -829,11 +829,11 @@
    "gp": 61
   },
   "Notre Dame Fighting Irish": {
-   "off": 17.8641,
-   "dfn": 13.4502,
-   "w": 60,
+   "off": 18.7537,
+   "dfn": 13.4252,
+   "w": 61,
    "l": 15,
-   "gp": 75
+   "gp": 76
   },
   "Mercyhurst Lakers": {
    "off": -2.6905,
@@ -850,11 +850,11 @@
    "gp": 77
   },
   "Southern Jaguars": {
-   "off": -9.1283,
-   "dfn": 6.3941,
+   "off": -8.8865,
+   "dfn": 6.5814,
    "w": 37,
-   "l": 33,
-   "gp": 70
+   "l": 34,
+   "gp": 71
   },
   "Oklahoma State Cowgirls": {
    "off": 16.0074,
@@ -899,11 +899,11 @@
    "gp": 3
   },
   "Penn State Lady Lions": {
-   "off": 8.4446,
-   "dfn": -5.4904,
+   "off": 7.4785,
+   "dfn": -3.8605,
    "w": 21,
-   "l": 35,
-   "gp": 56
+   "l": 36,
+   "gp": 57
   },
   "Bucknell Bison": {
    "off": -12.6619,
@@ -997,11 +997,11 @@
    "gp": 3
   },
   "South Carolina State Lady Bulldogs": {
-   "off": -16.354,
-   "dfn": -4.4916,
+   "off": -16.1197,
+   "dfn": -4.8642,
    "w": 7,
-   "l": 52,
-   "gp": 59
+   "l": 53,
+   "gp": 60
   },
   "Furman Paladins": {
    "off": 1.4125,
@@ -1032,11 +1032,11 @@
    "gp": 64
   },
   "Bethune-Cookman Wildcats": {
-   "off": -12.1774,
-   "dfn": 1.5348,
+   "off": -11.9579,
+   "dfn": 1.7108,
    "w": 15,
-   "l": 43,
-   "gp": 58
+   "l": 44,
+   "gp": 59
   },
   "St. John's Red Storm": {
    "off": -4.5136,
@@ -1116,11 +1116,11 @@
    "gp": 81
   },
   "Louisville Cardinals": {
-   "off": 17.3867,
-   "dfn": 18.5048,
-   "w": 59,
+   "off": 16.9556,
+   "dfn": 18.1374,
+   "w": 60,
    "l": 20,
-   "gp": 79
+   "gp": 80
   },
   "UL Monroe Warhawks": {
    "off": 0.2871,
@@ -1151,11 +1151,11 @@
    "gp": 2
   },
   "USC Trojans": {
-   "off": 18.5417,
-   "dfn": 14.9101,
-   "w": 56,
+   "off": 18.7351,
+   "dfn": 15.3144,
+   "w": 57,
    "l": 17,
-   "gp": 73
+   "gp": 74
   },
   "Ole Miss Rebels": {
    "off": 11.9369,
@@ -1235,11 +1235,11 @@
    "gp": 63
   },
   "Virginia Tech Hokies": {
-   "off": 8.2747,
-   "dfn": 9.9398,
-   "w": 41,
+   "off": 9.8851,
+   "dfn": 9.8099,
+   "w": 42,
    "l": 23,
-   "gp": 64
+   "gp": 65
   },
   "UNC Wilmington Seahawks": {
    "off": -7.9711,
@@ -1368,11 +1368,11 @@
    "gp": 60
   },
   "Southern Illinois Salukis": {
-   "off": -5.2624,
-   "dfn": -1.3307,
-   "w": 14,
+   "off": -5.2747,
+   "dfn": -0.4195,
+   "w": 15,
    "l": 43,
-   "gp": 57
+   "gp": 58
   },
   "Boise State Broncos": {
    "off": 1.1267,
@@ -1389,11 +1389,11 @@
    "gp": 2
   },
   "Bowling Green Falcons": {
-   "off": 1.5494,
-   "dfn": 4.224,
+   "off": 1.5744,
+   "dfn": 3.3344,
    "w": 33,
-   "l": 26,
-   "gp": 59
+   "l": 27,
+   "gp": 60
   },
   "Southern Miss Lady Eagles": {
    "off": 2.654,
@@ -1466,11 +1466,11 @@
    "gp": 64
   },
   "Stony Brook Seawolves": {
-   "off": -8.5792,
-   "dfn": 9.2934,
-   "w": 29,
+   "off": -7.7897,
+   "dfn": 10.3574,
+   "w": 30,
    "l": 33,
-   "gp": 62
+   "gp": 63
   },
   "Coppin State Eagles": {
    "off": -9.8387,
@@ -1529,11 +1529,11 @@
    "gp": 1
   },
   "Florida Gators": {
-   "off": 6.7049,
-   "dfn": 9.0404,
-   "w": 37,
+   "off": 6.5289,
+   "dfn": 8.8209,
+   "w": 38,
    "l": 31,
-   "gp": 68
+   "gp": 69
   },
   "Florida Atlantic Owls": {
    "off": -4.8159,
@@ -1578,11 +1578,11 @@
    "gp": 59
   },
   "West Georgia Wolves": {
-   "off": 4.3976,
-   "dfn": -1.7305,
+   "off": 4.7269,
+   "dfn": -1.4189,
    "w": 29,
-   "l": 29,
-   "gp": 58
+   "l": 30,
+   "gp": 59
   },
   "Grambling Lady Tigers": {
    "off": -4.6817,
@@ -1634,11 +1634,11 @@
    "gp": 59
   },
   "Evansville Purple Aces": {
-   "off": -0.2515,
-   "dfn": -3.9935,
+   "off": -1.1321,
+   "dfn": -3.8731,
    "w": 17,
-   "l": 50,
-   "gp": 67
+   "l": 51,
+   "gp": 68
   },
   "Idaho State Bengals": {
    "off": -1.8047,
@@ -1711,11 +1711,11 @@
    "gp": 67
   },
   "LSU Tigers": {
-   "off": 31.972,
-   "dfn": 20.5928,
-   "w": 70,
+   "off": 31.5872,
+   "dfn": 20.7451,
+   "w": 71,
    "l": 10,
-   "gp": 80
+   "gp": 81
   },
   "Eastern Kentucky Colonels": {
    "off": 2.5004,
@@ -1823,11 +1823,11 @@
    "gp": 1
   },
   "Ohio Bobcats": {
-   "off": 5.2743,
-   "dfn": -0.673,
+   "off": 4.3631,
+   "dfn": -0.6607,
    "w": 22,
-   "l": 36,
-   "gp": 58
+   "l": 37,
+   "gp": 59
   },
   "Georgia Southern Eagles": {
    "off": 2.6376,
@@ -1837,18 +1837,18 @@
    "gp": 63
   },
   "Ohio State Buckeyes": {
-   "off": 14.4395,
-   "dfn": 14.7387,
-   "w": 62,
+   "off": 15.88,
+   "dfn": 13.4611,
+   "w": 63,
    "l": 15,
-   "gp": 77
+   "gp": 78
   },
   "Cleveland State Vikings": {
-   "off": 1.493,
-   "dfn": 7.4484,
+   "off": 0.252,
+   "dfn": 7.7088,
    "w": 51,
-   "l": 20,
-   "gp": 71
+   "l": 21,
+   "gp": 72
   },
   "Oregon Ducks": {
    "off": 8.363,
@@ -1886,11 +1886,11 @@
    "gp": 60
   },
   "Canisius Golden Griffins": {
-   "off": -13.07,
-   "dfn": 0.0557,
+   "off": -11.7924,
+   "dfn": -1.3848,
    "w": 13,
-   "l": 42,
-   "gp": 55
+   "l": 43,
+   "gp": 56
   },
   "Providence Friars": {
    "off": -5.653,
@@ -2026,11 +2026,11 @@
    "gp": 64
   },
   "Le Moyne Dolphins": {
-   "off": -11.9131,
-   "dfn": -0.5071,
+   "off": -12.6864,
+   "dfn": -0.3986,
    "w": 18,
-   "l": 43,
-   "gp": 61
+   "l": 44,
+   "gp": 62
   },
   "Temple Owls": {
    "off": 1.4723,
@@ -2166,11 +2166,11 @@
    "gp": 55
   },
   "Maryland Terrapins": {
-   "off": 16.5826,
-   "dfn": 12.1711,
-   "w": 55,
+   "off": 17.4667,
+   "dfn": 13.3097,
+   "w": 56,
    "l": 20,
-   "gp": 75
+   "gp": 76
   },
   "UNLV Lady Rebels": {
    "off": 5.9444,
@@ -2418,18 +2418,18 @@
    "gp": 60
   },
   "Houston Cougars": {
-   "off": -2.5307,
-   "dfn": 1.1326,
+   "off": -2.683,
+   "dfn": 1.5174,
    "w": 12,
-   "l": 46,
-   "gp": 58
+   "l": 47,
+   "gp": 59
   },
   "UT Rio Grande Valley Vaqueros": {
-   "off": -1.0156,
-   "dfn": 5.4246,
+   "off": -0.6572,
+   "dfn": 4.8906,
    "w": 33,
-   "l": 29,
-   "gp": 62
+   "l": 30,
+   "gp": 63
   },
   "Jacksonville Dolphins": {
    "off": 5.5414,
@@ -2516,11 +2516,11 @@
    "gp": 54
   },
   "TCU Horned Frogs": {
-   "off": 12.9038,
-   "dfn": 18.9479,
-   "w": 74,
+   "off": 11.2739,
+   "dfn": 19.914,
+   "w": 75,
    "l": 11,
-   "gp": 85
+   "gp": 86
   },
   "Houston Christian Huskies": {
    "off": -9.3003,
@@ -2656,11 +2656,11 @@
    "gp": 3
   },
   "Iowa Hawkeyes": {
-   "off": 11.9183,
-   "dfn": 18.4245,
-   "w": 59,
+   "off": 11.731,
+   "dfn": 18.1827,
+   "w": 60,
    "l": 17,
-   "gp": 76
+   "gp": 77
   },
   "Kansas Jayhawks": {
    "off": 6.3286,
@@ -2971,11 +2971,11 @@
    "gp": 2
   },
   "Illinois Fighting Illini": {
-   "off": 14.3771,
-   "dfn": 14.6275,
-   "w": 52,
+   "off": 14.2567,
+   "dfn": 15.5081,
+   "w": 53,
    "l": 20,
-   "gp": 72
+   "gp": 73
   },
   "Loyola Maryland Greyhounds": {
    "off": -11.3719,
@@ -3048,11 +3048,11 @@
    "gp": 65
   },
   "Mount St. Mary's Mountaineers": {
-   "off": -8.3447,
-   "dfn": 0.8147,
+   "off": -9.4833,
+   "dfn": -0.0694,
    "w": 27,
-   "l": 31,
-   "gp": 58
+   "l": 32,
+   "gp": 59
   },
   "Crown Storm": {
    "off": -5.2967,
@@ -3097,11 +3097,11 @@
    "gp": 4
   },
   "Youngstown State Penguins": {
-   "off": -1.9008,
-   "dfn": 11.4236,
+   "off": -2.3051,
+   "dfn": 11.2302,
    "w": 36,
-   "l": 26,
-   "gp": 62
+   "l": 27,
+   "gp": 63
   },
   "Lake Erie Storm": {
    "off": -2.6903,
@@ -3272,11 +3272,11 @@
    "gp": 1
   },
   "Texas Longhorns": {
-   "off": 23.9211,
-   "dfn": 23.4769,
-   "w": 78,
+   "off": 24.4551,
+   "dfn": 23.1185,
+   "w": 79,
    "l": 5,
-   "gp": 83
+   "gp": 84
   },
   "Clinton Golden Bears": {
    "off": -6.4742,
@@ -5391,20 +5391,24 @@
    "w": 0,
    "l": 1,
    "gp": 1
+  },
+  "Mobile Rams": {
+   "off": -0.3102,
+   "dfn": -0.6171,
+   "w": 0,
+   "l": 1,
+   "gp": 1
   }
  },
- "updated_from": 11639,
- "last_date": "2026-12-12",
+ "updated_from": 11658,
+ "last_date": "2026-12-14",
  "applied_on_last_date": [
-  "2026-12-12|Maryland Terrapins|Michigan Wolverines",
-  "2026-12-12|Minnesota Golden Gophers|Kansas City Roos",
-  "2026-12-12|Nebraska Cornhuskers|Texas A&M Aggies",
-  "2026-12-12|Oklahoma Sooners|Oklahoma State Cowgirls",
-  "2026-12-12|Ole Miss Rebels|South Carolina State Lady Bulldogs",
-  "2026-12-12|South Carolina Gamecocks|Wofford Terriers",
-  "2026-12-12|UCLA Bruins|Cal State Bakersfield Roadrunners",
-  "2026-12-12|UConn Huskies|Tennessee Lady Volunteers",
-  "2026-12-12|Villanova Wildcats|West Virginia Mountaineers",
-  "2026-12-12|Washington Huskies|Northern Colorado Bears"
+  "2026-12-14|Akron Zips|Cleveland State Vikings",
+  "2026-12-14|Alabama Crimson Tide|West Georgia Wolves",
+  "2026-12-14|Florida A&M Rattlers|Mobile Rams",
+  "2026-12-14|Florida Gators|Bethune-Cookman Wildcats",
+  "2026-12-14|Georgia Lady Bulldogs|South Carolina State Lady Bulldogs",
+  "2026-12-14|Southern Illinois Salukis|Ohio Bobcats",
+  "2026-12-14|Stony Brook Seawolves|Georgian Court Lions"
  ]
 }
