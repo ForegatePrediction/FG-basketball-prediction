@@ -1,6 +1,6 @@
 {
- "mu": 78.1572,
- "hfa": 4.4741,
+ "mu": 78.1222,
+ "hfa": 4.539,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -80,11 +80,11 @@
    "gp": 137
   },
   "Howard Bison": {
-   "off": 2.9487,
-   "dfn": 6.2959,
+   "off": 1.6397,
+   "dfn": 5.7773,
    "w": 68,
-   "l": 61,
-   "gp": 129
+   "l": 62,
+   "gp": 130
   },
   "Michigan Wolverines": {
    "off": 15.1836,
@@ -185,11 +185,11 @@
    "gp": 131
   },
   "Stanford Cardinal": {
-   "off": 3.0549,
-   "dfn": 7.6242,
-   "w": 65,
+   "off": 3.8085,
+   "dfn": 7.3951,
+   "w": 66,
    "l": 61,
-   "gp": 126
+   "gp": 127
   },
   "Pacific Tigers": {
    "off": -3.34,
@@ -262,11 +262,11 @@
    "gp": 135
   },
   "South Dakota State Jackrabbits": {
-   "off": 0.3414,
-   "dfn": 8.7916,
-   "w": 70,
+   "off": 0.8888,
+   "dfn": 10.5915,
+   "w": 71,
    "l": 55,
-   "gp": 125
+   "gp": 126
   },
   "Alabama Crimson Tide": {
    "off": 18.7932,
@@ -283,11 +283,11 @@
    "gp": 123
   },
   "Arizona State Sun Devils": {
-   "off": 4.6243,
-   "dfn": 5.2766,
+   "off": 4.9395,
+   "dfn": 4.8384,
    "w": 63,
-   "l": 65,
-   "gp": 128
+   "l": 66,
+   "gp": 129
   },
   "Tarleton State Texans": {
    "off": -3.7104,
@@ -395,11 +395,11 @@
    "gp": 3
   },
   "Belmont Bruins": {
-   "off": 11.3129,
-   "dfn": 4.0859,
-   "w": 81,
+   "off": 10.9162,
+   "dfn": 4.2147,
+   "w": 82,
    "l": 40,
-   "gp": 121
+   "gp": 122
   },
   "Ohio Bobcats": {
    "off": 3.9834,
@@ -563,11 +563,11 @@
    "gp": 11
   },
   "California Baptist Lancers": {
-   "off": -0.3695,
-   "dfn": 14.1428,
+   "off": -1.462,
+   "dfn": 13.9519,
    "w": 68,
-   "l": 56,
-   "gp": 124
+   "l": 57,
+   "gp": 125
   },
   "Long Beach State Beach": {
    "off": -0.7204,
@@ -584,11 +584,11 @@
    "gp": 129
   },
   "UC Davis Aggies": {
-   "off": -0.5998,
-   "dfn": 6.5105,
-   "w": 68,
+   "off": -0.4089,
+   "dfn": 7.603,
+   "w": 69,
    "l": 54,
-   "gp": 122
+   "gp": 123
   },
   "Campbell Fighting Camels": {
    "off": 4.7279,
@@ -619,11 +619,11 @@
    "gp": 124
   },
   "Charleston Cougars": {
-   "off": 2.0753,
-   "dfn": 6.3333,
+   "off": 1.9465,
+   "dfn": 6.73,
    "w": 96,
-   "l": 31,
-   "gp": 127
+   "l": 32,
+   "gp": 128
   },
   "Chattanooga Mocs": {
    "off": 3.1681,
@@ -647,11 +647,11 @@
    "gp": 15
   },
   "Cincinnati Bearcats": {
-   "off": 0.2877,
-   "dfn": 15.5137,
-   "w": 79,
+   "off": 0.7662,
+   "dfn": 15.329,
+   "w": 80,
    "l": 57,
-   "gp": 136
+   "gp": 137
   },
   "Chaminade Silverswords": {
    "off": -4.8021,
@@ -801,11 +801,11 @@
    "gp": 2
   },
   "Denver Pioneers": {
-   "off": 4.875,
-   "dfn": 1.2776,
+   "off": 4.8431,
+   "dfn": 1.1575,
    "w": 53,
-   "l": 67,
-   "gp": 120
+   "l": 68,
+   "gp": 121
   },
   "Idaho Vandals": {
    "off": 2.6621,
@@ -934,11 +934,11 @@
    "gp": 124
   },
   "Stetson Hatters": {
-   "off": -1.7049,
-   "dfn": 1.857,
+   "off": -1.5202,
+   "dfn": 1.3785,
    "w": 52,
-   "l": 71,
-   "gp": 123
+   "l": 72,
+   "gp": 124
   },
   "Fordham Rams": {
    "off": -4.4655,
@@ -1116,11 +1116,11 @@
    "gp": 157
   },
   "Northern Colorado Bears": {
-   "off": 5.7498,
-   "dfn": 6.1061,
+   "off": 5.9789,
+   "dfn": 5.3525,
    "w": 70,
-   "l": 53,
-   "gp": 123
+   "l": 54,
+   "gp": 124
   },
   "Illinois Fighting Illini": {
    "off": 23.3736,
@@ -1445,11 +1445,11 @@
    "gp": 118
   },
   "McNeese Cowboys": {
-   "off": 5.0444,
-   "dfn": 12.8416,
-   "w": 93,
+   "off": 5.339,
+   "dfn": 12.4517,
+   "w": 94,
    "l": 39,
-   "gp": 132
+   "gp": 133
   },
   "Champion Christian Tigers": {
    "off": -10.8967,
@@ -1578,11 +1578,11 @@
    "gp": 130
   },
   "Utah Tech Trailblazers": {
-   "off": 5.7108,
-   "dfn": 4.4291,
-   "w": 50,
+   "off": 5.8309,
+   "dfn": 4.461,
+   "w": 51,
    "l": 76,
-   "gp": 126
+   "gp": 127
   },
   "New Hampshire Wildcats": {
    "off": -4.3873,
@@ -1837,11 +1837,11 @@
    "gp": 112
   },
   "Oregon State Beavers": {
-   "off": -1.6117,
-   "dfn": 7.0352,
-   "w": 56,
+   "off": -1.1735,
+   "dfn": 6.72,
+   "w": 57,
    "l": 66,
-   "gp": 122
+   "gp": 123
   },
   "Tulsa Golden Hurricane": {
    "off": 10.0717,
@@ -1858,11 +1858,11 @@
    "gp": 130
   },
   "Winthrop Eagles": {
-   "off": 7.128,
-   "dfn": 0.0934,
+   "off": 7.215,
+   "dfn": -0.1707,
    "w": 74,
-   "l": 51,
-   "gp": 125
+   "l": 52,
+   "gp": 126
   },
   "Pepperdine Waves": {
    "off": 0.3354,
@@ -1886,11 +1886,11 @@
    "gp": 129
   },
   "UT Martin Skyhawks": {
-   "off": -6.9591,
-   "dfn": 13.86,
+   "off": -7.0341,
+   "dfn": 12.9562,
    "w": 72,
-   "l": 51,
-   "gp": 123
+   "l": 52,
+   "gp": 124
   },
   "Portland Pilots": {
    "off": -0.3879,
@@ -2152,11 +2152,11 @@
    "gp": 122
   },
   "Santa Clara Broncos": {
-   "off": 12.2076,
-   "dfn": 6.5019,
+   "off": 12.5975,
+   "dfn": 6.2073,
    "w": 85,
-   "l": 41,
-   "gp": 126
+   "l": 42,
+   "gp": 127
   },
   "Eastern Washington Eagles": {
    "off": 5.015,
@@ -2208,11 +2208,11 @@
    "gp": 118
   },
   "Southern Miss Golden Eagles": {
-   "off": 1.4315,
-   "dfn": 6.3617,
-   "w": 61,
+   "off": 0.5885,
+   "dfn": 8.0885,
+   "w": 62,
    "l": 63,
-   "gp": 124
+   "gp": 125
   },
   "William Carey Crusaders": {
    "off": -7.059,
@@ -2369,11 +2369,11 @@
    "gp": 139
   },
   "Northwestern State Demons": {
-   "off": -7.2616,
-   "dfn": 9.3308,
-   "w": 51,
+   "off": -6.3578,
+   "dfn": 9.4058,
+   "w": 52,
    "l": 71,
-   "gp": 122
+   "gp": 123
   },
   "Toledo Rockets": {
    "off": 4.9573,
@@ -2390,11 +2390,11 @@
    "gp": 122
   },
   "Towson Tigers": {
-   "off": -2.5085,
-   "dfn": 14.7713,
-   "w": 78,
+   "off": -1.9899,
+   "dfn": 16.0803,
+   "w": 79,
    "l": 47,
-   "gp": 125
+   "gp": 126
   },
   "Troy Trojans": {
    "off": 1.6522,
@@ -2733,11 +2733,11 @@
    "gp": 129
   },
   "Wichita State Shockers": {
-   "off": 4.8448,
-   "dfn": 9.6506,
-   "w": 71,
+   "off": 5.6787,
+   "dfn": 9.8455,
+   "w": 72,
    "l": 60,
-   "gp": 131
+   "gp": 132
   },
   "Central Arkansas Bears": {
    "off": 2.5957,
@@ -2789,11 +2789,11 @@
    "gp": 9
   },
   "Wyoming Cowboys": {
-   "off": 1.0557,
-   "dfn": 7.6881,
-   "w": 53,
+   "off": 1.3198,
+   "dfn": 7.6011,
+   "w": 54,
    "l": 69,
-   "gp": 122
+   "gp": 123
   },
   "Colorado Christian Cougars": {
    "off": -4.132,
@@ -6835,11 +6835,11 @@
    "gp": 1
   },
   "Buena Vista Beavers": {
-   "off": -0.3931,
-   "dfn": -0.9019,
+   "off": -2.193,
+   "dfn": -1.4493,
    "w": 0,
-   "l": 1,
-   "gp": 1
+   "l": 2,
+   "gp": 2
   },
   "Shaw Bears": {
    "off": 0.5802,
@@ -6926,11 +6926,11 @@
    "gp": 1
   },
   "Cameron Aggies": {
-   "off": -0.1906,
-   "dfn": -0.683,
+   "off": -0.3855,
+   "dfn": -1.5169,
    "w": 0,
-   "l": 1,
-   "gp": 1
+   "l": 2,
+   "gp": 2
   },
   "Culver Stockton Wildcats": {
    "off": -1.5836,
@@ -7092,14 +7092,30 @@
    "w": 0,
    "l": 1,
    "gp": 1
+  },
+  "Tuskegee Golden Tigers": {
+   "off": -1.7268,
+   "dfn": 0.843,
+   "w": 0,
+   "l": 1,
+   "gp": 1
   }
  },
- "updated_from": 23873,
- "last_date": "2026-12-14",
+ "updated_from": 23886,
+ "last_date": "2026-12-15",
  "applied_on_last_date": [
-  "2026-12-14|Mercyhurst Lakers|Mount Aloysius Mounties",
-  "2026-12-14|Northern Arizona Lumberjacks|Justice Lions",
-  "2026-12-14|Sacred Heart Pioneers|Queens University Royals",
-  "2026-12-14|Washington Huskies|UCLA Bruins"
+  "2026-12-15|Belmont Bruins|Charleston Cougars",
+  "2026-12-15|Cincinnati Bearcats|Stetson Hatters",
+  "2026-12-15|Howard Bison|Towson Tigers",
+  "2026-12-15|McNeese Cowboys|Santa Clara Broncos",
+  "2026-12-15|Oregon State Beavers|Arizona State Sun Devils",
+  "2026-12-15|South Dakota State Jackrabbits|Buena Vista Beavers",
+  "2026-12-15|Southern Miss Golden Eagles|Tuskegee Golden Tigers",
+  "2026-12-15|Stanford Cardinal|Northern Colorado Bears",
+  "2026-12-15|UC Davis Aggies|California Baptist Lancers",
+  "2026-12-15|UT Martin Skyhawks|Northwestern State Demons",
+  "2026-12-15|Utah Tech Trailblazers|Denver Pioneers",
+  "2026-12-15|Wichita State Shockers|Cameron Aggies",
+  "2026-12-15|Wyoming Cowboys|Winthrop Eagles"
  ]
 }

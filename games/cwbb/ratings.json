@@ -1,13 +1,13 @@
 {
- "mu": 69.542,
- "hfa": 5.252,
+ "mu": 69.3857,
+ "hfa": 5.2701,
  "teams": {
   "Abilene Christian Wildcats": {
-   "off": 2.531,
-   "dfn": 7.3271,
-   "w": 42,
+   "off": 2.9336,
+   "dfn": 7.9141,
+   "w": 43,
    "l": 23,
-   "gp": 65
+   "gp": 66
   },
   "Southwest Mustangs": {
    "off": -5.6657,
@@ -472,18 +472,18 @@
    "gp": 63
   },
   "Cal State Bakersfield Roadrunners": {
-   "off": -7.66,
-   "dfn": -0.8814,
+   "off": -8.5363,
+   "dfn": -0.0507,
    "w": 9,
-   "l": 48,
-   "gp": 57
+   "l": 49,
+   "gp": 58
   },
   "Hampton Lady Pirates": {
-   "off": -6.2479,
-   "dfn": 2.1492,
-   "w": 18,
+   "off": -3.9105,
+   "dfn": 4.4991,
+   "w": 19,
    "l": 43,
-   "gp": 61
+   "gp": 62
   },
   "Bowie State Bulldogs": {
    "off": -5.4316,
@@ -668,11 +668,11 @@
    "gp": 62
   },
   "Mississippi Valley State Devilettes": {
-   "off": -7.7479,
-   "dfn": -6.7246,
+   "off": -7.3194,
+   "dfn": -8.7464,
    "w": 14,
-   "l": 42,
-   "gp": 56
+   "l": 43,
+   "gp": 57
   },
   "Miami Hurricanes": {
    "off": 4.2534,
@@ -682,11 +682,11 @@
    "gp": 63
   },
   "Stetson Hatters": {
-   "off": 0.5687,
-   "dfn": 4.0349,
+   "off": -0.0183,
+   "dfn": 3.6323,
    "w": 35,
-   "l": 23,
-   "gp": 58
+   "l": 24,
+   "gp": 59
   },
   "Morehead State Eagles": {
    "off": -3.0946,
@@ -857,11 +857,11 @@
    "gp": 71
   },
   "Oklahoma State Cowgirls": {
-   "off": 16.0074,
-   "dfn": 9.6164,
-   "w": 55,
+   "off": 16.1416,
+   "dfn": 9.8591,
+   "w": 56,
    "l": 19,
-   "gp": 74
+   "gp": 75
   },
   "Arkansas-Pine Bluff Golden Lions": {
    "off": -7.1239,
@@ -885,11 +885,11 @@
    "gp": 1
   },
   "Pacific Tigers": {
-   "off": -0.9537,
-   "dfn": 0.1803,
+   "off": -0.7195,
+   "dfn": -0.1094,
    "w": 23,
-   "l": 37,
-   "gp": 60
+   "l": 38,
+   "gp": 61
   },
   "Stanislaus State Warriors": {
    "off": -5.6324,
@@ -920,11 +920,11 @@
    "gp": 67
   },
   "Stonehill Skyhawks": {
-   "off": -10.6575,
-   "dfn": -1.1535,
+   "off": -11.1449,
+   "dfn": 0.5692,
    "w": 27,
-   "l": 33,
-   "gp": 60
+   "l": 34,
+   "gp": 61
   },
   "Rider Broncs": {
    "off": -15.1878,
@@ -941,11 +941,11 @@
    "gp": 62
   },
   "SE Louisiana Lady Lions": {
-   "off": -7.3761,
-   "dfn": -1.6889,
+   "off": -7.7206,
+   "dfn": -1.7571,
    "w": 29,
-   "l": 30,
-   "gp": 59
+   "l": 31,
+   "gp": 60
   },
   "Millsaps Majors": {
    "off": -3.4533,
@@ -1165,11 +1165,11 @@
    "gp": 77
   },
   "UTEP Miners": {
-   "off": 1.3455,
-   "dfn": -2.2744,
-   "w": 23,
+   "off": 0.5148,
+   "dfn": -1.3981,
+   "w": 24,
    "l": 32,
-   "gp": 55
+   "gp": 56
   },
   "Tarleton State Texans": {
    "off": -4.5119,
@@ -1214,11 +1214,11 @@
    "gp": 74
   },
   "Lipscomb Bisons": {
-   "off": -5.0413,
-   "dfn": 4.5593,
+   "off": -5.2117,
+   "dfn": 4.4468,
    "w": 26,
-   "l": 32,
-   "gp": 58
+   "l": 33,
+   "gp": 59
   },
   "Vermont Catamounts": {
    "off": -1.3311,
@@ -1319,11 +1319,11 @@
    "gp": 63
   },
   "Alabama State Lady Hornets": {
-   "off": -8.2266,
-   "dfn": 1.6143,
-   "w": 22,
+   "off": -8.1584,
+   "dfn": 1.9588,
+   "w": 23,
    "l": 36,
-   "gp": 58
+   "gp": 59
   },
   "Faulkner Eagles": {
    "off": -2.902,
@@ -1501,18 +1501,18 @@
    "gp": 3
   },
   "East Texas A&M Lions": {
-   "off": -4.7633,
-   "dfn": 2.4982,
-   "w": 19,
+   "off": -4.7864,
+   "dfn": 3.4983,
+   "w": 20,
    "l": 35,
-   "gp": 54
+   "gp": 55
   },
   "UNT Dallas Trailblazers": {
-   "off": -6.3949,
-   "dfn": -2.258,
+   "off": -7.395,
+   "dfn": -2.2349,
    "w": 0,
-   "l": 4,
-   "gp": 4
+   "l": 5,
+   "gp": 5
   },
   "Fairleigh Dickinson Knights": {
    "off": -2.2153,
@@ -1711,11 +1711,11 @@
    "gp": 67
   },
   "LSU Tigers": {
-   "off": 31.5872,
-   "dfn": 20.7451,
-   "w": 71,
+   "off": 29.8645,
+   "dfn": 21.2325,
+   "w": 72,
    "l": 10,
-   "gp": 81
+   "gp": 82
   },
   "Eastern Kentucky Colonels": {
    "off": 2.5004,
@@ -1795,11 +1795,11 @@
    "gp": 3
   },
   "North Texas Mean Green": {
-   "off": 4.2565,
-   "dfn": 5.9737,
+   "off": 4.0138,
+   "dfn": 5.8395,
    "w": 43,
-   "l": 23,
-   "gp": 66
+   "l": 24,
+   "gp": 67
   },
   "Alcorn State Lady Braves": {
    "off": -11.6841,
@@ -1949,11 +1949,11 @@
    "gp": 3
   },
   "Saint Francis Red Wolves": {
-   "off": -12.2127,
-   "dfn": -4.436,
+   "off": -14.5626,
+   "dfn": -6.7734,
    "w": 13,
-   "l": 43,
-   "gp": 56
+   "l": 44,
+   "gp": 57
   },
   "NJIT Highlanders": {
    "off": -0.2038,
@@ -2054,11 +2054,11 @@
    "gp": 64
   },
   "Samford Bulldogs": {
-   "off": -2.7214,
-   "dfn": 6.8581,
-   "w": 27,
+   "off": -2.6089,
+   "dfn": 7.0285,
+   "w": 28,
    "l": 37,
-   "gp": 64
+   "gp": 65
   },
   "Tennessee Tech Golden Eagles": {
    "off": -0.509,
@@ -2131,25 +2131,25 @@
    "gp": 4
   },
   "UC Irvine Anteaters": {
-   "off": 1.811,
-   "dfn": 9.0868,
+   "off": 0.6425,
+   "dfn": 8.6183,
    "w": 42,
-   "l": 18,
-   "gp": 60
+   "l": 19,
+   "gp": 61
   },
   "New Mexico State Aggies": {
-   "off": -8.1137,
-   "dfn": 4.0408,
-   "w": 24,
+   "off": -7.6452,
+   "dfn": 5.2093,
+   "w": 25,
    "l": 35,
-   "gp": 59
+   "gp": 60
   },
   "UC San Diego Tritons": {
-   "off": 3.7275,
-   "dfn": 5.3177,
-   "w": 42,
+   "off": 4.0172,
+   "dfn": 5.0835,
+   "w": 43,
    "l": 22,
-   "gp": 64
+   "gp": 65
   },
   "Occidental Tigers": {
    "off": -3.6007,
@@ -2278,11 +2278,11 @@
    "gp": 56
   },
   "Arkansas State Red Wolves": {
-   "off": 5.7712,
-   "dfn": 5.9301,
-   "w": 44,
+   "off": 7.793,
+   "dfn": 5.5016,
+   "w": 45,
    "l": 21,
-   "gp": 65
+   "gp": 66
   },
   "Wofford Terriers": {
    "off": -1.9507,
@@ -2670,11 +2670,11 @@
    "gp": 66
   },
   "Lindenwood Lions": {
-   "off": 4.3393,
-   "dfn": 8.3992,
-   "w": 44,
+   "off": 3.8219,
+   "dfn": 9.2666,
+   "w": 45,
    "l": 18,
-   "gp": 62
+   "gp": 63
   },
   "Johnson Royals": {
    "off": -2.7524,
@@ -4588,11 +4588,11 @@
    "gp": 1
   },
   "Missouri Baptist Spartans": {
-   "off": -1.5961,
-   "dfn": -1.4721,
+   "off": -2.4635,
+   "dfn": -0.9547,
    "w": 0,
-   "l": 1,
-   "gp": 1
+   "l": 2,
+   "gp": 2
   },
   "Stanton Elks": {
    "off": -1.4853,
@@ -5400,15 +5400,20 @@
    "gp": 1
   }
  },
- "updated_from": 11658,
- "last_date": "2026-12-14",
+ "updated_from": 11670,
+ "last_date": "2026-12-15",
  "applied_on_last_date": [
-  "2026-12-14|Akron Zips|Cleveland State Vikings",
-  "2026-12-14|Alabama Crimson Tide|West Georgia Wolves",
-  "2026-12-14|Florida A&M Rattlers|Mobile Rams",
-  "2026-12-14|Florida Gators|Bethune-Cookman Wildcats",
-  "2026-12-14|Georgia Lady Bulldogs|South Carolina State Lady Bulldogs",
-  "2026-12-14|Southern Illinois Salukis|Ohio Bobcats",
-  "2026-12-14|Stony Brook Seawolves|Georgian Court Lions"
+  "2026-12-15|Abilene Christian Wildcats|Stetson Hatters",
+  "2026-12-15|Arkansas State Red Wolves|Mississippi Valley State Devilettes",
+  "2026-12-15|Cal State Bakersfield Roadrunners|UTEP Miners",
+  "2026-12-15|East Texas A&M Lions|UNT Dallas Trailblazers",
+  "2026-12-15|Hampton Lady Pirates|Saint Francis Red Wolves",
+  "2026-12-15|LSU Tigers|Stonehill Skyhawks",
+  "2026-12-15|Lindenwood Lions|Missouri Baptist Spartans",
+  "2026-12-15|Lipscomb Bisons|Samford Bulldogs",
+  "2026-12-15|Oklahoma State Cowgirls|North Texas Mean Green",
+  "2026-12-15|SE Louisiana Lady Lions|Alabama State Lady Hornets",
+  "2026-12-15|UC Irvine Anteaters|New Mexico State Aggies",
+  "2026-12-15|UC San Diego Tritons|Pacific Tigers"
  ]
 }
