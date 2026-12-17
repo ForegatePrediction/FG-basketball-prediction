@@ -1,6 +1,6 @@
 {
- "mu": 78.1222,
- "hfa": 4.539,
+ "mu": 78.1206,
+ "hfa": 4.6312,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -367,11 +367,11 @@
    "gp": 128
   },
   "BYU Cougars": {
-   "off": 12.9145,
-   "dfn": 8.714,
-   "w": 94,
+   "off": 13.7456,
+   "dfn": 9.6897,
+   "w": 95,
    "l": 47,
-   "gp": 141
+   "gp": 142
   },
   "Idaho State Bengals": {
    "off": -2.4526,
@@ -591,11 +591,11 @@
    "gp": 123
   },
   "Campbell Fighting Camels": {
-   "off": 4.7279,
-   "dfn": 4.9456,
+   "off": 5.08,
+   "dfn": 5.4154,
    "w": 59,
-   "l": 66,
-   "gp": 125
+   "l": 67,
+   "gp": 126
   },
   "Saint Augustine's Falcons": {
    "off": -3.6088,
@@ -612,11 +612,11 @@
    "gp": 116
   },
   "Youngstown State Penguins": {
-   "off": 1.9903,
-   "dfn": 7.1458,
+   "off": 1.7546,
+   "dfn": 6.2916,
    "w": 78,
-   "l": 46,
-   "gp": 124
+   "l": 47,
+   "gp": 125
   },
   "Charleston Cougars": {
    "off": 1.9465,
@@ -815,11 +815,11 @@
    "gp": 124
   },
   "Duke Blue Devils": {
-   "off": 10.0776,
-   "dfn": 19.7136,
-   "w": 127,
+   "off": 9.6078,
+   "dfn": 19.3615,
+   "w": 128,
    "l": 23,
-   "gp": 150
+   "gp": 151
   },
   "Jacksonville Dolphins": {
    "off": -3.0594,
@@ -1165,11 +1165,11 @@
    "gp": 122
   },
   "Incarnate Word Cardinals": {
-   "off": -1.3872,
-   "dfn": 4.4951,
+   "off": -2.7889,
+   "dfn": 4.7056,
    "w": 49,
-   "l": 71,
-   "gp": 120
+   "l": 72,
+   "gp": 121
   },
   "North Dakota Fighting Hawks": {
    "off": 1.1258,
@@ -1809,11 +1809,11 @@
    "gp": 118
   },
   "Ole Miss Rebels": {
-   "off": 4.2384,
-   "dfn": 12.1752,
-   "w": 72,
+   "off": 5.0926,
+   "dfn": 12.4109,
+   "w": 73,
    "l": 62,
-   "gp": 134
+   "gp": 135
   },
   "Alcorn State Braves": {
    "off": -9.5515,
@@ -2362,11 +2362,11 @@
    "gp": 120
   },
   "Texas Tech Red Raiders": {
-   "off": 4.2702,
-   "dfn": 18.3849,
-   "w": 92,
+   "off": 4.0597,
+   "dfn": 19.7866,
+   "w": 93,
    "l": 47,
-   "gp": 139
+   "gp": 140
   },
   "Northwestern State Demons": {
    "off": -6.3578,
@@ -2509,11 +2509,11 @@
    "gp": 121
   },
   "UConn Huskies": {
-   "off": 7.1095,
-   "dfn": 17.8086,
-   "w": 127,
+   "off": 7.9487,
+   "dfn": 17.4387,
+   "w": 128,
    "l": 29,
-   "gp": 156
+   "gp": 157
   },
   "Stonehill Skyhawks": {
    "off": -9.6875,
@@ -2670,11 +2670,11 @@
    "gp": 126
   },
   "Delaware State Hornets": {
-   "off": -12.4374,
-   "dfn": 6.7654,
+   "off": -12.0675,
+   "dfn": 5.9262,
    "w": 42,
-   "l": 73,
-   "gp": 115
+   "l": 74,
+   "gp": 116
   },
   "Wake Forest Demon Deacons": {
    "off": 5.2553,
@@ -2698,11 +2698,11 @@
    "gp": 125
   },
   "Weber State Wildcats": {
-   "off": 3.8533,
-   "dfn": 3.4269,
+   "off": 2.8776,
+   "dfn": 2.5958,
    "w": 61,
-   "l": 61,
-   "gp": 122
+   "l": 62,
+   "gp": 123
   },
   "Washington State Cougars": {
    "off": 3.7661,
@@ -7101,21 +7101,13 @@
    "gp": 1
   }
  },
- "updated_from": 23886,
- "last_date": "2026-12-15",
+ "updated_from": 23891,
+ "last_date": "2026-12-16",
  "applied_on_last_date": [
-  "2026-12-15|Belmont Bruins|Charleston Cougars",
-  "2026-12-15|Cincinnati Bearcats|Stetson Hatters",
-  "2026-12-15|Howard Bison|Towson Tigers",
-  "2026-12-15|McNeese Cowboys|Santa Clara Broncos",
-  "2026-12-15|Oregon State Beavers|Arizona State Sun Devils",
-  "2026-12-15|South Dakota State Jackrabbits|Buena Vista Beavers",
-  "2026-12-15|Southern Miss Golden Eagles|Tuskegee Golden Tigers",
-  "2026-12-15|Stanford Cardinal|Northern Colorado Bears",
-  "2026-12-15|UC Davis Aggies|California Baptist Lancers",
-  "2026-12-15|UT Martin Skyhawks|Northwestern State Demons",
-  "2026-12-15|Utah Tech Trailblazers|Denver Pioneers",
-  "2026-12-15|Wichita State Shockers|Cameron Aggies",
-  "2026-12-15|Wyoming Cowboys|Winthrop Eagles"
+  "2026-12-16|BYU Cougars|Weber State Wildcats",
+  "2026-12-16|Duke Blue Devils|Campbell Fighting Camels",
+  "2026-12-16|Ole Miss Rebels|Youngstown State Penguins",
+  "2026-12-16|Texas Tech Red Raiders|Incarnate Word Cardinals",
+  "2026-12-16|UConn Huskies|Delaware State Hornets"
  ]
 }

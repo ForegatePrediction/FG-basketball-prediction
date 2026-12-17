@@ -1,6 +1,6 @@
 {
- "mu": 100.5651,
- "hfa": 2.6038,
+ "mu": 100.5299,
+ "hfa": 2.5517,
  "teams": {
   "FC BAYERN MUNICH": {
    "off": -8.4967,
@@ -80,11 +80,11 @@
    "gp": 272
   },
   "FC BARCELONA": {
-   "off": -8.6566,
-   "dfn": 10.2468,
+   "off": -9.5434,
+   "dfn": 10.6321,
    "w": 180,
-   "l": 101,
-   "gp": 281
+   "l": 102,
+   "gp": 282
   },
   "LDLC ASVEL VILLEURBANNE": {
    "off": -9.8194,
@@ -192,11 +192,11 @@
    "gp": 162
   },
   "CRVENA ZVEZDA MERIDIANBET BELGRADE": {
-   "off": -5.6532,
-   "dfn": 8.04,
-   "w": 76,
+   "off": -4.242,
+   "dfn": 7.7467,
+   "w": 77,
    "l": 82,
-   "gp": 158
+   "gp": 159
   },
   "VIRTUS SEGAFREDO BOLOGNA": {
    "off": -14.3839,
@@ -213,11 +213,11 @@
    "gp": 73
   },
   "PANATHINAIKOS AKTOR ATHENS": {
-   "off": -8.8577,
-   "dfn": 15.3399,
+   "off": -8.5644,
+   "dfn": 13.9287,
    "w": 90,
-   "l": 52,
-   "gp": 142
+   "l": 53,
+   "gp": 143
   },
   "PARIS BASKETBALL": {
    "off": -4.8709,
@@ -248,11 +248,11 @@
    "gp": 59
   },
   "KOSNER BASKONIA VITORIA-GASTEIZ": {
-   "off": -8.4032,
-   "dfn": 5.0787,
-   "w": 17,
+   "off": -8.7885,
+   "dfn": 5.9655,
+   "w": 18,
    "l": 37,
-   "gp": 54
+   "gp": 55
   },
   "VIRTUS BOLOGNA": {
    "off": -7.3836,
@@ -276,29 +276,25 @@
    "gp": 17
   },
   "ARMANI OLIMPIA MILAN": {
-   "off": -7.0272,
-   "dfn": 7.5079,
-   "w": 6,
+   "off": -7.5656,
+   "dfn": 8.4581,
+   "w": 7,
    "l": 10,
-   "gp": 16
+   "gp": 17
   },
   "BESIKTAS FUZUL ISTANBUL": {
-   "off": -2.8242,
-   "dfn": 0.5646,
+   "off": -3.7744,
+   "dfn": 1.103,
    "w": 0,
-   "l": 4,
-   "gp": 4
+   "l": 5,
+   "gp": 5
   }
  },
- "updated_from": 2437,
- "last_date": "2026-12-15",
+ "updated_from": 2440,
+ "last_date": "2026-12-16",
  "applied_on_last_date": [
-  "2026-12-15|ANADOLU EFES ISTANBUL|PARTIZAN MOZZART BET BELGRADE",
-  "2026-12-15|FENERBAHCE TARFIN ISTANBUL|HAPOEL IBI TEL AVIV",
-  "2026-12-15|MACCABI RAPYD TEL AVIV|ZALGIRIS KAUNAS",
-  "2026-12-15|PARIS BASKETBALL|OLYMPIACOS PIRAEUS",
-  "2026-12-15|REAL MADRID|FC BAYERN MUNICH",
-  "2026-12-15|VALENCIA BASKET|DUBAI BASKETBALL",
-  "2026-12-15|VIRTUS BOLOGNA|LDLC ASVEL VILLEURBANNE"
+  "2026-12-16|BESIKTAS FUZUL ISTANBUL|ARMANI OLIMPIA MILAN",
+  "2026-12-16|KOSNER BASKONIA VITORIA-GASTEIZ|FC BARCELONA",
+  "2026-12-16|PANATHINAIKOS AKTOR ATHENS|CRVENA ZVEZDA MERIDIANBET BELGRADE"
  ]
 }

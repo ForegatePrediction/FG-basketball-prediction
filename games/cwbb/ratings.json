@@ -1,6 +1,6 @@
 {
- "mu": 69.3857,
- "hfa": 5.2701,
+ "mu": 69.4918,
+ "hfa": 5.3092,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -759,11 +759,11 @@
    "gp": 63
   },
   "Norfolk State Spartans": {
-   "off": -4.2124,
-   "dfn": 9.3038,
+   "off": -4.0279,
+   "dfn": 9.0063,
    "w": 45,
-   "l": 21,
-   "gp": 66
+   "l": 22,
+   "gp": 67
   },
   "William & Mary Tribe": {
    "off": -4.3995,
@@ -836,11 +836,11 @@
    "gp": 76
   },
   "Mercyhurst Lakers": {
-   "off": -2.6905,
-   "dfn": -6.94,
+   "off": -1.9829,
+   "dfn": -6.9173,
    "w": 21,
-   "l": 36,
-   "gp": 57
+   "l": 37,
+   "gp": 58
   },
   "Oklahoma Sooners": {
    "off": 23.7078,
@@ -1158,11 +1158,11 @@
    "gp": 74
   },
   "Ole Miss Rebels": {
-   "off": 11.9369,
-   "dfn": 15.5394,
-   "w": 53,
+   "off": 12.2344,
+   "dfn": 15.3549,
+   "w": 54,
    "l": 24,
-   "gp": 77
+   "gp": 78
   },
   "UTEP Miners": {
    "off": 0.5148,
@@ -1739,11 +1739,11 @@
    "gp": 59
   },
   "Miami (OH) RedHawks": {
-   "off": 2.465,
-   "dfn": 11.8895,
+   "off": 3.0393,
+   "dfn": 11.8711,
    "w": 45,
-   "l": 18,
-   "gp": 63
+   "l": 19,
+   "gp": 64
   },
   "App State Mountaineers": {
    "off": -5.9555,
@@ -1767,11 +1767,11 @@
    "gp": 61
   },
   "Minnesota Golden Gophers": {
-   "off": 10.7819,
-   "dfn": 16.4878,
-   "w": 60,
+   "off": 10.7592,
+   "dfn": 15.7802,
+   "w": 61,
    "l": 19,
-   "gp": 79
+   "gp": 80
   },
   "Central Connecticut Blue Devils": {
    "off": -12.9957,
@@ -1837,11 +1837,11 @@
    "gp": 63
   },
   "Ohio State Buckeyes": {
-   "off": 15.88,
-   "dfn": 13.4611,
-   "w": 63,
+   "off": 15.8984,
+   "dfn": 12.8868,
+   "w": 64,
    "l": 15,
-   "gp": 78
+   "gp": 79
   },
   "Cleveland State Vikings": {
    "off": 0.252,
@@ -2579,11 +2579,11 @@
    "gp": 64
   },
   "West Virginia Mountaineers": {
-   "off": 12.0498,
-   "dfn": 16.3078,
-   "w": 63,
+   "off": 12.3829,
+   "dfn": 15.9992,
+   "w": 64,
    "l": 14,
-   "gp": 77
+   "gp": 78
   },
   "Towson Tigers": {
    "off": -1.3286,
@@ -2684,11 +2684,11 @@
    "gp": 2
   },
   "Little Rock Trojans": {
-   "off": -5.8844,
-   "dfn": 4.6694,
+   "off": -5.3709,
+   "dfn": 4.3999,
    "w": 26,
-   "l": 31,
-   "gp": 57
+   "l": 32,
+   "gp": 58
   },
   "College of Biblical Studies Ambassadors": {
    "off": -7.3468,
@@ -2775,11 +2775,11 @@
    "gp": 69
   },
   "Robert Morris Colonials": {
-   "off": -6.3055,
-   "dfn": 8.3642,
+   "off": -5.9969,
+   "dfn": 8.0311,
    "w": 32,
-   "l": 27,
-   "gp": 59
+   "l": 28,
+   "gp": 60
   },
   "Point Park Pioneers": {
    "off": -5.2739,
@@ -3272,11 +3272,11 @@
    "gp": 1
   },
   "Texas Longhorns": {
-   "off": 24.4551,
-   "dfn": 23.1185,
-   "w": 79,
+   "off": 24.7246,
+   "dfn": 22.605,
+   "w": 80,
    "l": 5,
-   "gp": 84
+   "gp": 85
   },
   "Clinton Golden Bears": {
    "off": -6.4742,
@@ -5400,20 +5400,13 @@
    "gp": 1
   }
  },
- "updated_from": 11670,
- "last_date": "2026-12-15",
+ "updated_from": 11675,
+ "last_date": "2026-12-16",
  "applied_on_last_date": [
-  "2026-12-15|Abilene Christian Wildcats|Stetson Hatters",
-  "2026-12-15|Arkansas State Red Wolves|Mississippi Valley State Devilettes",
-  "2026-12-15|Cal State Bakersfield Roadrunners|UTEP Miners",
-  "2026-12-15|East Texas A&M Lions|UNT Dallas Trailblazers",
-  "2026-12-15|Hampton Lady Pirates|Saint Francis Red Wolves",
-  "2026-12-15|LSU Tigers|Stonehill Skyhawks",
-  "2026-12-15|Lindenwood Lions|Missouri Baptist Spartans",
-  "2026-12-15|Lipscomb Bisons|Samford Bulldogs",
-  "2026-12-15|Oklahoma State Cowgirls|North Texas Mean Green",
-  "2026-12-15|SE Louisiana Lady Lions|Alabama State Lady Hornets",
-  "2026-12-15|UC Irvine Anteaters|New Mexico State Aggies",
-  "2026-12-15|UC San Diego Tritons|Pacific Tigers"
+  "2026-12-16|Minnesota Golden Gophers|Mercyhurst Lakers",
+  "2026-12-16|Norfolk State Spartans|Ole Miss Rebels",
+  "2026-12-16|Ohio State Buckeyes|Miami (OH) RedHawks",
+  "2026-12-16|Texas Longhorns|Little Rock Trojans",
+  "2026-12-16|West Virginia Mountaineers|Robert Morris Colonials"
  ]
 }
