@@ -1,6 +1,6 @@
 {
- "mu": 69.4918,
- "hfa": 5.3092,
+ "mu": 69.4274,
+ "hfa": 5.2331,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -311,11 +311,11 @@
    "gp": 6
   },
   "Duke Blue Devils": {
-   "off": 12.3515,
-   "dfn": 20.9177,
-   "w": 59,
+   "off": 12.6431,
+   "dfn": 21.761,
+   "w": 60,
    "l": 19,
-   "gp": 78
+   "gp": 79
   },
   "Radford Highlanders": {
    "off": 1.2301,
@@ -675,11 +675,11 @@
    "gp": 57
   },
   "Miami Hurricanes": {
-   "off": 4.2534,
-   "dfn": 8.1542,
+   "off": 3.7483,
+   "dfn": 9.1949,
    "w": 32,
-   "l": 31,
-   "gp": 63
+   "l": 32,
+   "gp": 64
   },
   "Stetson Hatters": {
    "off": -0.0183,
@@ -843,18 +843,18 @@
    "gp": 58
   },
   "Oklahoma Sooners": {
-   "off": 23.7078,
-   "dfn": 9.2469,
-   "w": 62,
+   "off": 23.0522,
+   "dfn": 10.0484,
+   "w": 63,
    "l": 15,
-   "gp": 77
+   "gp": 78
   },
   "Southern Jaguars": {
-   "off": -8.8865,
-   "dfn": 6.5814,
+   "off": -9.688,
+   "dfn": 7.237,
    "w": 37,
-   "l": 34,
-   "gp": 71
+   "l": 35,
+   "gp": 72
   },
   "Oklahoma State Cowgirls": {
    "off": 16.1416,
@@ -1109,11 +1109,11 @@
    "gp": 3
   },
   "UCLA Bruins": {
-   "off": 16.1416,
-   "dfn": 21.7094,
+   "off": 15.2983,
+   "dfn": 21.4178,
    "w": 77,
-   "l": 4,
-   "gp": 81
+   "l": 5,
+   "gp": 82
   },
   "Louisville Cardinals": {
    "off": 16.9556,
@@ -1151,11 +1151,11 @@
    "gp": 2
   },
   "USC Trojans": {
-   "off": 18.7351,
-   "dfn": 15.3144,
-   "w": 57,
+   "off": 17.6944,
+   "dfn": 15.8195,
+   "w": 58,
    "l": 17,
-   "gp": 74
+   "gp": 75
   },
   "Ole Miss Rebels": {
    "off": 12.2344,
@@ -1991,11 +1991,11 @@
    "gp": 58
   },
   "South Carolina Gamecocks": {
-   "off": 27.5869,
-   "dfn": 19.9602,
-   "w": 77,
+   "off": 28.7175,
+   "dfn": 19.4352,
+   "w": 78,
    "l": 8,
-   "gp": 85
+   "gp": 86
   },
   "Michigan Wolverines": {
    "off": 24.0606,
@@ -3083,11 +3083,11 @@
    "gp": 61
   },
   "UConn Huskies": {
-   "off": 19.6256,
-   "dfn": 20.8486,
-   "w": 78,
+   "off": 19.5121,
+   "dfn": 20.7692,
+   "w": 79,
    "l": 7,
-   "gp": 85
+   "gp": 86
   },
   "Arlington Baptist Patriots": {
    "off": -7.5497,
@@ -3174,11 +3174,11 @@
    "gp": 2
   },
   "Creighton Bluejays": {
-   "off": 2.0452,
-   "dfn": 7.5041,
+   "off": 2.1246,
+   "dfn": 7.6176,
    "w": 41,
-   "l": 22,
-   "gp": 63
+   "l": 23,
+   "gp": 64
   },
   "St. Bonaventure Bonnies": {
    "off": -4.9459,
@@ -3188,11 +3188,11 @@
    "gp": 61
   },
   "UAlbany Great Danes": {
-   "off": -8.2329,
-   "dfn": 10.1505,
+   "off": -7.7079,
+   "dfn": 9.0199,
    "w": 38,
-   "l": 22,
-   "gp": 60
+   "l": 23,
+   "gp": 61
   },
   "Whittier Poets": {
    "off": -2.1417,
@@ -5400,13 +5400,13 @@
    "gp": 1
   }
  },
- "updated_from": 11675,
- "last_date": "2026-12-16",
+ "updated_from": 11680,
+ "last_date": "2026-12-17",
  "applied_on_last_date": [
-  "2026-12-16|Minnesota Golden Gophers|Mercyhurst Lakers",
-  "2026-12-16|Norfolk State Spartans|Ole Miss Rebels",
-  "2026-12-16|Ohio State Buckeyes|Miami (OH) RedHawks",
-  "2026-12-16|Texas Longhorns|Little Rock Trojans",
-  "2026-12-16|West Virginia Mountaineers|Robert Morris Colonials"
+  "2026-12-17|Oklahoma Sooners|Southern Jaguars",
+  "2026-12-17|South Carolina Gamecocks|UAlbany Great Danes",
+  "2026-12-17|UCLA Bruins|Duke Blue Devils",
+  "2026-12-17|UConn Huskies|Creighton Bluejays",
+  "2026-12-17|USC Trojans|Miami Hurricanes"
  ]
 }

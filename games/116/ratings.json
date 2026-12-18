@@ -1,6 +1,6 @@
 {
- "mu": 78.1206,
- "hfa": 4.6312,
+ "mu": 78.1602,
+ "hfa": 4.721,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -1186,11 +1186,11 @@
    "gp": 132
   },
   "Morehead State Eagles": {
-   "off": -0.5008,
-   "dfn": 4.4395,
+   "off": -1.6696,
+   "dfn": 4.439,
    "w": 76,
-   "l": 50,
-   "gp": 126
+   "l": 51,
+   "gp": 127
   },
   "Indiana State Sycamores": {
    "off": 2.4721,
@@ -1473,11 +1473,11 @@
    "gp": 122
   },
   "Miami Hurricanes": {
-   "off": 10.7242,
-   "dfn": 14.5155,
-   "w": 79,
+   "off": 12.3648,
+   "dfn": 14.3987,
+   "w": 80,
    "l": 58,
-   "gp": 137
+   "gp": 138
   },
   "Lafayette Leopards": {
    "off": -5.4691,
@@ -1494,11 +1494,11 @@
    "gp": 146
   },
   "Northern Arizona Lumberjacks": {
-   "off": -2.196,
-   "dfn": 6.189,
+   "off": -1.9701,
+   "dfn": 5.9334,
    "w": 54,
-   "l": 74,
-   "gp": 128
+   "l": 75,
+   "gp": 129
   },
   "Minnesota Golden Gophers": {
    "off": -2.6748,
@@ -1816,11 +1816,11 @@
    "gp": 135
   },
   "Alcorn State Braves": {
-   "off": -9.5515,
-   "dfn": 1.8201,
+   "off": -9.4347,
+   "dfn": 0.1795,
    "w": 46,
-   "l": 75,
-   "gp": 121
+   "l": 76,
+   "gp": 122
   },
   "Oregon Ducks": {
    "off": 0.5497,
@@ -2320,11 +2320,11 @@
    "gp": 10
   },
   "Tennessee Volunteers": {
-   "off": 3.5395,
-   "dfn": 17.1986,
-   "w": 110,
+   "off": 3.54,
+   "dfn": 18.3674,
+   "w": 111,
    "l": 41,
-   "gp": 151
+   "gp": 152
   },
   "Tennessee Tech Golden Eagles": {
    "off": 2.9844,
@@ -2348,11 +2348,11 @@
    "gp": 120
   },
   "Texas Longhorns": {
-   "off": 11.0712,
-   "dfn": 12.7775,
-   "w": 96,
+   "off": 10.9709,
+   "dfn": 12.5607,
+   "w": 97,
    "l": 48,
-   "gp": 144
+   "gp": 145
   },
   "UTEP Miners": {
    "off": -2.8443,
@@ -2628,11 +2628,11 @@
    "gp": 142
   },
   "Memphis Tigers": {
-   "off": 7.0237,
-   "dfn": 4.2524,
+   "off": 7.2405,
+   "dfn": 4.3527,
    "w": 90,
-   "l": 44,
-   "gp": 134
+   "l": 45,
+   "gp": 135
   },
   "Vermont Catamounts": {
    "off": -2.1513,
@@ -2719,11 +2719,11 @@
    "gp": 126
   },
   "West Virginia Mountaineers": {
-   "off": 1.077,
-   "dfn": 14.7135,
-   "w": 67,
+   "off": 1.3326,
+   "dfn": 14.4876,
+   "w": 68,
    "l": 62,
-   "gp": 129
+   "gp": 130
   },
   "Mount St. Mary's Mountaineers": {
    "off": -5.2912,
@@ -7101,13 +7101,12 @@
    "gp": 1
   }
  },
- "updated_from": 23891,
- "last_date": "2026-12-16",
+ "updated_from": 23895,
+ "last_date": "2026-12-17",
  "applied_on_last_date": [
-  "2026-12-16|BYU Cougars|Weber State Wildcats",
-  "2026-12-16|Duke Blue Devils|Campbell Fighting Camels",
-  "2026-12-16|Ole Miss Rebels|Youngstown State Penguins",
-  "2026-12-16|Texas Tech Red Raiders|Incarnate Word Cardinals",
-  "2026-12-16|UConn Huskies|Delaware State Hornets"
+  "2026-12-17|Miami Hurricanes|Alcorn State Braves",
+  "2026-12-17|Tennessee Volunteers|Morehead State Eagles",
+  "2026-12-17|Texas Longhorns|Memphis Tigers",
+  "2026-12-17|West Virginia Mountaineers|Northern Arizona Lumberjacks"
  ]
 }
