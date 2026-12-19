@@ -1,6 +1,6 @@
 {
- "mu": 69.4274,
- "hfa": 5.2331,
+ "mu": 69.4099,
+ "hfa": 5.2461,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -815,11 +815,11 @@
    "gp": 55
   },
   "Northern Kentucky Norse": {
-   "off": 0.3445,
-   "dfn": 0.5723,
+   "off": -0.8336,
+   "dfn": 0.6949,
    "w": 24,
-   "l": 38,
-   "gp": 62
+   "l": 39,
+   "gp": 63
   },
   "Middle Tennessee Blue Raiders": {
    "off": -1.3139,
@@ -1116,11 +1116,11 @@
    "gp": 82
   },
   "Louisville Cardinals": {
-   "off": 16.9556,
-   "dfn": 18.1374,
-   "w": 60,
+   "off": 16.833,
+   "dfn": 19.3155,
+   "w": 61,
    "l": 20,
-   "gp": 80
+   "gp": 81
   },
   "UL Monroe Warhawks": {
    "off": 0.2871,
@@ -1333,11 +1333,11 @@
    "gp": 3
   },
   "Arizona State Sun Devils": {
-   "off": 0.831,
-   "dfn": 12.1946,
-   "w": 32,
+   "off": 1.3728,
+   "dfn": 13.1128,
+   "w": 33,
    "l": 33,
-   "gp": 65
+   "gp": 66
   },
   "Jacksonville State Gamecocks": {
    "off": -4.1389,
@@ -1977,11 +1977,11 @@
    "gp": 4
   },
   "Santa Clara Broncos": {
-   "off": 10.2696,
-   "dfn": -0.5023,
+   "off": 9.2702,
+   "dfn": -1.1957,
    "w": 36,
-   "l": 24,
-   "gp": 60
+   "l": 25,
+   "gp": 61
   },
   "UC Riverside Highlanders": {
    "off": -4.1477,
@@ -2019,11 +2019,11 @@
    "gp": 1
   },
   "Stanford Cardinal": {
-   "off": 5.8829,
-   "dfn": 5.248,
+   "off": 4.9647,
+   "dfn": 4.7062,
    "w": 35,
-   "l": 29,
-   "gp": 64
+   "l": 30,
+   "gp": 65
   },
   "Le Moyne Dolphins": {
    "off": -12.6864,
@@ -2047,11 +2047,11 @@
    "gp": 68
   },
   "Tennessee Lady Volunteers": {
-   "off": 16.2138,
-   "dfn": 6.2354,
-   "w": 39,
+   "off": 16.8073,
+   "dfn": 5.4535,
+   "w": 40,
    "l": 25,
-   "gp": 64
+   "gp": 65
   },
   "Samford Bulldogs": {
    "off": -2.6089,
@@ -2159,18 +2159,18 @@
    "gp": 2
   },
   "UMBC Retrievers": {
-   "off": -3.2129,
-   "dfn": 9.3147,
+   "off": -3.1446,
+   "dfn": 9.3005,
    "w": 29,
-   "l": 26,
-   "gp": 55
+   "l": 27,
+   "gp": 56
   },
   "Maryland Terrapins": {
-   "off": 17.4667,
-   "dfn": 13.3097,
-   "w": 56,
+   "off": 17.4809,
+   "dfn": 13.2414,
+   "w": 57,
    "l": 20,
-   "gp": 76
+   "gp": 77
   },
   "UNLV Lady Rebels": {
    "off": 5.9444,
@@ -2243,11 +2243,11 @@
    "gp": 1
   },
   "Washington Huskies": {
-   "off": 9.3103,
-   "dfn": 16.0332,
-   "w": 51,
+   "off": 10.0037,
+   "dfn": 17.0326,
+   "w": 52,
    "l": 26,
-   "gp": 77
+   "gp": 78
   },
   "Seattle U Redhawks": {
    "off": -5.7321,
@@ -2894,11 +2894,11 @@
    "gp": 3
   },
   "Baylor Bears": {
-   "off": 9.8294,
-   "dfn": 12.6608,
+   "off": 10.6113,
+   "dfn": 12.0673,
    "w": 55,
-   "l": 17,
-   "gp": 72
+   "l": 18,
+   "gp": 73
   },
   "Bradley Braves": {
    "off": -2.8411,
@@ -5400,13 +5400,13 @@
    "gp": 1
   }
  },
- "updated_from": 11680,
- "last_date": "2026-12-17",
+ "updated_from": 11685,
+ "last_date": "2026-12-18",
  "applied_on_last_date": [
-  "2026-12-17|Oklahoma Sooners|Southern Jaguars",
-  "2026-12-17|South Carolina Gamecocks|UAlbany Great Danes",
-  "2026-12-17|UCLA Bruins|Duke Blue Devils",
-  "2026-12-17|UConn Huskies|Creighton Bluejays",
-  "2026-12-17|USC Trojans|Miami Hurricanes"
+  "2026-12-18|Louisville Cardinals|Northern Kentucky Norse",
+  "2026-12-18|Maryland Terrapins|UMBC Retrievers",
+  "2026-12-18|Stanford Cardinal|Arizona State Sun Devils",
+  "2026-12-18|Tennessee Lady Volunteers|Baylor Bears",
+  "2026-12-18|Washington Huskies|Santa Clara Broncos"
  ]
 }
