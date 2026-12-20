@@ -1,6 +1,6 @@
 {
- "mu": 69.4099,
- "hfa": 5.2461,
+ "mu": 69.4375,
+ "hfa": 5.2944,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -311,11 +311,11 @@
    "gp": 6
   },
   "Duke Blue Devils": {
-   "off": 12.6431,
-   "dfn": 21.761,
+   "off": 13.5615,
+   "dfn": 21.0634,
    "w": 60,
-   "l": 19,
-   "gp": 79
+   "l": 20,
+   "gp": 80
   },
   "Radford Highlanders": {
    "off": 1.2301,
@@ -1207,11 +1207,11 @@
    "gp": 58
   },
   "Vanderbilt Commodores": {
-   "off": 19.9438,
-   "dfn": 12.0752,
-   "w": 58,
+   "off": 19.6754,
+   "dfn": 12.4738,
+   "w": 59,
    "l": 16,
-   "gp": 74
+   "gp": 75
   },
   "Lipscomb Bisons": {
    "off": -5.2117,
@@ -1235,11 +1235,11 @@
    "gp": 63
   },
   "Virginia Tech Hokies": {
-   "off": 9.8851,
-   "dfn": 9.8099,
-   "w": 42,
+   "off": 9.9581,
+   "dfn": 9.2975,
+   "w": 43,
    "l": 23,
-   "gp": 65
+   "gp": 66
   },
   "UNC Wilmington Seahawks": {
    "off": -7.9711,
@@ -1249,11 +1249,11 @@
    "gp": 62
   },
   "Wake Forest Demon Deacons": {
-   "off": -3.1476,
-   "dfn": 4.8107,
+   "off": -2.6352,
+   "dfn": 4.7377,
    "w": 23,
-   "l": 35,
-   "gp": 58
+   "l": 36,
+   "gp": 59
   },
   "Queens University Royals": {
    "off": -8.526,
@@ -2593,11 +2593,11 @@
    "gp": 64
   },
   "Western Illinois Leathernecks": {
-   "off": 4.8551,
-   "dfn": 8.0738,
+   "off": 3.9065,
+   "dfn": 7.8301,
    "w": 41,
-   "l": 21,
-   "gp": 62
+   "l": 22,
+   "gp": 63
   },
   "Culver Stockton Wildcats": {
    "off": -2.8859,
@@ -2971,11 +2971,11 @@
    "gp": 2
   },
   "Illinois Fighting Illini": {
-   "off": 14.2567,
-   "dfn": 15.5081,
-   "w": 53,
+   "off": 14.5004,
+   "dfn": 16.4567,
+   "w": 54,
    "l": 20,
-   "gp": 73
+   "gp": 74
   },
   "Loyola Maryland Greyhounds": {
    "off": -11.3719,
@@ -2985,11 +2985,11 @@
    "gp": 57
   },
   "Belmont Bruins": {
-   "off": 1.2787,
-   "dfn": 5.2145,
+   "off": 0.8801,
+   "dfn": 5.4829,
    "w": 44,
-   "l": 26,
-   "gp": 70
+   "l": 27,
+   "gp": 71
   },
   "Walsh Cavaliers": {
    "off": -2.1902,
@@ -3272,11 +3272,11 @@
    "gp": 1
   },
   "Texas Longhorns": {
-   "off": 24.7246,
-   "dfn": 22.605,
-   "w": 80,
+   "off": 25.4222,
+   "dfn": 21.6866,
+   "w": 81,
    "l": 5,
-   "gp": 85
+   "gp": 86
   },
   "Clinton Golden Bears": {
    "off": -6.4742,
@@ -5400,13 +5400,12 @@
    "gp": 1
   }
  },
- "updated_from": 11685,
- "last_date": "2026-12-18",
+ "updated_from": 11689,
+ "last_date": "2026-12-19",
  "applied_on_last_date": [
-  "2026-12-18|Louisville Cardinals|Northern Kentucky Norse",
-  "2026-12-18|Maryland Terrapins|UMBC Retrievers",
-  "2026-12-18|Stanford Cardinal|Arizona State Sun Devils",
-  "2026-12-18|Tennessee Lady Volunteers|Baylor Bears",
-  "2026-12-18|Washington Huskies|Santa Clara Broncos"
+  "2026-12-19|Duke Blue Devils|Texas Longhorns",
+  "2026-12-19|Illinois Fighting Illini|Western Illinois Leathernecks",
+  "2026-12-19|Vanderbilt Commodores|Belmont Bruins",
+  "2026-12-19|Virginia Tech Hokies|Wake Forest Demon Deacons"
  ]
 }

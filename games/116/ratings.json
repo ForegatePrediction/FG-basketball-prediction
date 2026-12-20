@@ -1,6 +1,6 @@
 {
- "mu": 78.3055,
- "hfa": 4.8937,
+ "mu": 78.3707,
+ "hfa": 5.0646,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -297,11 +297,11 @@
    "gp": 126
   },
   "Arizona Wildcats": {
-   "off": 16.1146,
-   "dfn": 11.8428,
-   "w": 118,
+   "off": 15.4725,
+   "dfn": 12.3298,
+   "w": 119,
    "l": 32,
-   "gp": 150
+   "gp": 151
   },
   "Nicholls Colonels": {
    "off": -1.8167,
@@ -311,11 +311,11 @@
    "gp": 124
   },
   "Arkansas Razorbacks": {
-   "off": 13.6542,
-   "dfn": 7.6124,
+   "off": 13.1672,
+   "dfn": 8.2545,
    "w": 88,
-   "l": 51,
-   "gp": 139
+   "l": 52,
+   "gp": 140
   },
   "North Dakota State Bison": {
    "off": 4.0732,
@@ -822,11 +822,11 @@
    "gp": 152
   },
   "Jacksonville Dolphins": {
-   "off": -3.0594,
-   "dfn": 8.0697,
+   "off": -3.8148,
+   "dfn": 7.1773,
    "w": 55,
-   "l": 63,
-   "gp": 118
+   "l": 64,
+   "gp": 119
   },
   "East Tennessee State Buccaneers": {
    "off": 1.2707,
@@ -1039,11 +1039,11 @@
    "gp": 1
   },
   "Gonzaga Bulldogs": {
-   "off": 10.1772,
-   "dfn": 13.7185,
+   "off": 10.2549,
+   "dfn": 13.8921,
    "w": 112,
-   "l": 30,
-   "gp": 142
+   "l": 31,
+   "gp": 143
   },
   "North Florida Ospreys": {
    "off": 3.0287,
@@ -1081,11 +1081,11 @@
    "gp": 128
   },
   "High Point Panthers": {
-   "off": 8.97,
-   "dfn": 9.3186,
+   "off": 8.5823,
+   "dfn": 7.5566,
    "w": 96,
-   "l": 35,
-   "gp": 131
+   "l": 36,
+   "gp": 132
   },
   "Pfeiffer Falcons": {
    "off": -6.3748,
@@ -1277,11 +1277,11 @@
    "gp": 4
   },
   "Kansas Jayhawks": {
-   "off": 10.4205,
-   "dfn": 14.6649,
-   "w": 97,
+   "off": 11.0947,
+   "dfn": 14.2853,
+   "w": 98,
    "l": 44,
-   "gp": 141
+   "gp": 142
   },
   "Omaha Mavericks": {
    "off": -1.8371,
@@ -1487,11 +1487,11 @@
    "gp": 121
   },
   "Michigan State Spartans": {
-   "off": 9.3487,
-   "dfn": 15.7856,
-   "w": 102,
+   "off": 9.1751,
+   "dfn": 15.7079,
+   "w": 103,
    "l": 44,
-   "gp": 146
+   "gp": 147
   },
   "Northern Arizona Lumberjacks": {
    "off": -1.9701,
@@ -1753,11 +1753,11 @@
    "gp": 120
   },
   "Ohio State Buckeyes": {
-   "off": 7.0862,
-   "dfn": 9.967,
+   "off": 7.4658,
+   "dfn": 9.2928,
    "w": 71,
-   "l": 61,
-   "gp": 132
+   "l": 62,
+   "gp": 133
   },
   "Robert Morris Colonials": {
    "off": 0.1101,
@@ -1977,11 +1977,11 @@
    "gp": 117
   },
   "Quinnipiac Bobcats": {
-   "off": 0.8127,
-   "dfn": 3.8665,
+   "off": -0.3536,
+   "dfn": 2.3541,
    "w": 82,
-   "l": 45,
-   "gp": 127
+   "l": 46,
+   "gp": 128
   },
   "Richmond Spiders": {
    "off": -1.0231,
@@ -2495,11 +2495,11 @@
    "gp": 123
   },
   "UCLA Bruins": {
-   "off": 9.3541,
-   "dfn": 13.7206,
-   "w": 100,
+   "off": 10.8665,
+   "dfn": 14.8869,
+   "w": 101,
    "l": 47,
-   "gp": 147
+   "gp": 148
   },
   "Sacramento State Hornets": {
    "off": 1.8031,
@@ -2551,11 +2551,11 @@
    "gp": 122
   },
   "USC Trojans": {
-   "off": 6.8039,
-   "dfn": 10.7084,
-   "w": 80,
+   "off": 7.6963,
+   "dfn": 11.4638,
+   "w": 81,
    "l": 57,
-   "gp": 137
+   "gp": 138
   },
   "Florida Gulf Coast Eagles": {
    "off": -1.1481,
@@ -2677,11 +2677,11 @@
    "gp": 116
   },
   "Wake Forest Demon Deacons": {
-   "off": 5.2553,
-   "dfn": 6.38,
+   "off": 4.9427,
+   "dfn": 5.7989,
    "w": 74,
-   "l": 57,
-   "gp": 131
+   "l": 58,
+   "gp": 132
   },
   "Fairfield Stags": {
    "off": -2.7836,
@@ -2719,11 +2719,11 @@
    "gp": 126
   },
   "West Virginia Mountaineers": {
-   "off": 1.3326,
-   "dfn": 14.4876,
-   "w": 68,
+   "off": 1.9137,
+   "dfn": 14.8002,
+   "w": 69,
    "l": 62,
-   "gp": 130
+   "gp": 131
   },
   "Mount St. Mary's Mountaineers": {
    "off": -5.9676,
@@ -2964,11 +2964,11 @@
    "gp": 2
   },
   "LSU Tigers": {
-   "off": 9.8231,
-   "dfn": 6.7757,
-   "w": 65,
+   "off": 11.5851,
+   "dfn": 7.1634,
+   "w": 66,
    "l": 64,
-   "gp": 129
+   "gp": 130
   },
   "Louisville Cardinals": {
    "off": 9.925,
@@ -7101,14 +7101,15 @@
    "gp": 1
   }
  },
- "updated_from": 23901,
- "last_date": "2026-12-18",
+ "updated_from": 23908,
+ "last_date": "2026-12-19",
  "applied_on_last_date": [
-  "2026-12-18|Duke Blue Devils|Grambling Tigers",
-  "2026-12-18|Florida Gators|Grand Canyon Lopes",
-  "2026-12-18|Indiana Hoosiers|Missouri Tigers",
-  "2026-12-18|Nebraska Cornhuskers|Mount St. Mary's Mountaineers",
-  "2026-12-18|Texas A&M Aggies|Holy Cross Crusaders",
-  "2026-12-18|Vanderbilt Commodores|Southern Indiana Screaming Eagles"
+  "2026-12-19|Arizona Wildcats|Arkansas Razorbacks",
+  "2026-12-19|LSU Tigers|High Point Panthers",
+  "2026-12-19|Michigan State Spartans|Gonzaga Bulldogs",
+  "2026-12-19|Ohio State Buckeyes|Kansas Jayhawks",
+  "2026-12-19|UCLA Bruins|Quinnipiac Bobcats",
+  "2026-12-19|USC Trojans|Jacksonville Dolphins",
+  "2026-12-19|Wake Forest Demon Deacons|West Virginia Mountaineers"
  ]
 }
