@@ -1,6 +1,6 @@
 {
- "mu": 106.8445,
- "hfa": 2.5509,
+ "mu": 106.7502,
+ "hfa": 2.5087,
  "teams": {
   "Guangdong": {
    "off": -9.6115,
@@ -17,18 +17,18 @@
    "gp": 321
   },
   "Jiangsu Dragons": {
-   "off": -15.9753,
-   "dfn": 10.7699,
+   "off": -16.3494,
+   "dfn": 11.2928,
    "w": 65,
-   "l": 229,
-   "gp": 294
+   "l": 230,
+   "gp": 295
   },
   "Qingdao": {
-   "off": -9.346,
-   "dfn": 12.7118,
-   "w": 163,
+   "off": -8.3611,
+   "dfn": 12.7896,
+   "w": 164,
    "l": 142,
-   "gp": 305
+   "gp": 306
   },
   "Bayi Rockets": {
    "off": -6.9126,
@@ -38,11 +38,11 @@
    "gp": 1
   },
   "Beijing": {
-   "off": -3.5633,
-   "dfn": 16.5688,
-   "w": 196,
+   "off": -3.8388,
+   "dfn": 16.627,
+   "w": 197,
    "l": 124,
-   "gp": 320
+   "gp": 321
   },
   "Fujian": {
    "off": -5.852,
@@ -73,11 +73,11 @@
    "gp": 309
   },
   "Jilin": {
-   "off": -11.3929,
-   "dfn": 5.3948,
-   "w": 126,
+   "off": -11.4395,
+   "dfn": 6.2796,
+   "w": 127,
    "l": 172,
-   "gp": 298
+   "gp": 299
   },
   "Nanjing Tongxi": {
    "off": -6.9358,
@@ -87,11 +87,11 @@
    "gp": 293
   },
   "Shenzhen": {
-   "off": -7.8137,
-   "dfn": 7.1751,
+   "off": -9.2424,
+   "dfn": 7.3218,
    "w": 178,
-   "l": 133,
-   "gp": 311
+   "l": 134,
+   "gp": 312
   },
   "Sichuan": {
    "off": -22.6389,
@@ -108,11 +108,11 @@
    "gp": 342
   },
   "Shanghai": {
-   "off": -2.906,
-   "dfn": 12.6001,
-   "w": 206,
+   "off": -3.4289,
+   "dfn": 12.9742,
+   "w": 207,
    "l": 113,
-   "gp": 319
+   "gp": 320
   },
   "Beijing Royal Fighters": {
    "off": -2.6935,
@@ -122,39 +122,41 @@
    "gp": 300
   },
   "Shandong": {
-   "off": -7.8296,
-   "dfn": 10.2379,
-   "w": 167,
+   "off": -7.9763,
+   "dfn": 11.6666,
+   "w": 168,
    "l": 139,
-   "gp": 306
+   "gp": 307
   },
   "Liaoning": {
-   "off": -5.3065,
-   "dfn": 7.2401,
+   "off": -5.3647,
+   "dfn": 7.5156,
    "w": 252,
-   "l": 86,
-   "gp": 338
+   "l": 87,
+   "gp": 339
   },
   "Tianjin": {
-   "off": -2.1932,
-   "dfn": 1.612,
+   "off": -3.078,
+   "dfn": 1.6586,
    "w": 93,
-   "l": 200,
-   "gp": 293
+   "l": 201,
+   "gp": 294
   },
   "Ningbo Rockets": {
-   "off": -16.8245,
-   "dfn": 9.4397,
+   "off": -16.9023,
+   "dfn": 8.4548,
    "w": 45,
-   "l": 194,
-   "gp": 239
+   "l": 195,
+   "gp": 240
   }
  },
- "updated_from": 3055,
- "last_date": "2026-12-19",
+ "updated_from": 3060,
+ "last_date": "2026-12-20",
  "applied_on_last_date": [
-  "2026-12-19|Fujian|Zhejiang Chouzhou",
-  "2026-12-19|Guangdong|Beijing Royal Fighters",
-  "2026-12-19|Zhejiang Guangsha|Sichuan"
+  "2026-12-20|Beijing|Liaoning",
+  "2026-12-20|Qingdao|Ningbo Rockets",
+  "2026-12-20|Shandong|Shenzhen",
+  "2026-12-20|Shanghai|Jiangsu Dragons",
+  "2026-12-20|Tianjin|Jilin"
  ]
 }
