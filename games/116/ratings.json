@@ -1,6 +1,6 @@
 {
- "mu": 78.2004,
- "hfa": 4.9652,
+ "mu": 78.2282,
+ "hfa": 4.9561,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -115,11 +115,11 @@
    "gp": 14
   },
   "Milwaukee Panthers": {
-   "off": 0.6217,
-   "dfn": 4.3164,
+   "off": 0.4493,
+   "dfn": 4.29,
    "w": 70,
-   "l": 58,
-   "gp": 128
+   "l": 59,
+   "gp": 129
   },
   "Milwaukee Engineering Raiders": {
    "off": -5.1393,
@@ -983,11 +983,11 @@
    "gp": 9
   },
   "George Washington Revolutionaries": {
-   "off": 5.189,
-   "dfn": 5.974,
-   "w": 66,
+   "off": 5.5515,
+   "dfn": 7.3754,
+   "w": 67,
    "l": 58,
-   "gp": 124
+   "gp": 125
   },
   "Virginia State Trojans": {
    "off": -3.1732,
@@ -1046,11 +1046,11 @@
    "gp": 143
   },
   "North Florida Ospreys": {
-   "off": 3.0287,
-   "dfn": -5.5863,
+   "off": 2.9055,
+   "dfn": -5.3757,
    "w": 50,
-   "l": 68,
-   "gp": 118
+   "l": 69,
+   "gp": 119
   },
   "Grambling Tigers": {
    "off": -7.9673,
@@ -1123,11 +1123,11 @@
    "gp": 124
   },
   "Illinois Fighting Illini": {
-   "off": 23.3736,
-   "dfn": 12.6562,
-   "w": 104,
+   "off": 23.8644,
+   "dfn": 11.6447,
+   "w": 105,
    "l": 42,
-   "gp": 146
+   "gp": 147
   },
   "Eastern Illinois Panthers": {
    "off": -7.7654,
@@ -1473,11 +1473,11 @@
    "gp": 122
   },
   "Miami Hurricanes": {
-   "off": 12.3648,
-   "dfn": 14.3987,
-   "w": 80,
+   "off": 12.7565,
+   "dfn": 13.9401,
+   "w": 81,
    "l": 58,
-   "gp": 138
+   "gp": 139
   },
   "Lafayette Leopards": {
    "off": -5.4691,
@@ -1529,11 +1529,11 @@
    "gp": 127
   },
   "Missouri Tigers": {
-   "off": 3.5838,
-   "dfn": 6.7819,
+   "off": 4.5953,
+   "dfn": 6.2911,
    "w": 70,
-   "l": 61,
-   "gp": 131
+   "l": 62,
+   "gp": 132
   },
   "Southern Indiana Screaming Eagles": {
    "off": -2.8551,
@@ -2166,11 +2166,11 @@
    "gp": 123
   },
   "South Carolina Upstate Spartans": {
-   "off": -2.4458,
-   "dfn": 5.0583,
+   "off": -1.9872,
+   "dfn": 4.6666,
    "w": 40,
-   "l": 76,
-   "gp": 116
+   "l": 77,
+   "gp": 117
   },
   "Brevard Tornados": {
    "off": -8.2348,
@@ -2334,11 +2334,11 @@
    "gp": 120
   },
   "Texas A&M Aggies": {
-   "off": 9.6087,
-   "dfn": 6.2544,
-   "w": 87,
+   "off": 9.3981,
+   "dfn": 6.3776,
+   "w": 88,
    "l": 45,
-   "gp": 132
+   "gp": 133
   },
   "UL Monroe Warhawks": {
    "off": -3.0608,
@@ -2579,11 +2579,11 @@
    "gp": 5
   },
   "Utah State Aggies": {
-   "off": 12.0382,
-   "dfn": 11.499,
+   "off": 10.6368,
+   "dfn": 11.1365,
    "w": 110,
-   "l": 28,
-   "gp": 138
+   "l": 29,
+   "gp": 139
   },
   "Utah Valley Wolverines": {
    "off": 6.0782,
@@ -2621,11 +2621,11 @@
    "gp": 120
   },
   "Vanderbilt Commodores": {
-   "off": 13.6891,
-   "dfn": 13.9808,
-   "w": 88,
+   "off": 13.7155,
+   "dfn": 14.1532,
+   "w": 89,
    "l": 55,
-   "gp": 143
+   "gp": 144
   },
   "Memphis Tigers": {
    "off": 7.2405,
@@ -7101,16 +7101,13 @@
    "gp": 1
   }
  },
- "updated_from": 23916,
- "last_date": "2026-12-20",
+ "updated_from": 23921,
+ "last_date": "2026-12-21",
  "applied_on_last_date": [
-  "2026-12-20|Florida State Seminoles|Houston Cougars",
-  "2026-12-20|Nebraska Cornhuskers|Fairleigh Dickinson Knights",
-  "2026-12-20|Ole Miss Rebels|NC State Wolfpack",
-  "2026-12-20|San Diego State Aztecs|BYU Cougars",
-  "2026-12-20|St. John's Red Storm|DePaul Blue Demons",
-  "2026-12-20|Tennessee Volunteers|Marist Red Foxes",
-  "2026-12-20|Tulsa Golden Hurricane|Utah State Aggies",
-  "2026-12-20|Virginia Cavaliers|UConn Huskies"
+  "2026-12-21|Miami Hurricanes|South Carolina Upstate Spartans",
+  "2026-12-21|Missouri Tigers|Illinois Fighting Illini",
+  "2026-12-21|Texas A&M Aggies|North Florida Ospreys",
+  "2026-12-21|Utah State Aggies|George Washington Revolutionaries",
+  "2026-12-21|Vanderbilt Commodores|Milwaukee Panthers"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "mu": 110.4018,
- "hfa": 1.4042,
+ "mu": 110.4016,
+ "hfa": 1.385,
  "teams": {
   "Illawarra Hawks": {
    "off": -3.6921,
@@ -24,11 +24,11 @@
    "gp": 161
   },
   "Tasmania JackJumpers": {
-   "off": -11.8683,
-   "dfn": 11.8258,
+   "off": -12.2525,
+   "dfn": 11.4476,
    "w": 81,
-   "l": 75,
-   "gp": 156
+   "l": 76,
+   "gp": 157
   },
   "Melbourne United": {
    "off": -4.0625,
@@ -66,17 +66,16 @@
    "gp": 154
   },
   "Adelaide 36ers": {
-   "off": -10.8798,
-   "dfn": 10.5342,
-   "w": 79,
+   "off": -10.5016,
+   "dfn": 10.9184,
+   "w": 80,
    "l": 79,
-   "gp": 158
+   "gp": 159
   }
  },
- "updated_from": 790,
- "last_date": "2026-12-20",
+ "updated_from": 791,
+ "last_date": "2026-12-21",
  "applied_on_last_date": [
-  "2026-12-20|Cairns Taipans|Perth Wildcats",
-  "2026-12-20|Illawarra Hawks|Melbourne United"
+  "2026-12-21|Tasmania JackJumpers|Adelaide 36ers"
  ]
 }
