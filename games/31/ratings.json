@@ -1,6 +1,6 @@
 {
- "mu": 106.6645,
- "hfa": 2.4201,
+ "mu": 106.6703,
+ "hfa": 2.4292,
  "teams": {
   "Guangdong": {
    "off": -10.1,
@@ -17,11 +17,11 @@
    "gp": 322
   },
   "Jiangsu Dragons": {
-   "off": -16.3494,
-   "dfn": 11.2928,
+   "off": -15.6107,
+   "dfn": 11.05,
    "w": 65,
-   "l": 230,
-   "gp": 295
+   "l": 231,
+   "gp": 296
   },
   "Qingdao": {
    "off": -8.3611,
@@ -38,11 +38,11 @@
    "gp": 1
   },
   "Beijing": {
-   "off": -3.8388,
-   "dfn": 16.627,
-   "w": 197,
+   "off": -3.596,
+   "dfn": 15.8883,
+   "w": 198,
    "l": 124,
-   "gp": 321
+   "gp": 322
   },
   "Fujian": {
    "off": -6.096,
@@ -73,11 +73,11 @@
    "gp": 310
   },
   "Jilin": {
-   "off": -11.4395,
-   "dfn": 6.2796,
-   "w": 127,
+   "off": -11.5009,
+   "dfn": 7.0261,
+   "w": 128,
    "l": 172,
-   "gp": 299
+   "gp": 300
   },
   "Nanjing Tongxi": {
    "off": -7.3946,
@@ -122,11 +122,11 @@
    "gp": 301
   },
   "Shandong": {
-   "off": -7.9763,
-   "dfn": 11.6666,
+   "off": -8.7228,
+   "dfn": 11.728,
    "w": 168,
-   "l": 139,
-   "gp": 307
+   "l": 140,
+   "gp": 308
   },
   "Liaoning": {
    "off": -5.3647,
@@ -150,13 +150,10 @@
    "gp": 240
   }
  },
- "updated_from": 3065,
- "last_date": "2026-12-21",
+ "updated_from": 3067,
+ "last_date": "2026-12-22",
  "applied_on_last_date": [
-  "2026-12-21|Beijing Royal Fighters|Zhejiang Guangsha",
-  "2026-12-21|Fujian|Nanjing Tongxi",
-  "2026-12-21|Sichuan|Guangdong",
-  "2026-12-21|Xinjiang|Guangzhou",
-  "2026-12-21|Zhejiang Chouzhou|Shanxi Zhongyu"
+  "2026-12-22|Beijing|Jiangsu Dragons",
+  "2026-12-22|Jilin|Shandong"
  ]
 }

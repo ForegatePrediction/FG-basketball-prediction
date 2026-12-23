@@ -1,6 +1,6 @@
 {
- "mu": 69.4411,
- "hfa": 5.2538,
+ "mu": 69.4666,
+ "hfa": 5.328,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -108,11 +108,11 @@
    "gp": 68
   },
   "Old Dominion Monarchs": {
-   "off": 1.8751,
-   "dfn": 2.8586,
+   "off": 1.1577,
+   "dfn": 1.3749,
    "w": 34,
-   "l": 30,
-   "gp": 64
+   "l": 31,
+   "gp": 65
   },
   "Bellarmine Knights": {
    "off": -13.3648,
@@ -2971,11 +2971,11 @@
    "gp": 2
   },
   "Illinois Fighting Illini": {
-   "off": 13.4351,
-   "dfn": 16.359,
-   "w": 55,
+   "off": 14.9188,
+   "dfn": 17.0764,
+   "w": 56,
    "l": 20,
-   "gp": 75
+   "gp": 76
   },
   "Loyola Maryland Greyhounds": {
    "off": -11.3719,
@@ -5400,18 +5400,9 @@
    "gp": 1
   }
  },
- "updated_from": 11711,
- "last_date": "2026-12-21",
+ "updated_from": 11712,
+ "last_date": "2026-12-22",
  "applied_on_last_date": [
-  "2026-12-21|Arizona State Sun Devils|Utah Utes",
-  "2026-12-21|Iowa Hawkeyes|Northern Illinois Huskies",
-  "2026-12-21|Michigan Wolverines|Detroit Mercy Titans",
-  "2026-12-21|Oklahoma Sooners|UL Monroe Warhawks",
-  "2026-12-21|Ole Miss Rebels|South Dakota State Jackrabbits",
-  "2026-12-21|South Carolina Gamecocks|Notre Dame Fighting Irish",
-  "2026-12-21|Stanford Cardinal|Ohio State Buckeyes",
-  "2026-12-21|USC Trojans|Duke Blue Devils",
-  "2026-12-21|Vanderbilt Commodores|Tennessee State Lady Tigers",
-  "2026-12-21|Virginia Tech Hokies|Radford Highlanders"
+  "2026-12-22|Illinois Fighting Illini|Old Dominion Monarchs"
  ]
 }
