@@ -1,6 +1,6 @@
 {
- "mu": 78.1884,
- "hfa": 5.0576,
+ "mu": 78.1957,
+ "hfa": 5.0762,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -1179,11 +1179,11 @@
    "gp": 121
   },
   "Indiana Hoosiers": {
-   "off": 6.9858,
-   "dfn": 11.5012,
-   "w": 81,
+   "off": 7.3702,
+   "dfn": 11.3943,
+   "w": 82,
    "l": 52,
-   "gp": 133
+   "gp": 134
   },
   "Morehead State Eagles": {
    "off": -1.6696,
@@ -1382,11 +1382,11 @@
    "gp": 128
   },
   "Fairleigh Dickinson Knights": {
-   "off": -7.4694,
-   "dfn": 4.6385,
+   "off": -7.3625,
+   "dfn": 4.2541,
    "w": 57,
-   "l": 71,
-   "gp": 128
+   "l": 72,
+   "gp": 129
   },
   "Loyola Marymount Lions": {
    "off": -1.5267,
@@ -1508,11 +1508,11 @@
    "gp": 126
   },
   "Western Michigan Broncos": {
-   "off": 0.0267,
-   "dfn": 3.0971,
+   "off": -0.2601,
+   "dfn": 3.4517,
    "w": 39,
-   "l": 79,
-   "gp": 118
+   "l": 80,
+   "gp": 119
   },
   "Mississippi State Bulldogs": {
    "off": 4.5528,
@@ -2509,11 +2509,11 @@
    "gp": 121
   },
   "UConn Huskies": {
-   "off": 7.3096,
-   "dfn": 17.5799,
-   "w": 128,
+   "off": 7.6516,
+   "dfn": 17.5515,
+   "w": 129,
    "l": 30,
-   "gp": 158
+   "gp": 159
   },
   "Stonehill Skyhawks": {
    "off": -9.6875,
@@ -2551,11 +2551,11 @@
    "gp": 122
   },
   "USC Trojans": {
-   "off": 7.6963,
-   "dfn": 11.4638,
-   "w": 81,
+   "off": 7.3417,
+   "dfn": 11.7506,
+   "w": 82,
    "l": 57,
-   "gp": 138
+   "gp": 139
   },
   "Florida Gulf Coast Eagles": {
    "off": -1.1481,
@@ -2873,11 +2873,11 @@
    "gp": 123
   },
   "Georgetown Hoyas": {
-   "off": 1.9022,
-   "dfn": 9.2917,
+   "off": 1.9306,
+   "dfn": 8.9497,
    "w": 47,
-   "l": 79,
-   "gp": 126
+   "l": 80,
+   "gp": 127
   },
   "Hartford Hawks": {
    "off": -10.2776,
@@ -7101,19 +7101,11 @@
    "gp": 1
   }
  },
- "updated_from": 23932,
- "last_date": "2026-12-22",
+ "updated_from": 23935,
+ "last_date": "2026-12-23",
  "applied_on_last_date": [
-  "2026-12-22|Arizona Wildcats|Northern Illinois Huskies",
-  "2026-12-22|Florida Gators|Florida A&M Rattlers",
-  "2026-12-22|Kansas Jayhawks|Indiana State Sycamores",
-  "2026-12-22|Kentucky Wildcats|Sacred Heart Pioneers",
-  "2026-12-22|LSU Tigers|Louisiana Ragin' Cajuns",
-  "2026-12-22|Michigan State Spartans|Oakland Golden Grizzlies",
-  "2026-12-22|Ole Miss Rebels|Southern Miss Golden Eagles",
-  "2026-12-22|Texas Longhorns|Prairie View A&M Panthers",
-  "2026-12-22|Texas Tech Red Raiders|Duke Blue Devils",
-  "2026-12-22|UCLA Bruins|UC Riverside Highlanders",
-  "2026-12-22|West Virginia Mountaineers|South Carolina State Bulldogs"
+  "2026-12-23|Indiana Hoosiers|Fairleigh Dickinson Knights",
+  "2026-12-23|UConn Huskies|Georgetown Hoyas",
+  "2026-12-23|USC Trojans|Western Michigan Broncos"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "mu": 69.4666,
- "hfa": 5.328,
+ "mu": 69.5419,
+ "hfa": 5.3833,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -3083,11 +3083,11 @@
    "gp": 61
   },
   "UConn Huskies": {
-   "off": 19.8306,
-   "dfn": 20.8132,
-   "w": 79,
+   "off": 20.984,
+   "dfn": 19.7068,
+   "w": 80,
    "l": 8,
-   "gp": 87
+   "gp": 88
   },
   "Arlington Baptist Patriots": {
    "off": -7.5497,
@@ -3286,11 +3286,11 @@
    "gp": 4
   },
   "Villanova Wildcats": {
-   "off": 6.5788,
-   "dfn": 9.5213,
+   "off": 7.6852,
+   "dfn": 8.3679,
    "w": 45,
-   "l": 25,
-   "gp": 70
+   "l": 26,
+   "gp": 71
   },
   "Paine Lions": {
    "off": -2.7642,
@@ -5400,9 +5400,9 @@
    "gp": 1
   }
  },
- "updated_from": 11712,
- "last_date": "2026-12-22",
+ "updated_from": 11713,
+ "last_date": "2026-12-23",
  "applied_on_last_date": [
-  "2026-12-22|Illinois Fighting Illini|Old Dominion Monarchs"
+  "2026-12-23|Villanova Wildcats|UConn Huskies"
  ]
 }

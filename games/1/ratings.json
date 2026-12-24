@@ -1,6 +1,6 @@
 {
- "mu": 110.385,
- "hfa": 1.378,
+ "mu": 110.3755,
+ "hfa": 1.3428,
  "teams": {
   "Illawarra Hawks": {
    "off": -3.6921,
@@ -31,11 +31,11 @@
    "gp": 157
   },
   "Melbourne United": {
-   "off": -4.0625,
-   "dfn": 9.4929,
+   "off": -4.7657,
+   "dfn": 9.0756,
    "w": 104,
-   "l": 64,
-   "gp": 168
+   "l": 65,
+   "gp": 169
   },
   "New Zealand Breakers": {
    "off": -9.9803,
@@ -59,11 +59,11 @@
    "gp": 148
   },
   "Cairns Taipans": {
-   "off": -8.8475,
-   "dfn": 4.98,
-   "w": 64,
+   "off": -8.4302,
+   "dfn": 5.6832,
+   "w": 65,
    "l": 90,
-   "gp": 154
+   "gp": 155
   },
   "Adelaide 36ers": {
    "off": -10.5016,
@@ -73,9 +73,9 @@
    "gp": 159
   }
  },
- "updated_from": 792,
- "last_date": "2026-12-22",
+ "updated_from": 793,
+ "last_date": "2026-12-23",
  "applied_on_last_date": [
-  "2026-12-22|New Zealand Breakers|Brisbane Bullets"
+  "2026-12-23|Melbourne United|Cairns Taipans"
  ]
 }
