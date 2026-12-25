@@ -1,97 +1,97 @@
 {
- "mu": 111.5157,
- "hfa": 0.9647,
+ "mu": 111.5113,
+ "hfa": 0.8312,
  "teams": {
   "Boston Celtics": {
-   "off": 2.6792,
-   "dfn": 7.3112,
-   "w": 312,
+   "off": 2.3531,
+   "dfn": 7.2972,
+   "w": 313,
    "l": 124,
-   "gp": 436
+   "gp": 437
   },
   "Charlotte Hornets": {
-   "off": -5.4391,
-   "dfn": 5.6287,
-   "w": 128,
+   "off": -3.7151,
+   "dfn": 5.0828,
+   "w": 129,
    "l": 252,
-   "gp": 380
+   "gp": 381
   },
   "Golden State Warriors": {
-   "off": 0.8164,
-   "dfn": -0.887,
+   "off": 0.5227,
+   "dfn": -1.1112,
    "w": 222,
-   "l": 189,
-   "gp": 411
+   "l": 190,
+   "gp": 412
   },
   "Washington Wizards": {
-   "off": -1.0034,
-   "dfn": -2.8451,
+   "off": -1.1442,
+   "dfn": -3.3544,
    "w": 105,
-   "l": 271,
-   "gp": 376
+   "l": 272,
+   "gp": 377
   },
   "Houston Rockets": {
-   "off": 4.3673,
-   "dfn": 4.5017,
-   "w": 209,
+   "off": 4.8427,
+   "dfn": 5.0859,
+   "w": 210,
    "l": 180,
-   "gp": 389
+   "gp": 390
   },
   "San Antonio Spurs": {
-   "off": 1.1389,
-   "dfn": 7.9801,
-   "w": 189,
+   "off": 0.0082,
+   "dfn": 8.7527,
+   "w": 190,
    "l": 218,
-   "gp": 407
+   "gp": 408
   },
   "Milwaukee Bucks": {
-   "off": -1.0085,
-   "dfn": -6.102,
+   "off": -1.8426,
+   "dfn": -5.1037,
    "w": 205,
-   "l": 193,
-   "gp": 398
+   "l": 194,
+   "gp": 399
   },
   "Memphis Grizzlies": {
-   "off": -0.2537,
-   "dfn": 3.7741,
-   "w": 186,
+   "off": 1.5737,
+   "dfn": 4.0004,
+   "w": 187,
    "l": 208,
-   "gp": 394
+   "gp": 395
   },
   "Toronto Raptors": {
-   "off": 0.0604,
-   "dfn": 1.6475,
+   "off": -0.1659,
+   "dfn": -0.1799,
    "w": 173,
-   "l": 216,
-   "gp": 389
+   "l": 217,
+   "gp": 390
   },
   "Utah Jazz": {
-   "off": 1.5094,
-   "dfn": -5.2785,
-   "w": 125,
+   "off": 2.746,
+   "dfn": -5.2919,
+   "w": 126,
    "l": 255,
-   "gp": 380
+   "gp": 381
   },
   "Brooklyn Nets": {
-   "off": -1.6797,
-   "dfn": -0.1771,
+   "off": -2.4523,
+   "dfn": 0.9536,
    "w": 144,
-   "l": 236,
-   "gp": 380
+   "l": 237,
+   "gp": 381
   },
   "Philadelphia 76ers": {
-   "off": -1.2936,
-   "dfn": -0.1358,
+   "off": -1.8778,
+   "dfn": -0.6112,
    "w": 214,
-   "l": 193,
-   "gp": 407
+   "l": 194,
+   "gp": 408
   },
   "Phoenix Suns": {
-   "off": 1.994,
-   "dfn": 0.8264,
+   "off": 0.0224,
+   "dfn": 1.0082,
    "w": 209,
-   "l": 191,
-   "gp": 400
+   "l": 192,
+   "gp": 401
   },
   "ADELAIDE 36ers": {
    "off": 0.4174,
@@ -101,123 +101,123 @@
    "gp": 2
   },
   "Denver Nuggets": {
-   "off": 4.5398,
-   "dfn": -1.8212,
-   "w": 273,
+   "off": 5.6693,
+   "dfn": -1.3985,
+   "w": 274,
    "l": 158,
-   "gp": 431
+   "gp": 432
   },
   "Oklahoma City Thunder": {
-   "off": 2.077,
-   "dfn": 0.4602,
-   "w": 294,
+   "off": 1.4925,
+   "dfn": 1.2668,
+   "w": 295,
    "l": 140,
-   "gp": 434
+   "gp": 435
   },
   "LA Clippers": {
-   "off": -3.0581,
-   "dfn": -1.6134,
-   "w": 210,
+   "off": -2.8339,
+   "dfn": -1.3197,
+   "w": 211,
    "l": 183,
-   "gp": 393
+   "gp": 394
   },
   "Portland Trail Blazers": {
-   "off": -0.4614,
-   "dfn": 2.8067,
+   "off": -0.4474,
+   "dfn": 3.1328,
    "w": 159,
-   "l": 224,
-   "gp": 383
-  },
-  "Los Angeles Lakers": {
-   "off": 2.7808,
-   "dfn": 2.828,
-   "w": 240,
-   "l": 184,
-   "gp": 424
-  },
-  "Sacramento Kings": {
-   "off": -4.2785,
-   "dfn": -4.5167,
-   "w": 169,
-   "l": 219,
-   "gp": 388
-  },
-  "Orlando Magic": {
-   "off": -1.8976,
-   "dfn": 5.7932,
-   "w": 205,
-   "l": 192,
-   "gp": 397
-  },
-  "Miami Heat": {
-   "off": 7.1312,
-   "dfn": -2.2512,
-   "w": 219,
-   "l": 201,
-   "gp": 420
-  },
-  "Minnesota Timberwolves": {
-   "off": 2.9724,
-   "dfn": 1.6657,
-   "w": 257,
-   "l": 176,
-   "gp": 433
-  },
-  "New York Knicks": {
-   "off": -3.8884,
-   "dfn": 6.5771,
-   "w": 267,
-   "l": 173,
-   "gp": 440
-  },
-  "Detroit Pistons": {
-   "off": 0.2053,
-   "dfn": 4.9436,
-   "w": 170,
-   "l": 226,
-   "gp": 396
-  },
-  "Indiana Pacers": {
-   "off": 3.2849,
-   "dfn": -0.3675,
-   "w": 195,
-   "l": 222,
-   "gp": 417
-  },
-  "Chicago Bulls": {
-   "off": 3.6173,
-   "dfn": -3.3528,
-   "w": 176,
-   "l": 208,
+   "l": 225,
    "gp": 384
   },
-  "New Orleans Pelicans": {
-   "off": -0.5703,
-   "dfn": -4.1615,
-   "w": 158,
+  "Los Angeles Lakers": {
+   "off": 2.3581,
+   "dfn": 1.6985,
+   "w": 240,
+   "l": 185,
+   "gp": 425
+  },
+  "Sacramento Kings": {
+   "off": -4.1031,
+   "dfn": -4.3444,
+   "w": 169,
+   "l": 220,
+   "gp": 389
+  },
+  "Orlando Magic": {
+   "off": -1.3517,
+   "dfn": 4.0692,
+   "w": 205,
+   "l": 193,
+   "gp": 398
+  },
+  "Miami Heat": {
+   "off": 6.3468,
+   "dfn": -3.7867,
+   "w": 219,
+   "l": 202,
+   "gp": 421
+  },
+  "Minnesota Timberwolves": {
+   "off": 1.9741,
+   "dfn": 2.4998,
+   "w": 258,
+   "l": 176,
+   "gp": 434
+  },
+  "New York Knicks": {
+   "off": -3.875,
+   "dfn": 5.3405,
+   "w": 267,
+   "l": 174,
+   "gp": 441
+  },
+  "Detroit Pistons": {
+   "off": -0.292,
+   "dfn": 3.7569,
+   "w": 170,
    "l": 227,
+   "gp": 397
+  },
+  "Indiana Pacers": {
+   "off": 3.1031,
+   "dfn": 1.6041,
+   "w": 196,
+   "l": 222,
+   "gp": 418
+  },
+  "Chicago Bulls": {
+   "off": 5.1528,
+   "dfn": -2.5684,
+   "w": 177,
+   "l": 208,
    "gp": 385
   },
+  "New Orleans Pelicans": {
+   "off": -1.3769,
+   "dfn": -3.577,
+   "w": 158,
+   "l": 228,
+   "gp": 386
+  },
   "Cleveland Cavaliers": {
-   "off": 2.1674,
-   "dfn": -3.012,
-   "w": 250,
+   "off": 2.6767,
+   "dfn": -2.8712,
+   "w": 251,
    "l": 169,
-   "gp": 419
+   "gp": 420
   },
   "Atlanta Hawks": {
-   "off": 1.6854,
-   "dfn": 1.4327,
-   "w": 196,
+   "off": 2.8721,
+   "dfn": 1.93,
+   "w": 197,
    "l": 197,
-   "gp": 393
+   "gp": 394
   },
   "Dallas Mavericks": {
-   "off": 3.8558,
-   "dfn": -0.0273,
-   "w": 192,
+   "off": 3.6835,
+   "dfn": -0.2027,
+   "w": 193,
    "l": 206,
-   "gp": 398
+   "gp": 399
   },
   "Ra'Anana": {
    "off": -2.936,
@@ -374,11 +374,23 @@
    "gp": 1
   }
  },
- "updated_from": 6062,
- "last_date": "2026-12-23",
+ "updated_from": 6077,
+ "last_date": "2026-12-24",
  "applied_on_last_date": [
-  "2026-12-23|Golden State Warriors|Dallas Mavericks",
-  "2026-12-23|Oklahoma City Thunder|Detroit Pistons",
-  "2026-12-23|Washington Wizards|Toronto Raptors"
+  "2026-12-24|Atlanta Hawks|Detroit Pistons",
+  "2026-12-24|Boston Celtics|Portland Trail Blazers",
+  "2026-12-24|Brooklyn Nets|San Antonio Spurs",
+  "2026-12-24|LA Clippers|Golden State Warriors",
+  "2026-12-24|Los Angeles Lakers|Denver Nuggets",
+  "2026-12-24|Memphis Grizzlies|Toronto Raptors",
+  "2026-12-24|Miami Heat|Chicago Bulls",
+  "2026-12-24|Milwaukee Bucks|Minnesota Timberwolves",
+  "2026-12-24|New Orleans Pelicans|Oklahoma City Thunder",
+  "2026-12-24|New York Knicks|Utah Jazz",
+  "2026-12-24|Orlando Magic|Charlotte Hornets",
+  "2026-12-24|Philadelphia 76ers|Houston Rockets",
+  "2026-12-24|Phoenix Suns|Indiana Pacers",
+  "2026-12-24|Sacramento Kings|Dallas Mavericks",
+  "2026-12-24|Washington Wizards|Cleveland Cavaliers"
  ]
 }

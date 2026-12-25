@@ -1,6 +1,6 @@
 {
- "mu": 106.7798,
- "hfa": 2.5159,
+ "mu": 106.8287,
+ "hfa": 2.5276,
  "teams": {
   "Guangdong": {
    "off": -10.5093,
@@ -24,11 +24,11 @@
    "gp": 296
   },
   "Qingdao": {
-   "off": -8.3611,
-   "dfn": 12.7896,
-   "w": 164,
+   "off": -7.1285,
+   "dfn": 12.5555,
+   "w": 165,
    "l": 142,
-   "gp": 306
+   "gp": 307
   },
   "Bayi Rockets": {
    "off": -6.9126,
@@ -115,11 +115,11 @@
    "gp": 321
   },
   "Beijing Royal Fighters": {
-   "off": -4.4074,
-   "dfn": 9.9621,
+   "off": -4.1733,
+   "dfn": 8.7295,
    "w": 150,
-   "l": 151,
-   "gp": 301
+   "l": 152,
+   "gp": 302
   },
   "Shandong": {
    "off": -8.7228,
@@ -150,15 +150,9 @@
    "gp": 241
   }
  },
- "updated_from": 3074,
- "last_date": "2026-12-23",
+ "updated_from": 3075,
+ "last_date": "2026-12-24",
  "applied_on_last_date": [
-  "2026-12-23|Guangzhou|Zhejiang Guangsha",
-  "2026-12-23|Liaoning|Fujian",
-  "2026-12-23|Nanjing Tongxi|Shanxi Zhongyu",
-  "2026-12-23|Ningbo Rockets|Zhejiang Chouzhou",
-  "2026-12-23|Shanghai|Sichuan",
-  "2026-12-23|Tianjin|Shenzhen",
-  "2026-12-23|Xinjiang|Guangdong"
+  "2026-12-24|Beijing Royal Fighters|Qingdao"
  ]
 }

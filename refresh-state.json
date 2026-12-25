@@ -1,51 +1,51 @@
 {
  "1": {
-  "checked_through": "2026-12-23",
+  "checked_through": "2026-12-24",
   "source": "espn",
-  "latest_match": "2026-12-23",
-  "checked_at": "2026-12-24T15:33:05.896633+00:00",
+  "latest_match": "2026-12-24",
+  "checked_at": "2026-12-25T15:34:54.439754+00:00",
   "source_matches_in_batch": 1
  },
  "116": {
-  "checked_through": "2026-12-23",
+  "checked_through": "2026-12-24",
   "source": "espn",
-  "latest_match": "2026-12-23",
-  "checked_at": "2026-12-24T15:33:06.243834+00:00",
-  "source_matches_in_batch": 3
- },
- "12": {
-  "checked_through": "2026-12-23",
-  "source": "espn",
-  "latest_match": "2026-12-23",
-  "checked_at": "2026-12-24T15:33:06.528420+00:00",
-  "source_matches_in_batch": 3
- },
- "cwbb": {
-  "checked_through": "2026-12-23",
-  "source": "espn",
-  "latest_match": "2026-12-23",
-  "checked_at": "2026-12-24T15:33:09.104702+00:00",
+  "latest_match": "2026-12-24",
+  "checked_at": "2026-12-25T15:34:54.592829+00:00",
   "source_matches_in_batch": 1
  },
+ "12": {
+  "checked_through": "2026-12-24",
+  "source": "espn",
+  "latest_match": "2026-12-24",
+  "checked_at": "2026-12-25T15:34:54.681962+00:00",
+  "source_matches_in_batch": 15
+ },
+ "cwbb": {
+  "checked_through": "2026-12-24",
+  "source": "espn",
+  "latest_match": "2026-12-23",
+  "checked_at": "2026-12-25T15:34:57.270298+00:00",
+  "source_matches_in_batch": 0
+ },
  "wnba": {
-  "checked_through": "2026-12-23",
+  "checked_through": "2026-12-24",
   "source": "espn",
   "latest_match": "2026-11-01",
-  "checked_at": "2026-12-24T15:33:09.421058+00:00",
+  "checked_at": "2026-12-25T15:34:57.344592+00:00",
   "source_matches_in_batch": 0
  },
  "120": {
-  "checked_through": "2026-12-23",
+  "checked_through": "2026-12-24",
   "source": "euroleague",
   "latest_match": "2026-12-23",
-  "checked_at": "2026-12-24T15:33:07.336050+00:00",
-  "source_matches_in_batch": 5
+  "checked_at": "2026-12-25T15:34:55.536644+00:00",
+  "source_matches_in_batch": 0
  },
  "31": {
-  "checked_through": "2026-12-23",
+  "checked_through": "2026-12-24",
   "source": "cba",
-  "latest_match": "2026-12-23",
-  "checked_at": "2026-12-24T15:33:08.743554+00:00",
-  "source_matches_in_batch": 7
+  "latest_match": "2026-12-24",
+  "checked_at": "2026-12-25T15:34:57.084525+00:00",
+  "source_matches_in_batch": 1
  }
 }

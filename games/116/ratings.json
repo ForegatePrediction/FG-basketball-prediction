@@ -1,6 +1,6 @@
 {
- "mu": 78.1957,
- "hfa": 5.0762,
+ "mu": 78.2023,
+ "hfa": 5.0806,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -171,11 +171,11 @@
    "gp": 5
   },
   "St. John's Red Storm": {
-   "off": 10.5045,
-   "dfn": 14.2127,
-   "w": 102,
+   "off": 10.616,
+   "dfn": 14.1256,
+   "w": 103,
    "l": 40,
-   "gp": 142
+   "gp": 143
   },
   "Merrimack Warriors": {
    "off": -3.9969,
@@ -3062,11 +3062,11 @@
    "gp": 2
   },
   "Seton Hall Pirates": {
-   "off": -2.5103,
-   "dfn": 15.5591,
+   "off": -2.4232,
+   "dfn": 15.4476,
    "w": 67,
-   "l": 61,
-   "gp": 128
+   "l": 62,
+   "gp": 129
   },
   "Monmouth Hawks": {
    "off": 1.54,
@@ -7101,11 +7101,9 @@
    "gp": 1
   }
  },
- "updated_from": 23935,
- "last_date": "2026-12-23",
+ "updated_from": 23936,
+ "last_date": "2026-12-24",
  "applied_on_last_date": [
-  "2026-12-23|Indiana Hoosiers|Fairleigh Dickinson Knights",
-  "2026-12-23|UConn Huskies|Georgetown Hoyas",
-  "2026-12-23|USC Trojans|Western Michigan Broncos"
+  "2026-12-24|Seton Hall Pirates|St. John's Red Storm"
  ]
 }
