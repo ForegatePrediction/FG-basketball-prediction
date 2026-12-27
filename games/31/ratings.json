@@ -1,13 +1,13 @@
 {
- "mu": 106.7608,
- "hfa": 2.4908,
+ "mu": 106.8444,
+ "hfa": 2.5576,
  "teams": {
   "Guangdong": {
-   "off": -10.5093,
-   "dfn": 11.412,
+   "off": -9.0911,
+   "dfn": 9.3866,
    "w": 229,
-   "l": 97,
-   "gp": 326
+   "l": 98,
+   "gp": 327
   },
   "Zhejiang Chouzhou": {
    "off": -12.5945,
@@ -24,11 +24,11 @@
    "gp": 297
   },
   "Qingdao": {
-   "off": -7.1285,
-   "dfn": 12.5555,
+   "off": -6.9748,
+   "dfn": 11.9114,
    "w": 165,
-   "l": 142,
-   "gp": 307
+   "l": 143,
+   "gp": 308
   },
   "Bayi Rockets": {
    "off": -6.9126,
@@ -38,11 +38,11 @@
    "gp": 1
   },
   "Beijing": {
-   "off": -3.596,
-   "dfn": 15.8883,
-   "w": 198,
+   "off": -1.5706,
+   "dfn": 14.4701,
+   "w": 199,
    "l": 124,
-   "gp": 322
+   "gp": 323
   },
   "Fujian": {
    "off": -6.0447,
@@ -52,11 +52,11 @@
    "gp": 292
   },
   "Shanxi Zhongyu": {
-   "off": -2.5232,
-   "dfn": 7.2515,
-   "w": 167,
+   "off": -1.8791,
+   "dfn": 7.0978,
+   "w": 168,
    "l": 145,
-   "gp": 312
+   "gp": 313
   },
   "Guangzhou": {
    "off": -10.0644,
@@ -73,11 +73,11 @@
    "gp": 312
   },
   "Jilin": {
-   "off": -11.5009,
-   "dfn": 7.0261,
+   "off": -12.8351,
+   "dfn": 7.4267,
    "w": 128,
-   "l": 172,
-   "gp": 300
+   "l": 173,
+   "gp": 301
   },
   "Nanjing Tongxi": {
    "off": -8.8931,
@@ -115,11 +115,11 @@
    "gp": 322
   },
   "Beijing Royal Fighters": {
-   "off": -4.1733,
-   "dfn": 8.7295,
-   "w": 150,
+   "off": -4.5739,
+   "dfn": 10.0637,
+   "w": 151,
    "l": 152,
-   "gp": 302
+   "gp": 303
   },
   "Shandong": {
    "off": -8.1465,
@@ -150,15 +150,11 @@
    "gp": 242
   }
  },
- "updated_from": 3082,
- "last_date": "2026-12-25",
+ "updated_from": 3085,
+ "last_date": "2026-12-26",
  "applied_on_last_date": [
-  "2026-12-25|Liaoning|Tianjin",
-  "2026-12-25|Nanjing Tongxi|Zhejiang Chouzhou",
-  "2026-12-25|Ningbo Rockets|Jiangsu Dragons",
-  "2026-12-25|Shanghai|Shandong",
-  "2026-12-25|Shenzhen|Zhejiang Guangsha",
-  "2026-12-25|Sichuan|Guangzhou",
-  "2026-12-25|Xinjiang|Fujian"
+  "2026-12-26|Beijing|Guangdong",
+  "2026-12-26|Jilin|Beijing Royal Fighters",
+  "2026-12-26|Shanxi Zhongyu|Qingdao"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "mu": 110.4054,
- "hfa": 1.3574,
+ "mu": 110.4079,
+ "hfa": 1.3496,
  "teams": {
   "Illawarra Hawks": {
    "off": -3.2884,
@@ -17,18 +17,18 @@
    "gp": 164
   },
   "South East Melbourne Phoenix": {
-   "off": -4.8418,
-   "dfn": 4.8991,
-   "w": 81,
+   "off": -4.6088,
+   "dfn": 5.0558,
+   "w": 82,
    "l": 80,
-   "gp": 161
+   "gp": 162
   },
   "Tasmania JackJumpers": {
-   "off": -12.2525,
-   "dfn": 11.4476,
+   "off": -12.4092,
+   "dfn": 11.2146,
    "w": 81,
-   "l": 76,
-   "gp": 157
+   "l": 77,
+   "gp": 158
   },
   "Melbourne United": {
    "off": -4.7657,
@@ -73,9 +73,9 @@
    "gp": 160
   }
  },
- "updated_from": 795,
- "last_date": "2026-12-25",
+ "updated_from": 796,
+ "last_date": "2026-12-26",
  "applied_on_last_date": [
-  "2026-12-25|Sydney Kings|Illawarra Hawks"
+  "2026-12-26|Tasmania JackJumpers|South East Melbourne Phoenix"
  ]
 }
