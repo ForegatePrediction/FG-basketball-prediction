@@ -1,6 +1,6 @@
 {
- "mu": 69.5419,
- "hfa": 5.3833,
+ "mu": 69.5997,
+ "hfa": 5.4592,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -668,11 +668,11 @@
    "gp": 62
   },
   "Mississippi Valley State Devilettes": {
-   "off": -7.3194,
-   "dfn": -8.7464,
+   "off": -7.1059,
+   "dfn": -8.7329,
    "w": 14,
-   "l": 43,
-   "gp": 57
+   "l": 44,
+   "gp": 58
   },
   "Miami Hurricanes": {
    "off": 3.7483,
@@ -1158,11 +1158,11 @@
    "gp": 77
   },
   "Ole Miss Rebels": {
-   "off": 10.4252,
-   "dfn": 14.8317,
-   "w": 55,
+   "off": 10.4117,
+   "dfn": 14.6182,
+   "w": 56,
    "l": 25,
-   "gp": 80
+   "gp": 81
   },
   "UTEP Miners": {
    "off": 0.5148,
@@ -1711,11 +1711,11 @@
    "gp": 67
   },
   "LSU Tigers": {
-   "off": 29.8205,
-   "dfn": 20.914,
-   "w": 73,
+   "off": 31.3523,
+   "dfn": 20.9106,
+   "w": 74,
    "l": 10,
-   "gp": 83
+   "gp": 84
   },
   "Eastern Kentucky Colonels": {
    "off": 2.5004,
@@ -1802,11 +1802,11 @@
    "gp": 67
   },
   "Alcorn State Lady Braves": {
-   "off": -11.6841,
-   "dfn": 5.276,
+   "off": -11.6807,
+   "dfn": 3.7442,
    "w": 25,
-   "l": 33,
-   "gp": 58
+   "l": 34,
+   "gp": 59
   },
   "Northern Colorado Bears": {
    "off": -1.9082,
@@ -5400,9 +5400,10 @@
    "gp": 1
   }
  },
- "updated_from": 11713,
- "last_date": "2026-12-23",
+ "updated_from": 11715,
+ "last_date": "2026-12-27",
  "applied_on_last_date": [
-  "2026-12-23|Villanova Wildcats|UConn Huskies"
+  "2026-12-27|LSU Tigers|Alcorn State Lady Braves",
+  "2026-12-27|Ole Miss Rebels|Mississippi Valley State Devilettes"
  ]
 }

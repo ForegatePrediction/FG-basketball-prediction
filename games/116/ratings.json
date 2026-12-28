@@ -1,6 +1,6 @@
 {
- "mu": 78.2023,
- "hfa": 5.0806,
+ "mu": 78.2206,
+ "hfa": 5.18,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -360,11 +360,11 @@
    "gp": 140
   },
   "George Mason Patriots": {
-   "off": -2.8782,
-   "dfn": 13.4968,
-   "w": 84,
+   "off": -2.0662,
+   "dfn": 15.2493,
+   "w": 85,
    "l": 44,
-   "gp": 128
+   "gp": 129
   },
   "BYU Cougars": {
    "off": 13.0812,
@@ -1774,11 +1774,11 @@
    "gp": 128
   },
   "Sam Houston Bearkats": {
-   "off": 7.7368,
-   "dfn": 4.4645,
-   "w": 76,
+   "off": 7.7246,
+   "dfn": 4.5555,
+   "w": 77,
    "l": 51,
-   "gp": 127
+   "gp": 128
   },
   "Oklahoma State Cowboys": {
    "off": 11.0877,
@@ -2054,11 +2054,11 @@
    "gp": 121
   },
   "Saint Louis Billikens": {
-   "off": 11.0278,
-   "dfn": 7.7618,
-   "w": 78,
+   "off": 11.565,
+   "dfn": 8.1652,
+   "w": 79,
    "l": 50,
-   "gp": 128
+   "gp": 129
   },
   "Murray State Racers": {
    "off": 7.1975,
@@ -2845,11 +2845,11 @@
    "gp": 1
   },
   "Duquesne Dukes": {
-   "off": 2.4357,
-   "dfn": 6.5229,
-   "w": 73,
+   "off": 3.0874,
+   "dfn": 5.7145,
+   "w": 74,
    "l": 56,
-   "gp": 129
+   "gp": 130
   },
   "Montana Grizzlies": {
    "off": 3.8284,
@@ -3664,11 +3664,11 @@
    "gp": 7
   },
   "McDaniel Green Terror": {
-   "off": -2.5458,
-   "dfn": 1.0186,
+   "off": -4.2983,
+   "dfn": 0.2066,
    "w": 0,
-   "l": 1,
-   "gp": 1
+   "l": 2,
+   "gp": 2
   },
   "Jessup Warriors": {
    "off": -2.8821,
@@ -3930,11 +3930,11 @@
    "gp": 3
   },
   "Our Lady of the Lake Saints": {
-   "off": -2.2421,
-   "dfn": -3.061,
+   "off": -2.3331,
+   "dfn": -3.0488,
    "w": 0,
-   "l": 7,
-   "gp": 7
+   "l": 8,
+   "gp": 8
   },
   "Montana State-Northern Lights": {
    "off": -1.3729,
@@ -5484,11 +5484,11 @@
    "gp": 2
   },
   "Missouri Baptist Spartans": {
-   "off": -1.7345,
-   "dfn": -0.6448,
+   "off": -2.1379,
+   "dfn": -1.182,
    "w": 0,
-   "l": 2,
-   "gp": 2
+   "l": 3,
+   "gp": 3
   },
   "Central Penn Knights": {
    "off": -4.6512,
@@ -5771,11 +5771,11 @@
    "gp": 3
   },
   "Cleary University Cougars": {
-   "off": -8.152,
-   "dfn": -3.4194,
+   "off": -7.3436,
+   "dfn": -4.0711,
    "w": 0,
-   "l": 7,
-   "gp": 7
+   "l": 8,
+   "gp": 8
   },
   "Northwood Timberwolves": {
    "off": 0.0163,
@@ -7101,9 +7101,12 @@
    "gp": 1
   }
  },
- "updated_from": 23936,
- "last_date": "2026-12-24",
+ "updated_from": 23940,
+ "last_date": "2026-12-27",
  "applied_on_last_date": [
-  "2026-12-24|Seton Hall Pirates|St. John's Red Storm"
+  "2026-12-27|Duquesne Dukes|Cleary University Cougars",
+  "2026-12-27|George Mason Patriots|McDaniel Green Terror",
+  "2026-12-27|Saint Louis Billikens|Missouri Baptist Spartans",
+  "2026-12-27|Sam Houston Bearkats|Our Lady of the Lake Saints"
  ]
 }
