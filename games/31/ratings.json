@@ -1,13 +1,13 @@
 {
- "mu": 106.8889,
- "hfa": 2.5712,
+ "mu": 106.9219,
+ "hfa": 2.5831,
  "teams": {
   "Guangdong": {
-   "off": -9.0911,
-   "dfn": 9.3866,
+   "off": -9.4351,
+   "dfn": 9.2966,
    "w": 229,
-   "l": 98,
-   "gp": 327
+   "l": 99,
+   "gp": 328
   },
   "Zhejiang Chouzhou": {
    "off": -12.0295,
@@ -24,11 +24,11 @@
    "gp": 298
   },
   "Qingdao": {
-   "off": -6.9748,
-   "dfn": 11.9114,
-   "w": 165,
+   "off": -6.2429,
+   "dfn": 12.1769,
+   "w": 166,
    "l": 143,
-   "gp": 308
+   "gp": 309
   },
   "Bayi Rockets": {
    "off": -6.9126,
@@ -38,25 +38,25 @@
    "gp": 1
   },
   "Beijing": {
-   "off": -1.5706,
-   "dfn": 14.4701,
-   "w": 199,
+   "off": -1.1607,
+   "dfn": 14.3616,
+   "w": 200,
    "l": 124,
-   "gp": 323
+   "gp": 324
   },
   "Fujian": {
-   "off": -6.0447,
-   "dfn": 5.5169,
+   "off": -7.5916,
+   "dfn": 5.7034,
    "w": 85,
-   "l": 207,
-   "gp": 292
+   "l": 208,
+   "gp": 293
   },
   "Shanxi Zhongyu": {
-   "off": -1.8791,
-   "dfn": 7.0978,
-   "w": 168,
+   "off": -2.0656,
+   "dfn": 8.6447,
+   "w": 169,
    "l": 145,
-   "gp": 313
+   "gp": 314
   },
   "Guangzhou": {
    "off": -10.2513,
@@ -73,11 +73,11 @@
    "gp": 313
   },
   "Jilin": {
-   "off": -12.8351,
-   "dfn": 7.4267,
+   "off": -12.596,
+   "dfn": 7.0096,
    "w": 128,
-   "l": 173,
-   "gp": 301
+   "l": 174,
+   "gp": 302
   },
   "Nanjing Tongxi": {
    "off": -9.1371,
@@ -94,18 +94,18 @@
    "gp": 315
   },
   "Sichuan": {
-   "off": -20.7758,
-   "dfn": 3.128,
+   "off": -20.6673,
+   "dfn": 2.7181,
    "w": 66,
-   "l": 227,
-   "gp": 293
+   "l": 228,
+   "gp": 294
   },
   "Zhejiang Guangsha": {
-   "off": -9.167,
-   "dfn": 12.1294,
+   "off": -9.4325,
+   "dfn": 11.3975,
    "w": 236,
-   "l": 109,
-   "gp": 345
+   "l": 110,
+   "gp": 346
   },
   "Shanghai": {
    "off": -2.3894,
@@ -115,32 +115,32 @@
    "gp": 323
   },
   "Beijing Royal Fighters": {
-   "off": -4.5739,
-   "dfn": 10.0637,
-   "w": 151,
+   "off": -4.4839,
+   "dfn": 10.4077,
+   "w": 152,
    "l": 152,
-   "gp": 303
+   "gp": 304
   },
   "Shandong": {
-   "off": -8.1465,
-   "dfn": 11.9287,
+   "off": -8.073,
+   "dfn": 10.6668,
    "w": 169,
-   "l": 140,
-   "gp": 309
+   "l": 141,
+   "gp": 310
   },
   "Liaoning": {
-   "off": -3.9834,
-   "dfn": 6.5345,
-   "w": 254,
+   "off": -2.7215,
+   "dfn": 6.461,
+   "w": 255,
    "l": 87,
-   "gp": 341
+   "gp": 342
   },
   "Tianjin": {
-   "off": -2.9851,
-   "dfn": 1.0342,
-   "w": 93,
+   "off": -2.568,
+   "dfn": 0.7951,
+   "w": 94,
    "l": 203,
-   "gp": 296
+   "gp": 297
   },
   "Ningbo Rockets": {
    "off": -15.4193,
@@ -150,12 +150,14 @@
    "gp": 243
   }
  },
- "updated_from": 3089,
- "last_date": "2026-12-27",
+ "updated_from": 3095,
+ "last_date": "2026-12-28",
  "applied_on_last_date": [
-  "2026-12-27|Jiangsu Dragons|Guangzhou",
-  "2026-12-27|Shanghai|Xinjiang",
-  "2026-12-27|Shenzhen|Nanjing Tongxi",
-  "2026-12-27|Zhejiang Chouzhou|Ningbo Rockets"
+  "2026-12-28|Beijing Royal Fighters|Guangdong",
+  "2026-12-28|Shandong|Liaoning",
+  "2026-12-28|Shanxi Zhongyu|Fujian",
+  "2026-12-28|Sichuan|Beijing",
+  "2026-12-28|Tianjin|Jilin",
+  "2026-12-28|Zhejiang Guangsha|Qingdao"
  ]
 }

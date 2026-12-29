@@ -1,6 +1,6 @@
 {
- "mu": 69.5997,
- "hfa": 5.4592,
+ "mu": 69.5639,
+ "hfa": 5.4749,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -227,11 +227,11 @@
    "gp": 61
   },
   "Charleston Cougars": {
-   "off": 5.6352,
-   "dfn": 6.2522,
+   "off": 4.856,
+   "dfn": 5.7347,
    "w": 51,
-   "l": 15,
-   "gp": 66
+   "l": 16,
+   "gp": 67
   },
   "Meredith Avenging Angels": {
    "off": -5.0382,
@@ -311,11 +311,11 @@
    "gp": 6
   },
   "Duke Blue Devils": {
-   "off": 14.0443,
-   "dfn": 20.456,
-   "w": 60,
+   "off": 13.6932,
+   "dfn": 20.5886,
+   "w": 61,
    "l": 21,
-   "gp": 81
+   "gp": 82
   },
   "Radford Highlanders": {
    "off": 0.3071,
@@ -535,11 +535,11 @@
    "gp": 68
   },
   "Kentucky Wildcats": {
-   "off": 12.3689,
-   "dfn": 21.0696,
-   "w": 57,
+   "off": 12.2116,
+   "dfn": 21.4798,
+   "w": 58,
    "l": 18,
-   "gp": 75
+   "gp": 76
   },
   "South Carolina Upstate Spartans": {
    "off": -11.042,
@@ -1235,11 +1235,11 @@
    "gp": 63
   },
   "Virginia Tech Hokies": {
-   "off": 10.6061,
-   "dfn": 10.2205,
-   "w": 44,
+   "off": 11.1236,
+   "dfn": 10.9997,
+   "w": 45,
    "l": 23,
-   "gp": 67
+   "gp": 68
   },
   "UNC Wilmington Seahawks": {
    "off": -7.9711,
@@ -1571,11 +1571,11 @@
    "gp": 2
   },
   "Gardner-Webb Runnin' Bulldogs": {
-   "off": -11.5408,
-   "dfn": 3.4354,
+   "off": -11.6048,
+   "dfn": 3.1313,
    "w": 22,
-   "l": 37,
-   "gp": 59
+   "l": 38,
+   "gp": 60
   },
   "West Georgia Wolves": {
    "off": 4.7269,
@@ -1697,11 +1697,11 @@
    "gp": 3
   },
   "Kent State Golden Flashes": {
-   "off": 0.323,
-   "dfn": 3.7727,
+   "off": -0.0872,
+   "dfn": 3.93,
    "w": 33,
-   "l": 29,
-   "gp": 62
+   "l": 30,
+   "gp": 63
   },
   "James Madison Dukes": {
    "off": 8.3406,
@@ -1991,11 +1991,11 @@
    "gp": 58
   },
   "South Carolina Gamecocks": {
-   "off": 30.3692,
-   "dfn": 18.9571,
-   "w": 80,
+   "off": 30.6733,
+   "dfn": 19.0211,
+   "w": 81,
    "l": 8,
-   "gp": 88
+   "gp": 89
   },
   "Michigan Wolverines": {
    "off": 22.7481,
@@ -2502,11 +2502,11 @@
    "gp": 56
   },
   "Syracuse Orange": {
-   "off": 8.0665,
-   "dfn": 9.2523,
+   "off": 7.9339,
+   "dfn": 9.6034,
    "w": 35,
-   "l": 25,
-   "gp": 60
+   "l": 26,
+   "gp": 61
   },
   "Niagara Purple Eagles": {
    "off": -14.4387,
@@ -5400,10 +5400,12 @@
    "gp": 1
   }
  },
- "updated_from": 11715,
- "last_date": "2026-12-27",
+ "updated_from": 11719,
+ "last_date": "2026-12-28",
  "applied_on_last_date": [
-  "2026-12-27|LSU Tigers|Alcorn State Lady Braves",
-  "2026-12-27|Ole Miss Rebels|Mississippi Valley State Devilettes"
+  "2026-12-28|Duke Blue Devils|Syracuse Orange",
+  "2026-12-28|Kentucky Wildcats|Kent State Golden Flashes",
+  "2026-12-28|South Carolina Gamecocks|Gardner-Webb Runnin' Bulldogs",
+  "2026-12-28|Virginia Tech Hokies|Charleston Cougars"
  ]
 }
