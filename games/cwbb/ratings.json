@@ -1,6 +1,6 @@
 {
- "mu": 69.5639,
- "hfa": 5.4749,
+ "mu": 69.5919,
+ "hfa": 5.4664,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -829,11 +829,11 @@
    "gp": 61
   },
   "Notre Dame Fighting Irish": {
-   "off": 19.3588,
-   "dfn": 11.2906,
-   "w": 61,
+   "off": 19.582,
+   "dfn": 10.1643,
+   "w": 62,
    "l": 17,
-   "gp": 78
+   "gp": 79
   },
   "Mercyhurst Lakers": {
    "off": -1.9829,
@@ -1151,11 +1151,11 @@
    "gp": 2
   },
   "USC Trojans": {
-   "off": 19.0368,
-   "dfn": 15.5008,
-   "w": 60,
+   "off": 18.714,
+   "dfn": 15.9767,
+   "w": 61,
    "l": 17,
-   "gp": 77
+   "gp": 78
   },
   "Ole Miss Rebels": {
    "off": 10.4117,
@@ -1207,11 +1207,11 @@
    "gp": 58
   },
   "Vanderbilt Commodores": {
-   "off": 20.7743,
-   "dfn": 12.401,
-   "w": 60,
+   "off": 21.1666,
+   "dfn": 12.7517,
+   "w": 61,
    "l": 16,
-   "gp": 76
+   "gp": 77
   },
   "Lipscomb Bisons": {
    "off": -5.2117,
@@ -1599,11 +1599,11 @@
    "gp": 2
   },
   "Harvard Crimson": {
-   "off": 2.4957,
-   "dfn": 13.9892,
+   "off": 3.1101,
+   "dfn": 14.5656,
    "w": 41,
-   "l": 19,
-   "gp": 60
+   "l": 20,
+   "gp": 61
   },
   "Massachusetts Minutewomen": {
    "off": 0.3052,
@@ -1753,11 +1753,11 @@
    "gp": 58
   },
   "Michigan State Spartans": {
-   "off": 13.9401,
-   "dfn": 8.9384,
+   "off": 14.8429,
+   "dfn": 8.9286,
    "w": 44,
-   "l": 19,
-   "gp": 63
+   "l": 20,
+   "gp": 64
   },
   "Oakland Golden Grizzlies": {
    "off": -2.5804,
@@ -1837,11 +1837,11 @@
    "gp": 63
   },
   "Ohio State Buckeyes": {
-   "off": 15.6835,
-   "dfn": 13.1036,
-   "w": 65,
+   "off": 15.6911,
+   "dfn": 14.416,
+   "w": 66,
    "l": 15,
-   "gp": 80
+   "gp": 81
   },
   "Cleveland State Vikings": {
    "off": 0.252,
@@ -1851,11 +1851,11 @@
    "gp": 72
   },
   "Oregon Ducks": {
-   "off": 8.363,
-   "dfn": 9.8667,
+   "off": 7.0506,
+   "dfn": 9.8591,
    "w": 42,
-   "l": 25,
-   "gp": 67
+   "l": 26,
+   "gp": 68
   },
   "California Baptist Lancers": {
    "off": 6.5071,
@@ -1879,11 +1879,11 @@
    "gp": 57
   },
   "Pittsburgh Panthers": {
-   "off": -4.4947,
-   "dfn": -2.3499,
+   "off": -3.3684,
+   "dfn": -2.5731,
    "w": 21,
-   "l": 39,
-   "gp": 60
+   "l": 40,
+   "gp": 61
   },
   "Canisius Golden Griffins": {
    "off": -11.7924,
@@ -1998,11 +1998,11 @@
    "gp": 89
   },
   "Michigan Wolverines": {
-   "off": 22.7481,
-   "dfn": 20.5709,
-   "w": 59,
+   "off": 22.7579,
+   "dfn": 19.6681,
+   "w": 60,
    "l": 17,
-   "gp": 76
+   "gp": 77
   },
   "Southern Indiana Screaming Eagles": {
    "off": 1.2969,
@@ -2607,11 +2607,11 @@
    "gp": 1
   },
   "Wisconsin Badgers": {
-   "off": 3.3233,
-   "dfn": 4.276,
+   "off": 2.8474,
+   "dfn": 4.5988,
    "w": 29,
-   "l": 35,
-   "gp": 64
+   "l": 36,
+   "gp": 65
   },
   "Wright State Raiders": {
    "off": -3.5122,
@@ -2656,11 +2656,11 @@
    "gp": 3
   },
   "Iowa Hawkeyes": {
-   "off": 11.629,
-   "dfn": 18.0785,
-   "w": 61,
+   "off": 12.882,
+   "dfn": 18.7312,
+   "w": 62,
    "l": 17,
-   "gp": 78
+   "gp": 79
   },
   "Kansas Jayhawks": {
    "off": 6.3286,
@@ -2684,11 +2684,11 @@
    "gp": 2
   },
   "Little Rock Trojans": {
-   "off": -5.3709,
-   "dfn": 4.3999,
+   "off": -5.7216,
+   "dfn": 4.0076,
    "w": 26,
-   "l": 32,
-   "gp": 58
+   "l": 33,
+   "gp": 59
   },
   "College of Biblical Studies Ambassadors": {
    "off": -7.3468,
@@ -2971,11 +2971,11 @@
    "gp": 2
   },
   "Illinois Fighting Illini": {
-   "off": 14.9188,
-   "dfn": 17.0764,
+   "off": 14.2661,
+   "dfn": 15.8234,
    "w": 56,
-   "l": 20,
-   "gp": 76
+   "l": 21,
+   "gp": 77
   },
   "Loyola Maryland Greyhounds": {
    "off": -11.3719,
@@ -3272,11 +3272,11 @@
    "gp": 1
   },
   "Texas Longhorns": {
-   "off": 24.4804,
-   "dfn": 22.3514,
-   "w": 82,
+   "off": 23.904,
+   "dfn": 21.737,
+   "w": 83,
    "l": 5,
-   "gp": 87
+   "gp": 88
   },
   "Clinton Golden Bears": {
    "off": -6.4742,
@@ -5400,12 +5400,15 @@
    "gp": 1
   }
  },
- "updated_from": 11719,
- "last_date": "2026-12-28",
+ "updated_from": 11726,
+ "last_date": "2026-12-29",
  "applied_on_last_date": [
-  "2026-12-28|Duke Blue Devils|Syracuse Orange",
-  "2026-12-28|Kentucky Wildcats|Kent State Golden Flashes",
-  "2026-12-28|South Carolina Gamecocks|Gardner-Webb Runnin' Bulldogs",
-  "2026-12-28|Virginia Tech Hokies|Charleston Cougars"
+  "2026-12-29|Illinois Fighting Illini|Iowa Hawkeyes",
+  "2026-12-29|Michigan Wolverines|Michigan State Spartans",
+  "2026-12-29|Ohio State Buckeyes|Oregon Ducks",
+  "2026-12-29|Pittsburgh Panthers|Notre Dame Fighting Irish",
+  "2026-12-29|Texas Longhorns|Harvard Crimson",
+  "2026-12-29|Vanderbilt Commodores|Little Rock Trojans",
+  "2026-12-29|Wisconsin Badgers|USC Trojans"
  ]
 }

@@ -1,6 +1,6 @@
 {
- "mu": 106.9219,
- "hfa": 2.5831,
+ "mu": 106.9398,
+ "hfa": 2.6327,
  "teams": {
   "Guangdong": {
    "off": -9.4351,
@@ -17,11 +17,11 @@
    "gp": 325
   },
   "Jiangsu Dragons": {
-   "off": -15.1345,
-   "dfn": 9.852,
-   "w": 65,
+   "off": -14.2184,
+   "dfn": 10.4039,
+   "w": 66,
    "l": 233,
-   "gp": 298
+   "gp": 299
   },
   "Qingdao": {
    "off": -6.2429,
@@ -66,11 +66,11 @@
    "gp": 312
   },
   "Xinjiang": {
-   "off": -13.8717,
-   "dfn": 11.6389,
+   "off": -14.4236,
+   "dfn": 10.7228,
    "w": 176,
-   "l": 137,
-   "gp": 313
+   "l": 138,
+   "gp": 314
   },
   "Jilin": {
    "off": -12.596,
@@ -87,11 +87,11 @@
    "gp": 297
   },
   "Shenzhen": {
-   "off": -10.1659,
-   "dfn": 9.1443,
-   "w": 180,
+   "off": -10.0906,
+   "dfn": 9.0465,
+   "w": 181,
    "l": 135,
-   "gp": 315
+   "gp": 316
   },
   "Sichuan": {
    "off": -20.6673,
@@ -143,21 +143,17 @@
    "gp": 297
   },
   "Ningbo Rockets": {
-   "off": -15.4193,
-   "dfn": 7.6526,
+   "off": -15.3215,
+   "dfn": 7.5773,
    "w": 46,
-   "l": 197,
-   "gp": 243
+   "l": 198,
+   "gp": 244
   }
  },
- "updated_from": 3095,
- "last_date": "2026-12-28",
+ "updated_from": 3097,
+ "last_date": "2026-12-29",
  "applied_on_last_date": [
-  "2026-12-28|Beijing Royal Fighters|Guangdong",
-  "2026-12-28|Shandong|Liaoning",
-  "2026-12-28|Shanxi Zhongyu|Fujian",
-  "2026-12-28|Sichuan|Beijing",
-  "2026-12-28|Tianjin|Jilin",
-  "2026-12-28|Zhejiang Guangsha|Qingdao"
+  "2026-12-29|Jiangsu Dragons|Xinjiang",
+  "2026-12-29|Shenzhen|Ningbo Rockets"
  ]
 }

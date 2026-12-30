@@ -1,6 +1,6 @@
 {
- "mu": 100.7898,
- "hfa": 2.7736,
+ "mu": 100.8037,
+ "hfa": 2.7465,
  "teams": {
   "FC BAYERN MUNICH": {
    "off": -9.5779,
@@ -45,11 +45,11 @@
    "gp": 95
   },
   "REAL MADRID": {
-   "off": -0.2437,
-   "dfn": 6.5041,
+   "off": -0.5745,
+   "dfn": 5.6468,
    "w": 189,
-   "l": 99,
-   "gp": 288
+   "l": 100,
+   "gp": 289
   },
   "FENERBAHCE BEKO ISTANBUL": {
    "off": -11.1413,
@@ -101,11 +101,11 @@
    "gp": 284
   },
   "VALENCIA BASKET": {
-   "off": -1.757,
-   "dfn": 7.2643,
-   "w": 101,
+   "off": -0.9714,
+   "dfn": 6.9371,
+   "w": 102,
    "l": 92,
-   "gp": 193
+   "gp": 194
   },
   "CSKA MOSCOW": {
    "off": -9.0651,
@@ -115,11 +115,11 @@
    "gp": 91
   },
   "ZALGIRIS KAUNAS": {
-   "off": -5.0358,
-   "dfn": 5.301,
+   "off": -5.3923,
+   "dfn": 5.1435,
    "w": 119,
-   "l": 141,
-   "gp": 260
+   "l": 142,
+   "gp": 261
   },
   "KIROLBET BASKONIA VITORIA-GASTEIZ": {
    "off": -18.7972,
@@ -185,11 +185,11 @@
    "gp": 34
   },
   "PARTIZAN MOZZART BET BELGRADE": {
-   "off": -12.8717,
-   "dfn": 13.8156,
-   "w": 80,
+   "off": -12.7142,
+   "dfn": 14.1721,
+   "w": 81,
    "l": 84,
-   "gp": 164
+   "gp": 165
   },
   "CRVENA ZVEZDA MERIDIANBET BELGRADE": {
    "off": -4.0528,
@@ -213,11 +213,11 @@
    "gp": 73
   },
   "PANATHINAIKOS AKTOR ATHENS": {
-   "off": -9.4765,
-   "dfn": 15.1873,
+   "off": -9.9414,
+   "dfn": 15.5642,
    "w": 91,
-   "l": 54,
-   "gp": 145
+   "l": 55,
+   "gp": 146
   },
   "PARIS BASKETBALL": {
    "off": -4.8175,
@@ -227,32 +227,32 @@
    "gp": 95
   },
   "MACCABI RAPYD TEL AVIV": {
-   "off": -7.6911,
-   "dfn": 2.7439,
+   "off": -7.5534,
+   "dfn": 3.0635,
    "w": 23,
-   "l": 34,
-   "gp": 57
+   "l": 35,
+   "gp": 58
   },
   "DUBAI BASKETBALL": {
-   "off": -6.57,
-   "dfn": 9.7918,
-   "w": 32,
+   "off": -5.7127,
+   "dfn": 10.1226,
+   "w": 33,
    "l": 25,
-   "gp": 57
+   "gp": 58
   },
   "HAPOEL IBI TEL AVIV": {
-   "off": -4.4454,
-   "dfn": 6.3664,
-   "w": 33,
+   "off": -4.765,
+   "dfn": 6.2287,
+   "w": 34,
    "l": 28,
-   "gp": 61
+   "gp": 62
   },
   "KOSNER BASKONIA VITORIA-GASTEIZ": {
-   "off": -8.6842,
-   "dfn": 7.0916,
+   "off": -8.357,
+   "dfn": 6.306,
    "w": 19,
-   "l": 38,
-   "gp": 57
+   "l": 39,
+   "gp": 58
   },
   "VIRTUS BOLOGNA": {
    "off": -4.5723,
@@ -269,11 +269,11 @@
    "gp": 12
   },
   "FENERBAHCE TARFIN ISTANBUL": {
-   "off": -6.094,
-   "dfn": 11.5643,
-   "w": 14,
+   "off": -6.4709,
+   "dfn": 12.0292,
+   "w": 15,
    "l": 5,
-   "gp": 19
+   "gp": 20
   },
   "ARMANI OLIMPIA MILAN": {
    "off": -7.0637,
@@ -290,13 +290,13 @@
    "gp": 7
   }
  },
- "updated_from": 2460,
- "last_date": "2026-12-23",
+ "updated_from": 2465,
+ "last_date": "2026-12-29",
  "applied_on_last_date": [
-  "2026-12-23|ARMANI OLIMPIA MILAN|PARIS BASKETBALL",
-  "2026-12-23|CRVENA ZVEZDA MERIDIANBET BELGRADE|KOSNER BASKONIA VITORIA-GASTEIZ",
-  "2026-12-23|DUBAI BASKETBALL|PANATHINAIKOS AKTOR ATHENS",
-  "2026-12-23|MACCABI RAPYD TEL AVIV|ANADOLU EFES ISTANBUL",
-  "2026-12-23|ZALGIRIS KAUNAS|VALENCIA BASKET"
+  "2026-12-29|FENERBAHCE TARFIN ISTANBUL|PANATHINAIKOS AKTOR ATHENS",
+  "2026-12-29|HAPOEL IBI TEL AVIV|MACCABI RAPYD TEL AVIV",
+  "2026-12-29|KOSNER BASKONIA VITORIA-GASTEIZ|VALENCIA BASKET",
+  "2026-12-29|PARTIZAN MOZZART BET BELGRADE|ZALGIRIS KAUNAS",
+  "2026-12-29|REAL MADRID|DUBAI BASKETBALL"
  ]
 }
