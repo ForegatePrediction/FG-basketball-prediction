@@ -1,6 +1,6 @@
 {
- "mu": 69.5919,
- "hfa": 5.4664,
+ "mu": 69.6503,
+ "hfa": 5.4955,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -717,11 +717,11 @@
    "gp": 1
   },
   "Nebraska Cornhuskers": {
-   "off": 12.9367,
-   "dfn": 12.8157,
+   "off": 13.0961,
+   "dfn": 12.3379,
    "w": 48,
-   "l": 24,
-   "gp": 72
+   "l": 25,
+   "gp": 73
   },
   "Omaha Mavericks": {
    "off": -12.3394,
@@ -1767,11 +1767,11 @@
    "gp": 61
   },
   "Minnesota Golden Gophers": {
-   "off": 13.124,
-   "dfn": 15.5962,
+   "off": 13.8155,
+   "dfn": 15.1728,
    "w": 62,
-   "l": 19,
-   "gp": 81
+   "l": 20,
+   "gp": 82
   },
   "Central Connecticut Blue Devils": {
    "off": -12.9957,
@@ -2166,11 +2166,11 @@
    "gp": 56
   },
   "Maryland Terrapins": {
-   "off": 17.4809,
-   "dfn": 13.2414,
-   "w": 57,
+   "off": 17.9043,
+   "dfn": 12.5499,
+   "w": 58,
    "l": 20,
-   "gp": 77
+   "gp": 78
   },
   "UNLV Lady Rebels": {
    "off": 5.9444,
@@ -2243,11 +2243,11 @@
    "gp": 1
   },
   "Washington Huskies": {
-   "off": 10.2225,
-   "dfn": 17.7092,
-   "w": 53,
+   "off": 10.7003,
+   "dfn": 17.5498,
+   "w": 54,
    "l": 26,
-   "gp": 79
+   "gp": 80
   },
   "Seattle U Redhawks": {
    "off": -5.7321,
@@ -5400,15 +5400,10 @@
    "gp": 1
   }
  },
- "updated_from": 11726,
- "last_date": "2026-12-29",
+ "updated_from": 11728,
+ "last_date": "2026-12-30",
  "applied_on_last_date": [
-  "2026-12-29|Illinois Fighting Illini|Iowa Hawkeyes",
-  "2026-12-29|Michigan Wolverines|Michigan State Spartans",
-  "2026-12-29|Ohio State Buckeyes|Oregon Ducks",
-  "2026-12-29|Pittsburgh Panthers|Notre Dame Fighting Irish",
-  "2026-12-29|Texas Longhorns|Harvard Crimson",
-  "2026-12-29|Vanderbilt Commodores|Little Rock Trojans",
-  "2026-12-29|Wisconsin Badgers|USC Trojans"
+  "2026-12-30|Maryland Terrapins|Minnesota Golden Gophers",
+  "2026-12-30|Nebraska Cornhuskers|Washington Huskies"
  ]
 }
