@@ -1,6 +1,6 @@
 {
- "mu": 69.6503,
- "hfa": 5.4955,
+ "mu": 69.6814,
+ "hfa": 5.4434,
  "teams": {
   "Abilene Christian Wildcats": {
    "off": 2.9336,
@@ -143,11 +143,11 @@
    "gp": 3
   },
   "Boston College Eagles": {
-   "off": 0.0508,
-   "dfn": -5.0032,
+   "off": 0.2565,
+   "dfn": -4.2209,
    "w": 21,
-   "l": 42,
-   "gp": 63
+   "l": 43,
+   "gp": 64
   },
   "Lafayette Leopards": {
    "off": -8.1291,
@@ -437,11 +437,11 @@
    "gp": 59
   },
   "Georgia Lady Bulldogs": {
-   "off": 6.9142,
-   "dfn": 10.8782,
+   "off": 6.2965,
+   "dfn": 11.6386,
    "w": 35,
-   "l": 28,
-   "gp": 63
+   "l": 29,
+   "gp": 64
   },
   "North Carolina Central Eagles": {
    "off": -5.2657,
@@ -507,11 +507,11 @@
    "gp": 62
   },
   "Iowa State Cyclones": {
-   "off": 12.7725,
-   "dfn": 4.4888,
-   "w": 45,
+   "off": 13.7024,
+   "dfn": 4.5222,
+   "w": 46,
    "l": 23,
-   "gp": 68
+   "gp": 69
   },
   "Chicago State Cougars": {
    "off": -5.5236,
@@ -535,11 +535,11 @@
    "gp": 68
   },
   "Kentucky Wildcats": {
-   "off": 12.2116,
-   "dfn": 21.4798,
-   "w": 58,
+   "off": 12.5699,
+   "dfn": 21.5494,
+   "w": 59,
    "l": 18,
-   "gp": 76
+   "gp": 77
   },
   "South Carolina Upstate Spartans": {
    "off": -11.042,
@@ -829,11 +829,11 @@
    "gp": 61
   },
   "Notre Dame Fighting Irish": {
-   "off": 19.582,
-   "dfn": 10.1643,
-   "w": 62,
+   "off": 19.4802,
+   "dfn": 9.5331,
+   "w": 63,
    "l": 17,
-   "gp": 79
+   "gp": 80
   },
   "Mercyhurst Lakers": {
    "off": -1.9829,
@@ -1109,18 +1109,18 @@
    "gp": 3
   },
   "UCLA Bruins": {
-   "off": 14.3424,
-   "dfn": 22.1075,
-   "w": 77,
+   "off": 13.3716,
+   "dfn": 22.1633,
+   "w": 78,
    "l": 7,
-   "gp": 84
+   "gp": 85
   },
   "Louisville Cardinals": {
-   "off": 16.3844,
-   "dfn": 19.6257,
-   "w": 62,
+   "off": 15.6021,
+   "dfn": 19.42,
+   "w": 63,
    "l": 20,
-   "gp": 82
+   "gp": 83
   },
   "UL Monroe Warhawks": {
    "off": -0.3487,
@@ -1235,11 +1235,11 @@
    "gp": 63
   },
   "Virginia Tech Hokies": {
-   "off": 11.1236,
-   "dfn": 10.9997,
-   "w": 45,
+   "off": 12.0029,
+   "dfn": 10.4454,
+   "w": 46,
    "l": 23,
-   "gp": 68
+   "gp": 69
   },
   "UNC Wilmington Seahawks": {
    "off": -7.9711,
@@ -1333,11 +1333,11 @@
    "gp": 3
   },
   "Arizona State Sun Devils": {
-   "off": 1.0329,
-   "dfn": 13.3351,
-   "w": 34,
+   "off": 1.8744,
+   "dfn": 13.9734,
+   "w": 35,
    "l": 33,
-   "gp": 67
+   "gp": 68
   },
   "Jacksonville State Gamecocks": {
    "off": -4.1389,
@@ -1417,11 +1417,11 @@
    "gp": 5
   },
   "California Golden Bears": {
-   "off": 5.0124,
-   "dfn": 10.0024,
+   "off": 5.6436,
+   "dfn": 10.1042,
    "w": 44,
-   "l": 23,
-   "gp": 67
+   "l": 24,
+   "gp": 68
   },
   "Saint Mary's Gaels": {
    "off": -6.7768,
@@ -1529,11 +1529,11 @@
    "gp": 1
   },
   "Florida Gators": {
-   "off": 6.5289,
-   "dfn": 8.8209,
+   "off": 6.4593,
+   "dfn": 8.4626,
    "w": 38,
-   "l": 31,
-   "gp": 69
+   "l": 32,
+   "gp": 70
   },
   "Florida Atlantic Owls": {
    "off": -4.8159,
@@ -1879,11 +1879,11 @@
    "gp": 57
   },
   "Pittsburgh Panthers": {
-   "off": -3.3684,
-   "dfn": -2.5731,
+   "off": -2.8141,
+   "dfn": -3.4524,
    "w": 21,
-   "l": 40,
-   "gp": 61
+   "l": 41,
+   "gp": 62
   },
   "Canisius Golden Griffins": {
    "off": -11.7924,
@@ -2306,18 +2306,18 @@
    "gp": 62
   },
   "Colorado Buffaloes": {
-   "off": 2.8362,
-   "dfn": 14.6882,
+   "off": 2.1979,
+   "dfn": 13.8467,
    "w": 43,
-   "l": 24,
-   "gp": 67
+   "l": 25,
+   "gp": 68
   },
   "Xavier Musketeers": {
-   "off": -8.4639,
-   "dfn": 4.3026,
+   "off": -8.6411,
+   "dfn": 3.8438,
    "w": 18,
-   "l": 41,
-   "gp": 59
+   "l": 42,
+   "gp": 60
   },
   "San José State Spartans": {
    "off": -9.8031,
@@ -2516,11 +2516,11 @@
    "gp": 54
   },
   "TCU Horned Frogs": {
-   "off": 10.444,
-   "dfn": 19.3126,
+   "off": 10.4106,
+   "dfn": 18.3827,
    "w": 76,
-   "l": 11,
-   "gp": 87
+   "l": 12,
+   "gp": 88
   },
   "Houston Christian Huskies": {
    "off": -9.3003,
@@ -2579,11 +2579,11 @@
    "gp": 64
   },
   "West Virginia Mountaineers": {
-   "off": 12.4358,
-   "dfn": 15.2832,
-   "w": 65,
+   "off": 12.28,
+   "dfn": 14.8457,
+   "w": 66,
    "l": 14,
-   "gp": 79
+   "gp": 80
   },
   "Towson Tigers": {
    "off": -1.3286,
@@ -2663,11 +2663,11 @@
    "gp": 79
   },
   "Kansas Jayhawks": {
-   "off": 6.3286,
-   "dfn": 7.9623,
+   "off": 6.7661,
+   "dfn": 8.1181,
    "w": 38,
-   "l": 28,
-   "gp": 66
+   "l": 29,
+   "gp": 67
   },
   "Lindenwood Lions": {
    "off": 3.8219,
@@ -2719,11 +2719,11 @@
    "gp": 2
   },
   "Northwestern Wildcats": {
-   "off": 1.341,
-   "dfn": 0.3686,
+   "off": 1.2852,
+   "dfn": 1.3394,
    "w": 16,
-   "l": 39,
-   "gp": 55
+   "l": 40,
+   "gp": 56
   },
   "Illinois State Redbirds": {
    "off": 0.9243,
@@ -3083,11 +3083,11 @@
    "gp": 61
   },
   "UConn Huskies": {
-   "off": 20.984,
-   "dfn": 19.7068,
-   "w": 80,
+   "off": 21.4428,
+   "dfn": 19.884,
+   "w": 81,
    "l": 8,
-   "gp": 88
+   "gp": 89
   },
   "Arlington Baptist Patriots": {
    "off": -7.5497,
@@ -3272,11 +3272,11 @@
    "gp": 1
   },
   "Texas Longhorns": {
-   "off": 23.904,
-   "dfn": 21.737,
-   "w": 83,
+   "off": 23.1436,
+   "dfn": 22.3547,
+   "w": 84,
    "l": 5,
-   "gp": 88
+   "gp": 89
   },
   "Clinton Golden Bears": {
    "off": -6.4742,
@@ -5400,10 +5400,18 @@
    "gp": 1
   }
  },
- "updated_from": 11728,
- "last_date": "2026-12-30",
+ "updated_from": 11738,
+ "last_date": "2026-12-31",
  "applied_on_last_date": [
-  "2026-12-30|Maryland Terrapins|Minnesota Golden Gophers",
-  "2026-12-30|Nebraska Cornhuskers|Washington Huskies"
+  "2026-12-31|Boston College Eagles|Louisville Cardinals",
+  "2026-12-31|Colorado Buffaloes|Arizona State Sun Devils",
+  "2026-12-31|Florida Gators|Kentucky Wildcats",
+  "2026-12-31|Georgia Lady Bulldogs|Texas Longhorns",
+  "2026-12-31|Iowa State Cyclones|TCU Horned Frogs",
+  "2026-12-31|Notre Dame Fighting Irish|California Golden Bears",
+  "2026-12-31|Pittsburgh Panthers|Virginia Tech Hokies",
+  "2026-12-31|UCLA Bruins|Northwestern Wildcats",
+  "2026-12-31|West Virginia Mountaineers|Kansas Jayhawks",
+  "2026-12-31|Xavier Musketeers|UConn Huskies"
  ]
 }

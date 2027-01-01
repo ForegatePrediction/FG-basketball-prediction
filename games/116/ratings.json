@@ -1,6 +1,6 @@
 {
- "mu": 78.3161,
- "hfa": 5.3571,
+ "mu": 78.292,
+ "hfa": 5.3407,
  "teams": {
   "App State Mountaineers": {
    "off": -2.1983,
@@ -815,11 +815,11 @@
    "gp": 124
   },
   "Duke Blue Devils": {
-   "off": 10.4337,
-   "dfn": 19.7755,
-   "w": 130,
+   "off": 10.0388,
+   "dfn": 20.1026,
+   "w": 131,
    "l": 23,
-   "gp": 153
+   "gp": 154
   },
   "Jacksonville Dolphins": {
    "off": -3.8148,
@@ -1025,11 +1025,11 @@
    "gp": 7
   },
   "Georgia Tech Yellow Jackets": {
-   "off": 1.554,
-   "dfn": 2.1676,
+   "off": 1.2269,
+   "dfn": 2.5625,
    "w": 54,
-   "l": 69,
-   "gp": 123
+   "l": 70,
+   "gp": 124
   },
   "Clayton State Lakers": {
    "off": -2.3858,
@@ -7101,21 +7101,9 @@
    "gp": 1
   }
  },
- "updated_from": 23961,
- "last_date": "2026-12-30",
+ "updated_from": 23962,
+ "last_date": "2026-12-31",
  "applied_on_last_date": [
-  "2026-12-30|Illinois Fighting Illini|Seattle U Redhawks",
-  "2026-12-30|Kansas Jayhawks|LSU New Orleans Privateers",
-  "2026-12-30|Miami Hurricanes|NC State Wolfpack",
-  "2026-12-30|Michigan State Spartans|Pennsylvania Quakers",
-  "2026-12-30|Nebraska Cornhuskers|New Haven Chargers",
-  "2026-12-30|Providence Friars|St. John's Red Storm",
-  "2026-12-30|Purdue Boilermakers|USC Trojans",
-  "2026-12-30|Tennessee Volunteers|Norfolk State Spartans",
-  "2026-12-30|Texas A&M Aggies|Prairie View A&M Panthers",
-  "2026-12-30|Texas Longhorns|East Texas A&M Lions",
-  "2026-12-30|UCLA Bruins|San Diego State Aztecs",
-  "2026-12-30|Utah State Aggies|Pacific Tigers",
-  "2026-12-30|Vanderbilt Commodores|Alcorn State Braves"
+  "2026-12-31|Georgia Tech Yellow Jackets|Duke Blue Devils"
  ]
 }
